@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T09:12:36.567916+00:00",
+  "updated_at": "2026-12-04T06:58:38.397669+00:00",
   "source": "NSE India + BSE India public derivatives endpoints",
   "symbols": [
     "BANKNIFTY",
@@ -295011,6 +295011,1126 @@
     }
   },
   "errors": [
+    {
+      "symbol": "BANKNIFTY",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=BANKNIFTY - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "FINNIFTY",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=FINNIFTY - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "MIDCPNIFTY",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=MIDCPNIFTY - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "NIFTY",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=NIFTY - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "NIFTYNXT50",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=NIFTYNXT50 - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "360ONE",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=360ONE - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "ABB",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=ABB - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "ABCAPITAL",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=ABCAPITAL - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "ACUTAAS",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=ACUTAAS - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "ADANIENSOL",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=ADANIENSOL - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "ADANIENT",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=ADANIENT - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "ADANIGREEN",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=ADANIGREEN - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "ADANIPORTS",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=ADANIPORTS - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "ADANIPOWER",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=ADANIPOWER - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "ALKEM",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=ALKEM - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "AMBER",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=AMBER - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "AMBUJACEM",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=AMBUJACEM - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "ANANDRATHI",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=ANANDRATHI - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "ANGELONE",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=ANGELONE - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "APARINDS",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=APARINDS - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "APLAPOLLO",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=APLAPOLLO - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "APOLLOHOSP",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=APOLLOHOSP - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "ASHOKLEY",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=ASHOKLEY - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "ASIANPAINT",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=ASIANPAINT - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "ASTRAL",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=ASTRAL - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "ATHERENERG",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=ATHERENERG - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "AUBANK",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=AUBANK - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "AUROPHARMA",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=AUROPHARMA - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "AXISBANK",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=AXISBANK - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "BAJAJ-AUTO",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=BAJAJ-AUTO - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "BAJAJFINSV",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=BAJAJFINSV - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "BAJFINANCE",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=BAJFINANCE - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "BANDHANBNK",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=BANDHANBNK - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "BANKBARODA",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=BANKBARODA - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "BANKINDIA",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=BANKINDIA - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "BDL",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=BDL - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "BEL",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=BEL - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "BHARATFORG",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=BHARATFORG - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "BHARTIARTL",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=BHARTIARTL - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "BHEL",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=BHEL - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "BIOCON",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=BIOCON - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "BLUESTARCO",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=BLUESTARCO - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "BOSCHLTD",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=BOSCHLTD - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "BPCL",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=BPCL - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "BRITANNIA",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=BRITANNIA - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "BSE",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=BSE - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "CAMS",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=CAMS - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "CANBK",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=CANBK - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "CDSL",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=CDSL - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "CGPOWER",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=CGPOWER - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "CHOLAFIN",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=CHOLAFIN - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "CIPLA",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=CIPLA - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "COALINDIA",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=COALINDIA - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "COCHINSHIP",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=COCHINSHIP - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "COFORGE",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=COFORGE - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "COLPAL",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=COLPAL - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "CONCOR",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=CONCOR - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "COROMANDEL",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=COROMANDEL - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "CROMPTON",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=CROMPTON - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "CUB",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=CUB - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "CUMMINSIND",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=CUMMINSIND - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "DABUR",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=DABUR - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "DATAPATTNS",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=DATAPATTNS - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "DELHIVERY",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=DELHIVERY - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "DIVISLAB",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=DIVISLAB - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "DIXON",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=DIXON - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "DLF",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=DLF - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "DMART",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=DMART - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "DRREDDY",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=DRREDDY - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "EICHERMOT",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=EICHERMOT - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "ENRIN",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=ENRIN - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "ETERNAL",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=ETERNAL - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "FEDERALBNK",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=FEDERALBNK - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "FORCEMOT",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=FORCEMOT - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "FORTIS",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=FORTIS - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "GAIL",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=GAIL - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "GLENMARK",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=GLENMARK - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "GMRAIRPORT",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=GMRAIRPORT - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "GODFRYPHLP",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=GODFRYPHLP - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "GODREJCP",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=GODREJCP - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "GODREJPROP",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=GODREJPROP - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "GRASIM",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=GRASIM - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "GVT&D",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=GVT%26D - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "HAL",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=HAL - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "HAVELLS",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=HAVELLS - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "HCLTECH",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=HCLTECH - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "HDFCAMC",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=HDFCAMC - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "HDFCBANK",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=HDFCBANK - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "HDFCLIFE",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=HDFCLIFE - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "HEROMOTOCO",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=HEROMOTOCO - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "HINDALCO",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=HINDALCO - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "HINDPETRO",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=HINDPETRO - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "HINDUNILVR",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=HINDUNILVR - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "HINDZINC",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=HINDZINC - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "HYUNDAI",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=HYUNDAI - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "ICICIBANK",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=ICICIBANK - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "ICICIGI",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=ICICIGI - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "ICICILIFE",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=ICICILIFE - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "IDEA",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=IDEA - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "IDFCFIRSTB",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=IDFCFIRSTB - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "INDHOTEL",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=INDHOTEL - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "INDIANB",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=INDIANB - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "INDIGO",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=INDIGO - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "INDUSINDBK",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=INDUSINDBK - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "INDUSTOWER",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=INDUSTOWER - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "INFY",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=INFY - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "INOXWIND",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=INOXWIND - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "IOC",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=IOC - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "IRFC",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=IRFC - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "ITC",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=ITC - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "JINDALSTEL",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=JINDALSTEL - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "JIOFIN",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=JIOFIN - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "JSWENERGY",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=JSWENERGY - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "JSWSTEEL",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=JSWSTEEL - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "JUBLFOOD",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=JUBLFOOD - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "KALYANKJIL",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=KALYANKJIL - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "KARURVYSYA",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=KARURVYSYA - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "KAYNES",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=KAYNES - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "KEI",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=KEI - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "KFINTECH",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=KFINTECH - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "KOTAKBANK",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=KOTAKBANK - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "KPITTECH",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=KPITTECH - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "LAURUSLABS",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=LAURUSLABS - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "LICHSGFIN",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=LICHSGFIN - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "LICI",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=LICI - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "LODHA",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=LODHA - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "LT",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=LT - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "LTF",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=LTF - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "LTM",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=LTM - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "LUPIN",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=LUPIN - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "M&M",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=M%26M - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "MAHABANK",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=MAHABANK - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "MANAPPURAM",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=MANAPPURAM - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "MANKIND",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=MANKIND - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "MARICO",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=MARICO - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "MARUTI",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=MARUTI - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "MAXHEALTH",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=MAXHEALTH - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "MAZDOCK",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=MAZDOCK - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "MCX",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=MCX - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "MFSL",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=MFSL - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "MOTHERSON",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=MOTHERSON - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "MOTILALOFS",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=MOTILALOFS - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "MPHASIS",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=MPHASIS - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "MUTHOOTFIN",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=MUTHOOTFIN - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "NAM-INDIA",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=NAM-INDIA - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "NATIONALUM",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=NATIONALUM - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "NAUKRI",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=NAUKRI - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "NAVINFLUOR",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=NAVINFLUOR - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "NBCC",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=NBCC - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "NESTLEIND",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=NESTLEIND - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "NHPC",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=NHPC - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "NIFTYFPI",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=NIFTYFPI - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "NMDC",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=NMDC - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "NTPC",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=NTPC - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "NYKAA",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=NYKAA - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "OBEROIRLTY",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=OBEROIRLTY - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "OFSS",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=OFSS - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "OIL",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=OIL - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "ONGC",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=ONGC - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "PAGEIND",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=PAGEIND - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "PATANJALI",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=PATANJALI - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "PAYTM",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=PAYTM - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "PERSISTENT",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=PERSISTENT - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "PETRONET",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=PETRONET - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "PFC",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=PFC - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "PGEL",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=PGEL - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "PHOENIXLTD",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=PHOENIXLTD - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "PIDILITIND",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=PIDILITIND - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "PIIND",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=PIIND - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "PNB",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=PNB - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "PNBHOUSING",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=PNBHOUSING - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "POLICYBZR",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=POLICYBZR - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "POLYCAB",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=POLYCAB - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "POWERGRID",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=POWERGRID - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "POWERINDIA",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=POWERINDIA - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "PREMIERENE",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=PREMIERENE - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "PRESTIGE",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=PRESTIGE - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "RADICO",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=RADICO - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "RBLBANK",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=RBLBANK - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "RECLTD",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=RECLTD - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "RELIANCE",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=RELIANCE - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "RVNL",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=RVNL - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "SAGILITY",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=SAGILITY - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "SAIL",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=SAIL - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "SBICARD",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=SBICARD - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "SBILIFE",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=SBILIFE - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "SBIN",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=SBIN - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "SHREECEM",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=SHREECEM - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "SHRIRAMFIN",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=SHRIRAMFIN - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "SIEMENS",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=SIEMENS - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "SOLARINDS",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=SOLARINDS - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "SONACOMS",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=SONACOMS - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "SRF",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=SRF - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "SUNPHARMA",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=SUNPHARMA - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "SUPREMEIND",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=SUPREMEIND - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "SUZLON",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=SUZLON - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "SWIGGY",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=SWIGGY - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "SYRMA",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=SYRMA - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "TATACONSUM",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=TATACONSUM - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "TATAELXSI",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=TATAELXSI - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "TATAPOWER",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=TATAPOWER - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "TATASTEEL",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=TATASTEEL - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "TCS",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=TCS - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "TECHM",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=TECHM - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "TIINDIA",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=TIINDIA - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "TITAN",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=TITAN - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "TMPV",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=TMPV - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "TORNTPHARM",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=TORNTPHARM - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "TRENT",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=TRENT - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "TVSMOTOR",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=TVSMOTOR - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "UJJIVANSFB",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=UJJIVANSFB - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "ULTRACEMCO",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=ULTRACEMCO - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "UNIONBANK",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=UNIONBANK - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "UNITDSPR",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=UNITDSPR - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "UNOMINDA",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=UNOMINDA - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "UPL",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=UPL - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "VBL",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=VBL - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "VEDL",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=VEDL - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "VMM",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=VMM - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "VOLTAS",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=VOLTAS - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "WAAREEENER",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=WAAREEENER - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "WIPRO",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=WIPRO - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "YESBANK",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=YESBANK - the request was likely blocked (403 Access Denied)."
+    },
+    {
+      "symbol": "ZYDUSLIFE",
+      "exchange": "NSE",
+      "error": "NSE returned a non-JSON response (HTTP 403) for https://www.nseindia.in/api/option-chain-contract-info?symbol=ZYDUSLIFE - the request was likely blocked (403 Access Denied)."
+    },
     {
       "symbol": "SENSEX",
       "exchange": "BSE",
