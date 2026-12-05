@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T22:53:20.146913+00:00",
+  "updated_at": "2026-12-05T04:02:08.743236+00:00",
   "market": "NSE",
   "source": "NSE India",
   "count": 19,
@@ -7362,8 +7362,8 @@
       "day_low": 1322.6,
       "vwap": null,
       "sma20": 1354.68,
-      "sma50": 1266.28,
-      "sma200": 1318.99,
+      "sma50": 1266.24,
+      "sma200": 1318.98,
       "sma20_distance_pct": 0.97,
       "sma50_distance_pct": 5.95,
       "sma200_distance_pct": 1.71,
@@ -7377,11 +7377,11 @@
           "distance20_pct": 0.97,
           "near_sma20": true,
           "above_sma20": false,
-          "sma50": 1266.28,
+          "sma50": 1266.24,
           "distance50_pct": 5.95,
           "near_sma50": false,
           "above_sma50": true,
-          "sma200": 1318.99,
+          "sma200": 1318.98,
           "distance200_pct": 1.71,
           "near_sma200": false,
           "above_sma200": true
@@ -7679,10 +7679,10 @@
         },
         {
           "date": "2026-10-08",
-          "open": 1207.7,
-          "high": 1208.0,
-          "low": 1173.0,
-          "close": 1178.0
+          "open": 1176.0,
+          "high": 1176.0,
+          "low": 1176.0,
+          "close": 1176.0
         },
         {
           "date": "2026-10-09",
@@ -9188,7 +9188,7 @@
       "day_high": 1913.0,
       "day_low": 1872.4,
       "vwap": null,
-      "sma20": 1893.46,
+      "sma20": 1893.45,
       "sma50": 1827.3,
       "sma200": 1832.97,
       "sma20_distance_pct": 1.11,
@@ -9200,7 +9200,7 @@
       "sma_by_tf": {
         "1D": {
           "available": true,
-          "sma20": 1893.46,
+          "sma20": 1893.45,
           "distance20_pct": 1.11,
           "near_sma20": false,
           "above_sma20": false,
@@ -11009,7 +11009,7 @@
       "day_high": 2648.2,
       "day_low": 2595.0,
       "vwap": null,
-      "sma20": 2677.77,
+      "sma20": 2677.76,
       "sma50": 2692.0,
       "sma200": 2669.65,
       "sma20_distance_pct": 2.42,
@@ -11021,7 +11021,7 @@
       "sma_by_tf": {
         "1D": {
           "available": true,
-          "sma20": 2677.77,
+          "sma20": 2677.76,
           "distance20_pct": 2.42,
           "near_sma20": false,
           "above_sma20": false,
