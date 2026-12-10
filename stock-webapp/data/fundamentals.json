@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-09T18:10:51.981777+00:00",
+  "updated_at": "2026-12-10T07:41:39.137308+00:00",
   "source": "NSE official equity + SME universe; Screener.in public company pages for ratios and industry classification",
   "universe_source": [
     "https://nsearchives.nseindia.com/content/equities/EQUITY_L.csv",
     "https://nsearchives.nseindia.com/emerge/corporates/content/SME_EQUITY_L.csv"
   ],
-  "universe_count": 3228,
-  "fundamental_coverage": 2907,
-  "industry_coverage": 2796,
-  "pending_fundamentals": 321,
+  "universe_count": 3229,
+  "fundamental_coverage": 2920,
+  "industry_coverage": 2805,
+  "pending_fundamentals": 309,
   "batch_size": 200,
   "fundamental_filter_fields": [
     "promoter_holding",
@@ -306,7 +306,7 @@
         "source_url": "https://www.screener.in/company/A2ZINFRA/consolidated/",
         "fetched_at": "2026-12-03T09:13:44.818117+00:00",
         "company": "A2Z Infra Engineering Limited",
-        "series": "EQ",
+        "series": "BE",
         "isin": "INE619I01012",
         "listing_date": "23-DEC-2010",
         "segment": "MAIN"
@@ -5066,7 +5066,7 @@
         "source_url": "https://www.screener.in/company/AQYLON/consolidated/",
         "fetched_at": "2026-12-04T06:59:24.931211+00:00",
         "company": "Aqylon Nexus Limited",
-        "series": "EQ",
+        "series": "BE",
         "isin": "INE416A01051",
         "listing_date": "01-APR-2024",
         "segment": "MAIN"
@@ -8144,7 +8144,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/BAJAJNIV/consolidated/",
-        "fetched_at": "2026-12-09T18:08:09.367311+00:00",
+        "fetched_at": "2026-12-10T07:39:00.467593+00:00",
         "company": "Bajaj Nivesh Limited",
         "series": "EQ",
         "isin": "INE288A01013",
@@ -9180,7 +9180,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/BCSSL/consolidated/",
-        "fetched_at": "2026-12-09T18:08:11.309185+00:00",
+        "fetched_at": "2026-12-10T07:39:02.343632+00:00",
         "company": "Bombay Coated and Special Steels Limited",
         "series": "EQ",
         "isin": "INE0XFY01011",
@@ -15015,7 +15015,7 @@
         "source_url": "https://www.screener.in/company/CRESTO/consolidated/",
         "fetched_at": "2026-12-05T04:08:33.323344+00:00",
         "company": "CRESTO TECHNO LIMITED",
-        "series": "EQ",
+        "series": "BE",
         "isin": "INE203Y01012",
         "listing_date": "08-JUL-2020",
         "segment": "MAIN"
@@ -17815,7 +17815,7 @@
         "source_url": "https://www.screener.in/company/DOLLEX/consolidated/",
         "fetched_at": "2026-12-04T22:57:54.288845+00:00",
         "company": "Dollex Agrotech Limited",
-        "series": "EQ",
+        "series": "BE",
         "isin": "INE0JHH01011",
         "listing_date": "11-SEP-2026",
         "segment": "MAIN"
@@ -19666,6 +19666,34 @@
         "series": "EQ",
         "isin": "INE01QM01018",
         "listing_date": "01-JUN-2022",
+        "segment": "MAIN"
+      }
+    },
+    "ENCUBE": {
+      "screen_metrics": {
+        "promoter_holding": null,
+        "promoter_change": null,
+        "fii_holding": null,
+        "dii_holding": null,
+        "public_holding": null,
+        "market_cap_cr": 20296.0,
+        "current_price": 962.0,
+        "stock_pe": 47.5,
+        "book_value": null,
+        "dividend_yield": null,
+        "roce": 30.5,
+        "roe": 25.1,
+        "face_value": 1.0,
+        "high_52w": null,
+        "low_52w": null,
+        "sector": null,
+        "industry": null,
+        "source_url": "https://www.screener.in/company/ENCUBE/consolidated/",
+        "fetched_at": "2026-12-10T07:39:33.024949+00:00",
+        "company": "Encube Ethicals Limited",
+        "series": "EQ",
+        "isin": "INE302V01026",
+        "listing_date": "10-DEC-2026",
         "segment": "MAIN"
       }
     },
@@ -25851,7 +25879,7 @@
         "source_url": "https://www.screener.in/company/HALDER/consolidated/",
         "fetched_at": "2026-12-07T20:57:00.743946+00:00",
         "company": "Halder Venture Limited",
-        "series": "EQ",
+        "series": "BE",
         "isin": "INE115S01010",
         "listing_date": "19-JAN-2026",
         "segment": "MAIN"
@@ -26801,7 +26829,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/HEGRAPHITE/consolidated/",
-        "fetched_at": "2026-12-09T18:09:02.478288+00:00",
+        "fetched_at": "2026-12-10T07:39:47.805742+00:00",
         "company": "HEG Limited",
         "series": "BE",
         "isin": "INE0Y9J01020",
@@ -34280,7 +34308,7 @@
         "fetched_at": "2026-12-09T04:23:39.335230+00:00",
         "company": "Kapston Services Limited",
         "series": "EQ",
-        "isin": "INE542Z01028",
+        "isin": "INE542Z01036",
         "listing_date": "27-MAY-2020",
         "segment": "MAIN"
       }
@@ -35567,7 +35595,7 @@
         "source_url": "https://www.screener.in/company/KMSUGAR/consolidated/",
         "fetched_at": "2026-12-09T18:09:40.732102+00:00",
         "company": "K.M.Sugar Mills Limited",
-        "series": "EQ",
+        "series": "BE",
         "isin": "INE157H01023",
         "listing_date": "31-MAY-2007",
         "segment": "MAIN"
@@ -37316,11 +37344,11 @@
         "fii_holding": 30.84,
         "dii_holding": 11.86,
         "public_holding": 29.85,
-        "market_cap_cr": 136207.0,
-        "current_price": 2521.0,
-        "stock_pe": 102.0,
+        "market_cap_cr": 148078.0,
+        "current_price": 2741.0,
+        "stock_pe": 111.0,
         "book_value": 112.0,
-        "dividend_yield": 0.08,
+        "dividend_yield": 0.07,
         "roce": 17.8,
         "roe": 18.3,
         "face_value": 2.0,
@@ -37329,7 +37357,7 @@
         "sector": "Pharmaceuticals & Biotechnology",
         "industry": "Pharmaceuticals",
         "source_url": "https://www.screener.in/company/LAURUSLABS/consolidated/",
-        "fetched_at": "2026-12-02T07:13:40.924462+00:00",
+        "fetched_at": "2026-12-10T07:40:13.469643+00:00",
         "company": "Laurus Labs Limited",
         "series": "EQ",
         "isin": "INE947Q01028",
@@ -37344,8 +37372,8 @@
         "fii_holding": 0.0,
         "dii_holding": null,
         "public_holding": 41.37,
-        "market_cap_cr": 19.2,
-        "current_price": 11.2,
+        "market_cap_cr": 19.9,
+        "current_price": 11.6,
         "stock_pe": null,
         "book_value": 24.6,
         "dividend_yield": 0.0,
@@ -37357,7 +37385,7 @@
         "sector": "Textiles & Apparels",
         "industry": "Other Textile Products",
         "source_url": "https://www.screener.in/company/LAXMICOT/consolidated/",
-        "fetched_at": "2026-12-02T07:13:41.947044+00:00",
+        "fetched_at": "2026-12-10T07:40:14.449252+00:00",
         "company": "Laxmi Cotspin Limited",
         "series": "EQ",
         "isin": "INE801V01019",
@@ -37372,9 +37400,9 @@
         "fii_holding": 6.57,
         "dii_holding": 10.68,
         "public_holding": 41.0,
-        "market_cap_cr": 1034.0,
-        "current_price": 188.0,
-        "stock_pe": 28.5,
+        "market_cap_cr": 1134.0,
+        "current_price": 206.0,
+        "stock_pe": 31.2,
         "book_value": 48.1,
         "dividend_yield": 0.0,
         "roce": 15.0,
@@ -37385,7 +37413,7 @@
         "sector": "Healthcare Equipment & Supplies",
         "industry": "Medical Equipment & Supplies",
         "source_url": "https://www.screener.in/company/LAXMIDENTL/consolidated/",
-        "fetched_at": "2026-12-02T07:13:42.965934+00:00",
+        "fetched_at": "2026-12-10T07:40:15.432323+00:00",
         "company": "Laxmi Dental Limited",
         "series": "EQ",
         "isin": "INE0WO601020",
@@ -37413,7 +37441,7 @@
         "sector": "Financial Services",
         "industry": "Non Banking Financial Company (NBFC)",
         "source_url": "https://www.screener.in/company/LAXMIINDIA/consolidated/",
-        "fetched_at": "2026-12-02T07:13:43.941305+00:00",
+        "fetched_at": "2026-12-10T07:40:16.371040+00:00",
         "company": "Laxmi India Finance Limited",
         "series": "EQ",
         "isin": "INE06WU01026",
@@ -37428,8 +37456,8 @@
         "fii_holding": 0.0,
         "dii_holding": 0.03,
         "public_holding": 79.26,
-        "market_cap_cr": 60.2,
-        "current_price": 3.57,
+        "market_cap_cr": 62.7,
+        "current_price": 3.72,
         "stock_pe": null,
         "book_value": 0.09,
         "dividend_yield": 0.0,
@@ -37441,7 +37469,7 @@
         "sector": "Other Consumer Services",
         "industry": "Education",
         "source_url": "https://www.screener.in/company/LCCINFOTEC/consolidated/",
-        "fetched_at": "2026-12-02T07:13:44.981773+00:00",
+        "fetched_at": "2026-12-10T07:40:17.352661+00:00",
         "company": "LCC Infotech Limited",
         "series": "EQ",
         "isin": "INE938A01021",
@@ -37456,9 +37484,9 @@
         "fii_holding": 2.32,
         "dii_holding": 1.8,
         "public_holding": 5.6,
-        "market_cap_cr": 3570.0,
-        "current_price": 123.0,
-        "stock_pe": 12.6,
+        "market_cap_cr": 3483.0,
+        "current_price": 120.0,
+        "stock_pe": 12.2,
         "book_value": 43.7,
         "dividend_yield": 0.0,
         "roce": 30.6,
@@ -37469,7 +37497,7 @@
         "sector": "Construction",
         "industry": "Civil Construction",
         "source_url": "https://www.screener.in/company/LCCPROJECT/consolidated/",
-        "fetched_at": "2026-12-02T07:13:45.987070+00:00",
+        "fetched_at": "2026-12-10T07:40:18.349287+00:00",
         "company": "LCC Projects Limited",
         "series": "EQ",
         "isin": "INE1FPN01026",
@@ -37484,9 +37512,9 @@
         "fii_holding": 2.54,
         "dii_holding": 20.94,
         "public_holding": 7.85,
-        "market_cap_cr": 4629.0,
-        "current_price": 438.0,
-        "stock_pe": 20.7,
+        "market_cap_cr": 5125.0,
+        "current_price": 485.0,
+        "stock_pe": 23.0,
         "book_value": 63.2,
         "dividend_yield": 0.0,
         "roce": 43.8,
@@ -37497,7 +37525,7 @@
         "sector": "Industrial Manufacturing",
         "industry": "Industrial Products",
         "source_url": "https://www.screener.in/company/LCL/consolidated/",
-        "fetched_at": "2026-12-02T07:13:46.960418+00:00",
+        "fetched_at": "2026-12-10T07:40:19.285868+00:00",
         "company": "Lohia Corp Limited",
         "series": "EQ",
         "isin": "INE0QJW01029",
@@ -37512,20 +37540,20 @@
         "fii_holding": 19.27,
         "dii_holding": 9.18,
         "public_holding": 15.91,
-        "market_cap_cr": 6148.0,
-        "current_price": 140.0,
-        "stock_pe": 95.4,
+        "market_cap_cr": 6403.0,
+        "current_price": 145.0,
+        "stock_pe": 93.8,
         "book_value": 34.3,
         "dividend_yield": 0.0,
         "roce": 8.34,
-        "roe": 8.09,
+        "roe": 8.66,
         "face_value": 1.0,
         "high_52w": null,
         "low_52w": null,
         "sector": "Commercial Services & Supplies",
         "industry": "Diversified Commercial Services",
         "source_url": "https://www.screener.in/company/LEAPIND/consolidated/",
-        "fetched_at": "2026-12-02T07:13:47.945040+00:00",
+        "fetched_at": "2026-12-10T07:40:20.219885+00:00",
         "company": "LEAP India Limited",
         "series": "EQ",
         "isin": "INE00GO01025",
@@ -37540,9 +37568,9 @@
         "fii_holding": null,
         "dii_holding": null,
         "public_holding": 29.82,
-        "market_cap_cr": 39.8,
-        "current_price": 7.14,
-        "stock_pe": 81.3,
+        "market_cap_cr": 39.3,
+        "current_price": 7.05,
+        "stock_pe": 80.2,
         "book_value": 10.4,
         "dividend_yield": 0.0,
         "roce": 1.02,
@@ -37553,7 +37581,7 @@
         "sector": "IT - Services",
         "industry": "IT Enabled Services",
         "source_url": "https://www.screener.in/company/LEENEE/consolidated/",
-        "fetched_at": "2026-12-02T07:13:48.965962+00:00",
+        "fetched_at": "2026-12-10T07:40:21.207416+00:00",
         "company": "Lee & Nee Softwares Exports Limited",
         "series": "EQ",
         "isin": "INE791B01014",
@@ -37568,8 +37596,8 @@
         "fii_holding": 0.05,
         "dii_holding": 0.0,
         "public_holding": 40.29,
-        "market_cap_cr": 338.0,
-        "current_price": 27.0,
+        "market_cap_cr": 353.0,
+        "current_price": 28.2,
         "stock_pe": null,
         "book_value": 10.5,
         "dividend_yield": 0.0,
@@ -37581,7 +37609,7 @@
         "sector": "Textiles & Apparels",
         "industry": "Other Textile Products",
         "source_url": "https://www.screener.in/company/LEMERITE/consolidated/",
-        "fetched_at": "2026-12-02T07:13:49.992796+00:00",
+        "fetched_at": "2026-12-10T07:40:22.193053+00:00",
         "company": "Le Merite Exports Limited",
         "series": "BE",
         "isin": "INE0G1L01025",
@@ -37596,9 +37624,9 @@
         "fii_holding": 18.27,
         "dii_holding": 14.8,
         "public_holding": 44.58,
-        "market_cap_cr": 9986.0,
-        "current_price": 126.0,
-        "stock_pe": 37.5,
+        "market_cap_cr": 9848.0,
+        "current_price": 124.0,
+        "stock_pe": 36.9,
         "book_value": 18.9,
         "dividend_yield": 0.0,
         "roce": 14.1,
@@ -37609,7 +37637,7 @@
         "sector": "Leisure Services",
         "industry": "Hotels & Resorts",
         "source_url": "https://www.screener.in/company/LEMONTREE/consolidated/",
-        "fetched_at": "2026-12-02T07:13:51.052897+00:00",
+        "fetched_at": "2026-12-10T07:40:23.249886+00:00",
         "company": "Lemon Tree Hotels Limited",
         "series": "EQ",
         "isin": "INE970X01018",
@@ -37624,9 +37652,9 @@
         "fii_holding": 18.26,
         "dii_holding": 26.81,
         "public_holding": 36.99,
-        "market_cap_cr": 125820.0,
-        "current_price": 723.0,
-        "stock_pe": 161.0,
+        "market_cap_cr": 123628.0,
+        "current_price": 711.0,
+        "stock_pe": 158.0,
         "book_value": 53.6,
         "dividend_yield": 0.0,
         "roce": 8.08,
@@ -37637,7 +37665,7 @@
         "sector": "Retailing",
         "industry": "Speciality Retail",
         "source_url": "https://www.screener.in/company/LENSKART/consolidated/",
-        "fetched_at": "2026-12-02T07:13:52.094354+00:00",
+        "fetched_at": "2026-12-10T07:40:24.293726+00:00",
         "company": "Lenskart Solutions Limited",
         "series": "EQ",
         "isin": "INE956O01016",
@@ -37665,7 +37693,7 @@
         "sector": "Consumer Discretionary",
         "industry": "Furniture, Home Furnishing",
         "source_url": "https://www.screener.in/company/LEXUS/consolidated/",
-        "fetched_at": "2026-12-02T07:13:53.078003+00:00",
+        "fetched_at": "2026-12-10T07:40:25.273763+00:00",
         "company": "Lexus Granito (India) Limited",
         "series": "EQ",
         "isin": "INE500X01013",
@@ -37693,7 +37721,7 @@
         "sector": "Financial Services",
         "industry": "Investment Company",
         "source_url": "https://www.screener.in/company/LFIC/consolidated/",
-        "fetched_at": "2026-12-02T07:13:54.065988+00:00",
+        "fetched_at": "2026-12-10T07:40:26.205573+00:00",
         "company": "Lakshmi Finance & Industrial Corporation Limited",
         "series": "EQ",
         "isin": "INE850E01012",
@@ -37708,11 +37736,11 @@
         "fii_holding": 6.05,
         "dii_holding": 13.59,
         "public_holding": 45.51,
-        "market_cap_cr": 5010.0,
-        "current_price": 1571.0,
-        "stock_pe": 15.7,
+        "market_cap_cr": 4889.0,
+        "current_price": 1533.0,
+        "stock_pe": 15.3,
         "book_value": 713.0,
-        "dividend_yield": 1.39,
+        "dividend_yield": 1.43,
         "roce": 19.6,
         "roe": 15.5,
         "face_value": 10.0,
@@ -37721,7 +37749,7 @@
         "sector": "Auto Components",
         "industry": "Auto Components & Equipments",
         "source_url": "https://www.screener.in/company/LGBBROSLTD/consolidated/",
-        "fetched_at": "2026-12-02T07:13:55.107724+00:00",
+        "fetched_at": "2026-12-10T07:40:27.214581+00:00",
         "company": "LG Balakrishnan & Bros Limited",
         "series": "EQ",
         "isin": "INE337A01034",
@@ -37749,7 +37777,7 @@
         "sector": "Consumer Discretionary",
         "industry": "Household Appliances",
         "source_url": "https://www.screener.in/company/LGEINDIA/consolidated/",
-        "fetched_at": "2026-12-02T07:13:56.085696+00:00",
+        "fetched_at": "2026-12-10T07:40:28.151472+00:00",
         "company": "LG Electronics India Limited",
         "series": "EQ",
         "isin": "INE324D01010",
@@ -37764,9 +37792,9 @@
         "fii_holding": 0.1,
         "dii_holding": 0.0,
         "public_holding": 24.93,
-        "market_cap_cr": 1423.0,
-        "current_price": 284.0,
-        "stock_pe": 121.0,
+        "market_cap_cr": 1483.0,
+        "current_price": 296.0,
+        "stock_pe": 126.0,
         "book_value": 13.0,
         "dividend_yield": 0.0,
         "roce": 17.0,
@@ -37777,7 +37805,7 @@
         "sector": "Consumer Durables",
         "industry": "Gems, Jewellery And Watches",
         "source_url": "https://www.screener.in/company/LGHL/consolidated/",
-        "fetched_at": "2026-12-02T07:13:57.102153+00:00",
+        "fetched_at": "2026-12-10T07:40:29.130898+00:00",
         "company": "Laxmi Goldorna House Limited",
         "series": "BE",
         "isin": "INE258Y01016",
@@ -37792,9 +37820,9 @@
         "fii_holding": null,
         "dii_holding": null,
         "public_holding": 67.32,
-        "market_cap_cr": 27.3,
-        "current_price": 10.4,
-        "stock_pe": 15.3,
+        "market_cap_cr": 26.3,
+        "current_price": 10.0,
+        "stock_pe": 14.7,
         "book_value": 33.1,
         "dividend_yield": 0.0,
         "roce": 3.97,
@@ -37805,7 +37833,7 @@
         "sector": "Textiles & Apparels",
         "industry": "Garments & Apparels",
         "source_url": "https://www.screener.in/company/LIBAS/consolidated/",
-        "fetched_at": "2026-12-02T07:13:58.158226+00:00",
+        "fetched_at": "2026-12-10T07:40:30.168584+00:00",
         "company": "Libas Consumer Products Limited",
         "series": "EQ",
         "isin": "INE908V01012",
@@ -37820,9 +37848,9 @@
         "fii_holding": 0.09,
         "dii_holding": null,
         "public_holding": 40.08,
-        "market_cap_cr": 438.0,
-        "current_price": 257.0,
-        "stock_pe": 65.1,
+        "market_cap_cr": 412.0,
+        "current_price": 242.0,
+        "stock_pe": 61.2,
         "book_value": 95.2,
         "dividend_yield": 0.0,
         "roce": 8.81,
@@ -37833,7 +37861,7 @@
         "sector": "Consumer Durables",
         "industry": "Footwear",
         "source_url": "https://www.screener.in/company/LIBERTSHOE/consolidated/",
-        "fetched_at": "2026-12-02T07:13:59.181924+00:00",
+        "fetched_at": "2026-12-10T07:40:31.156717+00:00",
         "company": "Liberty Shoes Limited",
         "series": "EQ",
         "isin": "INE557B01019",
@@ -37848,11 +37876,11 @@
         "fii_holding": 18.93,
         "dii_holding": 21.63,
         "public_holding": 14.19,
-        "market_cap_cr": 32993.0,
-        "current_price": 600.0,
-        "stock_pe": 5.57,
+        "market_cap_cr": 32025.0,
+        "current_price": 582.0,
+        "stock_pe": 5.45,
         "book_value": 798.0,
-        "dividend_yield": 1.65,
+        "dividend_yield": 1.7,
         "roce": 8.59,
         "roe": 14.4,
         "face_value": 2.0,
@@ -37861,7 +37889,7 @@
         "sector": "Finance",
         "industry": "Housing Finance Company",
         "source_url": "https://www.screener.in/company/LICHSGFIN/consolidated/",
-        "fetched_at": "2026-12-02T07:14:00.241196+00:00",
+        "fetched_at": "2026-12-10T07:40:32.198625+00:00",
         "company": "LIC Housing Finance Limited",
         "series": "EQ",
         "isin": "INE115A01026",
@@ -37876,11 +37904,11 @@
         "fii_holding": 1.55,
         "dii_holding": 6.18,
         "public_holding": 2.28,
-        "market_cap_cr": 512957.0,
-        "current_price": 406.0,
-        "stock_pe": 8.23,
+        "market_cap_cr": 517322.0,
+        "current_price": 409.0,
+        "stock_pe": 8.28,
         "book_value": 150.0,
-        "dividend_yield": 2.46,
+        "dividend_yield": 2.42,
         "roce": 35.1,
         "roe": 37.8,
         "face_value": 10.0,
@@ -37889,7 +37917,7 @@
         "sector": "Insurance",
         "industry": "Life Insurance",
         "source_url": "https://www.screener.in/company/LICI/consolidated/",
-        "fetched_at": "2026-12-02T07:14:01.288984+00:00",
+        "fetched_at": "2026-12-10T07:40:33.193291+00:00",
         "company": "Life Insurance Corporation Of India",
         "series": "EQ",
         "isin": "INE0J1Y01017",
@@ -37904,9 +37932,9 @@
         "fii_holding": 0.11,
         "dii_holding": null,
         "public_holding": 29.65,
-        "market_cap_cr": 759.0,
-        "current_price": 192.0,
-        "stock_pe": 28.0,
+        "market_cap_cr": 771.0,
+        "current_price": 195.0,
+        "stock_pe": 28.4,
         "book_value": 108.0,
         "dividend_yield": 0.0,
         "roce": 13.7,
@@ -37917,7 +37945,7 @@
         "sector": "Construction",
         "industry": "Civil Construction",
         "source_url": "https://www.screener.in/company/LIKHITHA/consolidated/",
-        "fetched_at": "2026-12-02T07:14:02.314829+00:00",
+        "fetched_at": "2026-12-10T07:40:34.178744+00:00",
         "company": "Likhitha Infrastructure Limited",
         "series": "EQ",
         "isin": "INE060901027",
@@ -37932,11 +37960,11 @@
         "fii_holding": 0.79,
         "dii_holding": 0.0,
         "public_holding": 37.99,
-        "market_cap_cr": 525.0,
-        "current_price": 88.2,
-        "stock_pe": 19.3,
+        "market_cap_cr": 522.0,
+        "current_price": 87.7,
+        "stock_pe": 19.2,
         "book_value": 43.5,
-        "dividend_yield": 1.69,
+        "dividend_yield": 1.72,
         "roce": 19.1,
         "roe": 13.2,
         "face_value": 5.0,
@@ -37945,7 +37973,7 @@
         "sector": "Household Products",
         "industry": "Stationary",
         "source_url": "https://www.screener.in/company/LINC/consolidated/",
-        "fetched_at": "2026-12-02T07:14:03.394872+00:00",
+        "fetched_at": "2026-12-10T07:40:35.260203+00:00",
         "company": "Linc Limited",
         "series": "EQ",
         "isin": "INE802B01027",
@@ -37960,9 +37988,9 @@
         "fii_holding": 4.55,
         "dii_holding": 0.02,
         "public_holding": 45.65,
-        "market_cap_cr": 1019.0,
-        "current_price": 509.0,
-        "stock_pe": 10.5,
+        "market_cap_cr": 1026.0,
+        "current_price": 512.0,
+        "stock_pe": 10.6,
         "book_value": 405.0,
         "dividend_yield": 0.35,
         "roce": 16.0,
@@ -37973,7 +38001,7 @@
         "sector": "Pharmaceuticals & Biotechnology",
         "industry": "Pharmaceuticals",
         "source_url": "https://www.screener.in/company/LINCOLN/consolidated/",
-        "fetched_at": "2026-12-02T07:14:04.444340+00:00",
+        "fetched_at": "2026-12-10T07:40:36.268170+00:00",
         "company": "Lincoln Pharmaceuticals Limited",
         "series": "EQ",
         "isin": "INE405C01035",
@@ -37988,9 +38016,9 @@
         "fii_holding": 2.12,
         "dii_holding": 6.74,
         "public_holding": 16.14,
-        "market_cap_cr": 57551.0,
-        "current_price": 6748.0,
-        "stock_pe": 116.0,
+        "market_cap_cr": 55042.0,
+        "current_price": 6454.0,
+        "stock_pe": 111.0,
         "book_value": 515.0,
         "dividend_yield": 0.06,
         "roce": 18.2,
@@ -38001,7 +38029,7 @@
         "sector": "Chemicals & Petrochemicals",
         "industry": "Industrial Gases",
         "source_url": "https://www.screener.in/company/LINDEINDIA/consolidated/",
-        "fetched_at": "2026-12-02T07:14:05.450206+00:00",
+        "fetched_at": "2026-12-10T07:40:37.257157+00:00",
         "company": "Linde India Limited",
         "series": "EQ",
         "isin": "INE473A01011",
@@ -38016,11 +38044,11 @@
         "fii_holding": 3.92,
         "dii_holding": 0.0,
         "public_holding": 24.01,
-        "market_cap_cr": 115.0,
-        "current_price": 13.9,
-        "stock_pe": 19.5,
+        "market_cap_cr": 111.0,
+        "current_price": 13.4,
+        "stock_pe": 18.8,
         "book_value": 14.5,
-        "dividend_yield": 1.45,
+        "dividend_yield": 1.49,
         "roce": 13.5,
         "roe": 10.5,
         "face_value": 2.0,
@@ -38029,7 +38057,7 @@
         "sector": "Capital Markets",
         "industry": "Stockbroking & Allied",
         "source_url": "https://www.screener.in/company/LKPSEC/consolidated/",
-        "fetched_at": "2026-12-02T07:14:06.496650+00:00",
+        "fetched_at": "2026-12-10T07:40:38.256500+00:00",
         "company": "LKP Securities Limited",
         "series": "EQ",
         "isin": "INE341H01023",
@@ -38044,9 +38072,9 @@
         "fii_holding": 2.84,
         "dii_holding": 0.23,
         "public_holding": 56.85,
-        "market_cap_cr": 12581.0,
-        "current_price": 81.1,
-        "stock_pe": 56.5,
+        "market_cap_cr": 12659.0,
+        "current_price": 81.6,
+        "stock_pe": 56.8,
         "book_value": 15.4,
         "dividend_yield": 0.31,
         "roce": 16.1,
@@ -38057,7 +38085,7 @@
         "sector": "Industrial Manufacturing",
         "industry": "Industrial Products",
         "source_url": "https://www.screener.in/company/LLOYDSENGG/consolidated/",
-        "fetched_at": "2026-12-02T07:14:08.551237+00:00",
+        "fetched_at": "2026-12-10T07:40:40.289325+00:00",
         "company": "LLOYDS ENGINEERING WORKS LIMITED",
         "series": "EQ",
         "isin": "INE093R01011",
@@ -38072,9 +38100,9 @@
         "fii_holding": 0.71,
         "dii_holding": 0.14,
         "public_holding": 36.42,
-        "market_cap_cr": 9063.0,
-        "current_price": 59.3,
-        "stock_pe": 86.9,
+        "market_cap_cr": 9136.0,
+        "current_price": 59.8,
+        "stock_pe": 87.6,
         "book_value": 37.5,
         "dividend_yield": 0.25,
         "roce": 3.67,
@@ -38085,7 +38113,7 @@
         "sector": "Metals & Minerals Trading",
         "industry": "Trading - Metals",
         "source_url": "https://www.screener.in/company/LLOYDSENT/consolidated/",
-        "fetched_at": "2026-12-02T07:14:09.593211+00:00",
+        "fetched_at": "2026-12-10T07:40:41.288168+00:00",
         "company": "Lloyds Enterprises Limited",
         "series": "EQ",
         "isin": "INE080I01025",
@@ -38100,11 +38128,11 @@
         "fii_holding": 1.93,
         "dii_holding": 2.13,
         "public_holding": 34.25,
-        "market_cap_cr": 86203.0,
-        "current_price": 1531.0,
-        "stock_pe": 16.5,
+        "market_cap_cr": 92230.0,
+        "current_price": 1638.0,
+        "stock_pe": 17.6,
         "book_value": 288.0,
-        "dividend_yield": 0.07,
+        "dividend_yield": 0.06,
         "roce": 27.3,
         "roe": 36.6,
         "face_value": 1.0,
@@ -38113,7 +38141,7 @@
         "sector": "Minerals & Mining",
         "industry": "Industrial Minerals",
         "source_url": "https://www.screener.in/company/LLOYDSME/consolidated/",
-        "fetched_at": "2026-12-02T07:14:11.510803+00:00",
+        "fetched_at": "2026-12-10T07:40:42.295468+00:00",
         "company": "Lloyds Metals And Energy Limited",
         "series": "EQ",
         "isin": "INE281B01032",
@@ -38128,11 +38156,11 @@
         "fii_holding": 5.41,
         "dii_holding": 9.49,
         "public_holding": 54.27,
-        "market_cap_cr": 18024.0,
-        "current_price": 16872.0,
-        "stock_pe": 84.6,
+        "market_cap_cr": 19664.0,
+        "current_price": 18407.0,
+        "stock_pe": 92.2,
         "book_value": 2845.0,
-        "dividend_yield": 0.2,
+        "dividend_yield": 0.18,
         "roce": 5.58,
         "roe": 4.05,
         "face_value": 10.0,
@@ -38141,7 +38169,7 @@
         "sector": "Industrial Manufacturing",
         "industry": "Industrial Products",
         "source_url": "https://www.screener.in/company/LMW/consolidated/",
-        "fetched_at": "2026-12-02T07:14:12.554118+00:00",
+        "fetched_at": "2026-12-10T07:40:43.291915+00:00",
         "company": "LMW Limited",
         "series": "EQ",
         "isin": "INE269B01029",
@@ -38156,11 +38184,11 @@
         "fii_holding": 25.33,
         "dii_holding": 2.55,
         "public_holding": 1.82,
-        "market_cap_cr": 125762.0,
-        "current_price": 1258.0,
-        "stock_pe": 28.9,
+        "market_cap_cr": 118140.0,
+        "current_price": 1182.0,
+        "stock_pe": 27.2,
         "book_value": 253.0,
-        "dividend_yield": 0.33,
+        "dividend_yield": 0.36,
         "roce": 16.4,
         "roe": 15.6,
         "face_value": 10.0,
@@ -38169,7 +38197,7 @@
         "sector": "Realty",
         "industry": "Residential, Commercial Projects",
         "source_url": "https://www.screener.in/company/LODHA/consolidated/",
-        "fetched_at": "2026-12-02T07:14:14.604942+00:00",
+        "fetched_at": "2026-12-10T07:40:45.285630+00:00",
         "company": "Lodha Developers Limited",
         "series": "EQ",
         "isin": "INE670K01029",
@@ -38197,7 +38225,7 @@
         "sector": "Industrials",
         "industry": "Industrial Products",
         "source_url": "https://www.screener.in/company/LOKESHMACH/consolidated/",
-        "fetched_at": "2026-12-02T07:14:15.597799+00:00",
+        "fetched_at": "2026-12-10T07:40:46.265563+00:00",
         "company": "Lokesh Machines Limited",
         "series": "EQ",
         "isin": "INE397H01017",
@@ -38225,7 +38253,7 @@
         "sector": "Commodities",
         "industry": "Commodity Chemicals",
         "source_url": "https://www.screener.in/company/LORDSCHLO/consolidated/",
-        "fetched_at": "2026-12-02T07:14:16.614534+00:00",
+        "fetched_at": "2026-12-10T07:40:47.230596+00:00",
         "company": "Lords Chloro Alkali Limited",
         "series": "EQ",
         "isin": "INE846D01012",
@@ -38240,9 +38268,9 @@
         "fii_holding": 0.01,
         "dii_holding": 0.03,
         "public_holding": 27.88,
-        "market_cap_cr": 679.0,
-        "current_price": 529.0,
-        "stock_pe": 63.2,
+        "market_cap_cr": 683.0,
+        "current_price": 532.0,
+        "stock_pe": 63.6,
         "book_value": 30.5,
         "dividend_yield": 0.0,
         "roce": null,
@@ -38253,7 +38281,7 @@
         "sector": "Food Products",
         "industry": "Packaged Foods",
         "source_url": "https://www.screener.in/company/LOTUSCHO/consolidated/",
-        "fetched_at": "2026-12-02T07:14:17.638463+00:00",
+        "fetched_at": "2026-12-10T07:40:48.227364+00:00",
         "company": "Lotus Chocolate Company Limited",
         "series": "EQ",
         "isin": "INE026D01011",
@@ -38268,9 +38296,9 @@
         "fii_holding": 4.18,
         "dii_holding": 0.88,
         "public_holding": 15.07,
-        "market_cap_cr": 11270.0,
-        "current_price": 231.0,
-        "stock_pe": 38.5,
+        "market_cap_cr": 10884.0,
+        "current_price": 223.0,
+        "stock_pe": 37.2,
         "book_value": 41.6,
         "dividend_yield": 0.22,
         "roce": 21.2,
@@ -38281,7 +38309,7 @@
         "sector": "Realty",
         "industry": "Residential, Commercial Projects",
         "source_url": "https://www.screener.in/company/LOTUSDEV/consolidated/",
-        "fetched_at": "2026-12-02T07:14:18.666670+00:00",
+        "fetched_at": "2026-12-10T07:40:49.219561+00:00",
         "company": "Sri Lotus Developers and Realty Limited",
         "series": "EQ",
         "isin": "INE0V9Q01010",
@@ -38309,7 +38337,7 @@
         "sector": "Healthcare",
         "industry": "Hospital",
         "source_url": "https://www.screener.in/company/LOTUSEYE/consolidated/",
-        "fetched_at": "2026-12-02T07:14:19.651690+00:00",
+        "fetched_at": "2026-12-10T07:40:50.156580+00:00",
         "company": "Lotus Eye Hospital and Institute Limited",
         "series": "EQ",
         "isin": "INE947I01017",
@@ -38337,7 +38365,7 @@
         "sector": "Consumer Discretionary",
         "industry": "Garments & Apparels",
         "source_url": "https://www.screener.in/company/LOVABLE/consolidated/",
-        "fetched_at": "2026-12-02T07:14:20.677021+00:00",
+        "fetched_at": "2026-12-10T07:40:51.169246+00:00",
         "company": "Lovable Lingerie Limited",
         "series": "EQ",
         "isin": "INE597L01014",
@@ -38352,8 +38380,8 @@
         "fii_holding": null,
         "dii_holding": 0.04,
         "public_holding": 26.46,
-        "market_cap_cr": 110.0,
-        "current_price": 229.0,
+        "market_cap_cr": 104.0,
+        "current_price": 216.0,
         "stock_pe": null,
         "book_value": 421.0,
         "dividend_yield": 0.0,
@@ -38365,7 +38393,7 @@
         "sector": "Textiles & Apparels",
         "industry": "Other Textile Products",
         "source_url": "https://www.screener.in/company/LOYALTEX/consolidated/",
-        "fetched_at": "2026-12-02T07:14:21.726577+00:00",
+        "fetched_at": "2026-12-10T07:40:52.161607+00:00",
         "company": "Loyal Textile Mills Limited",
         "series": "EQ",
         "isin": "INE970D01010",
@@ -38393,7 +38421,7 @@
         "sector": "Consumer Discretionary",
         "industry": "Real Estate related services",
         "source_url": "https://www.screener.in/company/LPDC/consolidated/",
-        "fetched_at": "2026-12-02T07:14:22.712378+00:00",
+        "fetched_at": "2026-12-10T07:40:53.111094+00:00",
         "company": "Landmark Property Development Company Limited",
         "series": "EQ",
         "isin": "INE197J01017",
@@ -38408,9 +38436,9 @@
         "fii_holding": 19.22,
         "dii_holding": 42.85,
         "public_holding": 37.66,
-        "market_cap_cr": 566568.0,
-        "current_price": 4118.0,
-        "stock_pe": 30.0,
+        "market_cap_cr": 568322.0,
+        "current_price": 4130.0,
+        "stock_pe": 30.1,
         "book_value": 821.0,
         "dividend_yield": 0.92,
         "roce": 14.6,
@@ -38421,7 +38449,7 @@
         "sector": "Construction",
         "industry": "Civil Construction",
         "source_url": "https://www.screener.in/company/LT/consolidated/",
-        "fetched_at": "2026-12-02T07:14:24.785470+00:00",
+        "fetched_at": "2026-12-10T07:40:55.108354+00:00",
         "company": "Larsen & Toubro Limited",
         "series": "EQ",
         "isin": "INE018A01030",
@@ -38436,11 +38464,11 @@
         "fii_holding": 7.38,
         "dii_holding": 15.8,
         "public_holding": 10.9,
-        "market_cap_cr": 68000.0,
-        "current_price": 271.0,
-        "stock_pe": 19.7,
+        "market_cap_cr": 66852.0,
+        "current_price": 267.0,
+        "stock_pe": 19.4,
         "book_value": 117.0,
-        "dividend_yield": 1.02,
+        "dividend_yield": 1.03,
         "roce": 8.4,
         "roe": 11.2,
         "face_value": 10.0,
@@ -38449,7 +38477,7 @@
         "sector": "Finance",
         "industry": "Non Banking Financial Company (NBFC)",
         "source_url": "https://www.screener.in/company/LTF/consolidated/",
-        "fetched_at": "2026-12-02T07:14:25.876737+00:00",
+        "fetched_at": "2026-12-10T07:40:56.187436+00:00",
         "company": "L&T Finance Limited",
         "series": "EQ",
         "isin": "INE498L01015",
@@ -38464,11 +38492,11 @@
         "fii_holding": 8.3,
         "dii_holding": 11.22,
         "public_holding": 29.46,
-        "market_cap_cr": 14130.0,
-        "current_price": 407.0,
-        "stock_pe": 21.5,
+        "market_cap_cr": 14559.0,
+        "current_price": 419.0,
+        "stock_pe": 22.2,
         "book_value": 141.0,
-        "dividend_yield": 0.73,
+        "dividend_yield": 0.71,
         "roce": 17.6,
         "roe": 14.8,
         "face_value": 1.0,
@@ -38477,7 +38505,7 @@
         "sector": "Agricultural Food & other Products",
         "industry": "Other Agricultural Products",
         "source_url": "https://www.screener.in/company/LTFOODS/consolidated/",
-        "fetched_at": "2026-12-02T07:14:26.929653+00:00",
+        "fetched_at": "2026-12-10T07:40:57.212792+00:00",
         "company": "LT Foods Limited",
         "series": "EQ",
         "isin": "INE818H01020",
@@ -38492,11 +38520,11 @@
         "fii_holding": 6.15,
         "dii_holding": 16.84,
         "public_holding": 7.94,
-        "market_cap_cr": 125125.0,
-        "current_price": 4218.0,
-        "stock_pe": 22.3,
+        "market_cap_cr": 133376.0,
+        "current_price": 4496.0,
+        "stock_pe": 23.8,
         "book_value": 872.0,
-        "dividend_yield": 1.75,
+        "dividend_yield": 1.67,
         "roce": 29.6,
         "roe": 23.1,
         "face_value": 1.0,
@@ -38505,7 +38533,7 @@
         "sector": "IT - Software",
         "industry": "Computers - Software & Consulting",
         "source_url": "https://www.screener.in/company/LTM/consolidated/",
-        "fetched_at": "2026-12-02T07:14:27.990558+00:00",
+        "fetched_at": "2026-12-10T07:40:58.248790+00:00",
         "company": "LTM Limited",
         "series": "EQ",
         "isin": "INE214T01019",
@@ -38520,11 +38548,11 @@
         "fii_holding": 4.43,
         "dii_holding": 13.76,
         "public_holding": 8.29,
-        "market_cap_cr": 46133.0,
-        "current_price": 4348.0,
-        "stock_pe": 33.1,
+        "market_cap_cr": 47861.0,
+        "current_price": 4511.0,
+        "stock_pe": 34.3,
         "book_value": 667.0,
-        "dividend_yield": 1.33,
+        "dividend_yield": 1.28,
         "roce": 26.7,
         "roe": 21.5,
         "face_value": 2.0,
@@ -38533,7 +38561,7 @@
         "sector": "IT - Services",
         "industry": "IT Enabled Services",
         "source_url": "https://www.screener.in/company/LTTS/consolidated/",
-        "fetched_at": "2026-12-02T07:14:29.034301+00:00",
+        "fetched_at": "2026-12-10T07:40:59.252172+00:00",
         "company": "L&T Technology Services Limited",
         "series": "EQ",
         "isin": "INE010V01017",
@@ -38548,11 +38576,11 @@
         "fii_holding": 1.73,
         "dii_holding": 7.69,
         "public_holding": 15.58,
-        "market_cap_cr": 5168.0,
-        "current_price": 5527.0,
-        "stock_pe": 23.8,
+        "market_cap_cr": 5027.0,
+        "current_price": 5376.0,
+        "stock_pe": 23.1,
         "book_value": 1037.0,
-        "dividend_yield": 0.98,
+        "dividend_yield": 1.01,
         "roce": 17.7,
         "roe": 22.0,
         "face_value": 10.0,
@@ -38561,7 +38589,7 @@
         "sector": "Auto Components",
         "industry": "Auto Components & Equipments",
         "source_url": "https://www.screener.in/company/LUMAXIND/consolidated/",
-        "fetched_at": "2026-12-02T07:14:30.112655+00:00",
+        "fetched_at": "2026-12-10T07:41:00.295115+00:00",
         "company": "Lumax Industries Limited",
         "series": "EQ",
         "isin": "INE162B01018",
@@ -38576,11 +38604,11 @@
         "fii_holding": 8.89,
         "dii_holding": 17.12,
         "public_holding": 18.0,
-        "market_cap_cr": 16381.0,
-        "current_price": 2403.0,
-        "stock_pe": 44.2,
+        "market_cap_cr": 15813.0,
+        "current_price": 2320.0,
+        "stock_pe": 42.7,
         "book_value": 206.0,
-        "dividend_yield": 0.23,
+        "dividend_yield": 0.24,
         "roce": 21.2,
         "roe": 26.4,
         "face_value": 2.0,
@@ -38589,7 +38617,7 @@
         "sector": "Auto Components",
         "industry": "Auto Components & Equipments",
         "source_url": "https://www.screener.in/company/LUMAXTECH/consolidated/",
-        "fetched_at": "2026-12-02T07:14:31.146970+00:00",
+        "fetched_at": "2026-12-10T07:41:01.309664+00:00",
         "company": "Lumax Auto Technologies Limited",
         "series": "EQ",
         "isin": "INE872H01027",
@@ -38604,9 +38632,9 @@
         "fii_holding": 1.33,
         "dii_holding": 10.11,
         "public_holding": 16.6,
-        "market_cap_cr": 2711.0,
-        "current_price": 89.0,
-        "stock_pe": 15.3,
+        "market_cap_cr": 2705.0,
+        "current_price": 88.8,
+        "stock_pe": 15.2,
         "book_value": 42.6,
         "dividend_yield": 0.0,
         "roce": 26.6,
@@ -38617,7 +38645,7 @@
         "sector": "Industrial Products",
         "industry": "Cables - Electricals",
         "source_url": "https://www.screener.in/company/LUMINO/consolidated/",
-        "fetched_at": "2026-12-02T07:14:32.125486+00:00",
+        "fetched_at": "2026-12-10T07:41:02.251543+00:00",
         "company": "Lumino Industries Limited",
         "series": "EQ",
         "isin": "INE185Q01025",
@@ -38632,11 +38660,11 @@
         "fii_holding": 23.28,
         "dii_holding": 23.78,
         "public_holding": 6.08,
-        "market_cap_cr": 97392.0,
-        "current_price": 2130.0,
-        "stock_pe": 17.3,
+        "market_cap_cr": 96093.0,
+        "current_price": 2101.0,
+        "stock_pe": 17.1,
         "book_value": 526.0,
-        "dividend_yield": 0.84,
+        "dividend_yield": 0.85,
         "roce": 29.9,
         "roe": 28.7,
         "face_value": 2.0,
@@ -38645,7 +38673,7 @@
         "sector": "Pharmaceuticals & Biotechnology",
         "industry": "Pharmaceuticals",
         "source_url": "https://www.screener.in/company/LUPIN/consolidated/",
-        "fetched_at": "2026-12-02T07:14:33.185559+00:00",
+        "fetched_at": "2026-12-10T07:41:03.265521+00:00",
         "company": "Lupin Limited",
         "series": "EQ",
         "isin": "INE326A01037",
@@ -38660,11 +38688,11 @@
         "fii_holding": 0.63,
         "dii_holding": 4.75,
         "public_holding": 20.42,
-        "market_cap_cr": 3410.0,
-        "current_price": 1134.0,
-        "stock_pe": 31.9,
+        "market_cap_cr": 3683.0,
+        "current_price": 1225.0,
+        "stock_pe": 34.5,
         "book_value": 625.0,
-        "dividend_yield": 0.18,
+        "dividend_yield": 0.17,
         "roce": 7.96,
         "roe": 5.94,
         "face_value": 2.0,
@@ -38673,7 +38701,7 @@
         "sector": "Textiles & Apparels",
         "industry": "Garments & Apparels",
         "source_url": "https://www.screener.in/company/LUXIND/consolidated/",
-        "fetched_at": "2026-12-02T07:14:34.253318+00:00",
+        "fetched_at": "2026-12-10T07:41:04.263827+00:00",
         "company": "Lux Industries Limited",
         "series": "EQ",
         "isin": "INE150G01020",
@@ -38688,11 +38716,11 @@
         "fii_holding": 0.93,
         "dii_holding": 3.06,
         "public_holding": 26.85,
-        "market_cap_cr": 4177.0,
-        "current_price": 150.0,
-        "stock_pe": 24.3,
+        "market_cap_cr": 4255.0,
+        "current_price": 153.0,
+        "stock_pe": 24.8,
         "book_value": 75.9,
-        "dividend_yield": 0.2,
+        "dividend_yield": 0.19,
         "roce": 4.72,
         "roe": 4.11,
         "face_value": 2.0,
@@ -38701,7 +38729,7 @@
         "sector": "Chemicals & Petrochemicals",
         "industry": "Specialty Chemicals",
         "source_url": "https://www.screener.in/company/LXCHEM/consolidated/",
-        "fetched_at": "2026-12-02T07:14:35.302400+00:00",
+        "fetched_at": "2026-12-10T07:41:05.313389+00:00",
         "company": "Laxmi Organic Industries Limited",
         "series": "EQ",
         "isin": "INE576O01020",
@@ -38716,8 +38744,8 @@
         "fii_holding": 0.15,
         "dii_holding": 0.66,
         "public_holding": 40.73,
-        "market_cap_cr": 275.0,
-        "current_price": 76.1,
+        "market_cap_cr": 270.0,
+        "current_price": 74.6,
         "stock_pe": null,
         "book_value": 26.5,
         "dividend_yield": 0.0,
@@ -38729,7 +38757,7 @@
         "sector": "Pharmaceuticals & Biotechnology",
         "industry": "Pharmaceuticals",
         "source_url": "https://www.screener.in/company/LYKALABS/consolidated/",
-        "fetched_at": "2026-12-02T07:14:36.371550+00:00",
+        "fetched_at": "2026-12-10T07:41:06.315372+00:00",
         "company": "Lyka Labs Limited",
         "series": "EQ",
         "isin": "INE933A01014",
@@ -38744,11 +38772,11 @@
         "fii_holding": 33.34,
         "dii_holding": 34.19,
         "public_holding": 10.5,
-        "market_cap_cr": 422936.0,
-        "current_price": 3401.0,
-        "stock_pe": 21.1,
+        "market_cap_cr": 425100.0,
+        "current_price": 3418.0,
+        "stock_pe": 21.2,
         "book_value": 787.0,
-        "dividend_yield": 0.98,
+        "dividend_yield": 0.97,
         "roce": 15.1,
         "roe": 20.3,
         "face_value": 5.0,
@@ -38757,7 +38785,7 @@
         "sector": "Automobiles",
         "industry": "Passenger Cars & Utility Vehicles",
         "source_url": "https://www.screener.in/company/M&M/consolidated/",
-        "fetched_at": "2026-12-02T07:14:37.429424+00:00",
+        "fetched_at": "2026-12-10T07:41:07.318148+00:00",
         "company": "Mahindra & Mahindra Limited",
         "series": "EQ",
         "isin": "INE101A01026",
@@ -38772,11 +38800,11 @@
         "fii_holding": 9.95,
         "dii_holding": 31.56,
         "public_holding": 5.97,
-        "market_cap_cr": 39641.0,
-        "current_price": 285.0,
-        "stock_pe": 10.8,
+        "market_cap_cr": 37827.0,
+        "current_price": 272.0,
+        "stock_pe": 10.2,
         "book_value": 198.0,
-        "dividend_yield": 2.61,
+        "dividend_yield": 2.73,
         "roce": 8.72,
         "roe": 12.3,
         "face_value": 2.0,
@@ -38785,7 +38813,7 @@
         "sector": "Finance",
         "industry": "Non Banking Financial Company (NBFC)",
         "source_url": "https://www.screener.in/company/M&MFIN/consolidated/",
-        "fetched_at": "2026-12-02T07:14:38.492731+00:00",
+        "fetched_at": "2026-12-10T07:41:08.319933+00:00",
         "company": "Mahindra & Mahindra Financial Services Limited",
         "series": "EQ",
         "isin": "INE774D01024",
@@ -38800,9 +38828,9 @@
         "fii_holding": 0.05,
         "dii_holding": 1.59,
         "public_holding": 42.53,
-        "market_cap_cr": 597.0,
-        "current_price": 99.5,
-        "stock_pe": 785.0,
+        "market_cap_cr": 570.0,
+        "current_price": 95.0,
+        "stock_pe": 750.0,
         "book_value": 4.81,
         "dividend_yield": 0.0,
         "roce": null,
@@ -38813,7 +38841,7 @@
         "sector": "Non - Ferrous Metals",
         "industry": "Aluminium",
         "source_url": "https://www.screener.in/company/MAANALU/consolidated/",
-        "fetched_at": "2026-12-02T07:14:39.509834+00:00",
+        "fetched_at": "2026-12-10T07:41:09.316160+00:00",
         "company": "Maan Aluminium Limited",
         "series": "EQ",
         "isin": "INE215I01027",
@@ -38828,11 +38856,11 @@
         "fii_holding": 0.65,
         "dii_holding": 0.97,
         "public_holding": 25.16,
-        "market_cap_cr": 2479.0,
-        "current_price": 2478.0,
+        "market_cap_cr": 2584.0,
+        "current_price": 2583.0,
         "stock_pe": null,
         "book_value": null,
-        "dividend_yield": 0.07,
+        "dividend_yield": 0.06,
         "roce": null,
         "roe": null,
         "face_value": 10.0,
@@ -38841,7 +38869,7 @@
         "sector": "Industrial Manufacturing",
         "industry": "Industrial Products",
         "source_url": "https://www.screener.in/company/MACPOWER/consolidated/",
-        "fetched_at": "2026-12-02T07:14:41.476488+00:00",
+        "fetched_at": "2026-12-10T07:41:11.247715+00:00",
         "company": "Macpower CNC Machines Limited",
         "series": "EQ",
         "isin": "INE155Z01011",
@@ -38856,8 +38884,8 @@
         "fii_holding": 0.0,
         "dii_holding": 0.59,
         "public_holding": 53.63,
-        "market_cap_cr": 30.9,
-        "current_price": 34.5,
+        "market_cap_cr": 29.4,
+        "current_price": 32.9,
         "stock_pe": null,
         "book_value": 135.0,
         "dividend_yield": 0.0,
@@ -38869,7 +38897,7 @@
         "sector": "Consumer Durables",
         "industry": "Granites & Marbles",
         "source_url": "https://www.screener.in/company/MADHAV/consolidated/",
-        "fetched_at": "2026-12-02T07:14:42.502044+00:00",
+        "fetched_at": "2026-12-10T07:41:12.221599+00:00",
         "company": "Madhav Marbles and Granites Limited",
         "series": "EQ",
         "isin": "INE925C01016",
@@ -38884,9 +38912,9 @@
         "fii_holding": null,
         "dii_holding": 0.04,
         "public_holding": 31.14,
-        "market_cap_cr": 214.0,
-        "current_price": 7.93,
-        "stock_pe": 12.1,
+        "market_cap_cr": 206.0,
+        "current_price": 7.65,
+        "stock_pe": 11.7,
         "book_value": 9.26,
         "dividend_yield": 0.0,
         "roce": 15.0,
@@ -38897,7 +38925,7 @@
         "sector": "Construction",
         "industry": "Civil Construction",
         "source_url": "https://www.screener.in/company/MADHAVIPL/consolidated/",
-        "fetched_at": "2026-12-02T07:14:44.566555+00:00",
+        "fetched_at": "2026-12-10T07:41:14.182220+00:00",
         "company": "Madhav Infra Projects Limited",
         "series": "EQ",
         "isin": "INE631R01026",
@@ -38913,7 +38941,7 @@
         "dii_holding": null,
         "public_holding": 40.92,
         "market_cap_cr": 31.1,
-        "current_price": 4.21,
+        "current_price": 4.22,
         "stock_pe": null,
         "book_value": -255.0,
         "dividend_yield": 0.0,
@@ -38925,7 +38953,7 @@
         "sector": "Construction",
         "industry": "Civil Construction",
         "source_url": "https://www.screener.in/company/MADHUCON/consolidated/",
-        "fetched_at": "2026-12-02T07:14:45.643090+00:00",
+        "fetched_at": "2026-12-10T07:41:15.271811+00:00",
         "company": "Madhucon Projects Limited",
         "series": "EQ",
         "isin": "INE378D01032",
@@ -38953,7 +38981,7 @@
         "sector": "Commodities",
         "industry": "Fertilizers",
         "source_url": "https://www.screener.in/company/MADRASFERT/consolidated/",
-        "fetched_at": "2026-12-02T07:14:48.629686+00:00",
+        "fetched_at": "2026-12-10T07:41:18.145426+00:00",
         "company": "Madras Fertilizers Limited",
         "series": "EQ",
         "isin": "INE414A01015",
@@ -38968,11 +38996,11 @@
         "fii_holding": 0.34,
         "dii_holding": 0.01,
         "public_holding": 30.35,
-        "market_cap_cr": 916.0,
-        "current_price": 127.0,
-        "stock_pe": 18.8,
+        "market_cap_cr": 913.0,
+        "current_price": 126.0,
+        "stock_pe": 18.7,
         "book_value": 114.0,
-        "dividend_yield": 1.96,
+        "dividend_yield": 1.97,
         "roce": 12.8,
         "roe": 12.1,
         "face_value": 2.0,
@@ -38981,7 +39009,7 @@
         "sector": "Textiles & Apparels",
         "industry": "Other Textile Products",
         "source_url": "https://www.screener.in/company/MAFATIND/consolidated/",
-        "fetched_at": "2026-12-02T07:14:49.655212+00:00",
+        "fetched_at": "2026-12-10T07:41:19.144737+00:00",
         "company": "Mafatlal Industries Limited",
         "series": "EQ",
         "isin": "INE270B01035",
@@ -39009,7 +39037,7 @@
         "sector": "Fast Moving Consumer Goods",
         "industry": "Sugar",
         "source_url": "https://www.screener.in/company/MAGADSUGAR/consolidated/",
-        "fetched_at": "2026-12-02T07:14:50.659561+00:00",
+        "fetched_at": "2026-12-10T07:41:20.110694+00:00",
         "company": "Magadh Sugar & Energy Limited",
         "series": "EQ",
         "isin": "INE347W01011",
@@ -39024,8 +39052,8 @@
         "fii_holding": 0.0,
         "dii_holding": 2.92,
         "public_holding": 41.87,
-        "market_cap_cr": 127.0,
-        "current_price": 18.5,
+        "market_cap_cr": 126.0,
+        "current_price": 18.4,
         "stock_pe": null,
         "book_value": 99.6,
         "dividend_yield": 0.0,
@@ -39037,7 +39065,7 @@
         "sector": "Paper, Forest & Jute Products",
         "industry": "Paper & Paper Products",
         "source_url": "https://www.screener.in/company/MAGNUM/consolidated/",
-        "fetched_at": "2026-12-02T07:14:51.694445+00:00",
+        "fetched_at": "2026-12-10T07:41:21.140794+00:00",
         "company": "Magnum Ventures Limited",
         "series": "EQ",
         "isin": "INE387I01016",
@@ -39052,11 +39080,11 @@
         "fii_holding": 6.5,
         "dii_holding": 13.76,
         "public_holding": 6.14,
-        "market_cap_cr": 76069.0,
-        "current_price": 98.9,
-        "stock_pe": 9.53,
+        "market_cap_cr": 81615.0,
+        "current_price": 106.0,
+        "stock_pe": 10.2,
         "book_value": 48.6,
-        "dividend_yield": 2.2,
+        "dividend_yield": 2.03,
         "roce": 6.03,
         "roe": 22.6,
         "face_value": 10.0,
@@ -39065,7 +39093,7 @@
         "sector": "Banks",
         "industry": "Public Sector Bank",
         "source_url": "https://www.screener.in/company/MAHABANK/consolidated/",
-        "fetched_at": "2026-12-02T07:14:53.737437+00:00",
+        "fetched_at": "2026-12-10T07:41:23.136120+00:00",
         "company": "Bank of Maharashtra",
         "series": "EQ",
         "isin": "INE457A01014",
@@ -39080,9 +39108,9 @@
         "fii_holding": 0.77,
         "dii_holding": 6.45,
         "public_holding": 2.77,
-        "market_cap_cr": 89910.0,
-        "current_price": 136.0,
-        "stock_pe": 8.57,
+        "market_cap_cr": 89646.0,
+        "current_price": 135.0,
+        "stock_pe": 8.47,
         "book_value": null,
         "dividend_yield": 0.0,
         "roce": 72.3,
@@ -39093,7 +39121,7 @@
         "sector": "Consumable Fuels",
         "industry": "Coal",
         "source_url": "https://www.screener.in/company/MAHACOAL/consolidated/",
-        "fetched_at": "2026-12-02T07:14:54.708726+00:00",
+        "fetched_at": "2026-12-10T07:41:24.067418+00:00",
         "company": "Mahanadi Coalfields Limited",
         "series": "EQ",
         "isin": "INE03K401026",
@@ -39108,8 +39136,8 @@
         "fii_holding": null,
         "dii_holding": 0.0,
         "public_holding": 28.43,
-        "market_cap_cr": 127.0,
-        "current_price": 45.2,
+        "market_cap_cr": 137.0,
+        "current_price": 48.5,
         "stock_pe": null,
         "book_value": 184.0,
         "dividend_yield": 0.0,
@@ -39121,7 +39149,7 @@
         "sector": "Finance",
         "industry": "Other Financial Services",
         "source_url": "https://www.screener.in/company/MAHAPEXLTD/consolidated/",
-        "fetched_at": "2026-12-02T07:14:55.741427+00:00",
+        "fetched_at": "2026-12-10T07:41:25.066510+00:00",
         "company": "Maha Rashtra Apex Corporation Limited",
         "series": "EQ",
         "isin": "INE843B01013",
@@ -39136,9 +39164,9 @@
         "fii_holding": 0.1,
         "dii_holding": null,
         "public_holding": 27.11,
-        "market_cap_cr": 2136.0,
-        "current_price": 1300.0,
-        "stock_pe": 203.0,
+        "market_cap_cr": 2038.0,
+        "current_price": 1240.0,
+        "stock_pe": 194.0,
         "book_value": 99.5,
         "dividend_yield": 0.0,
         "roce": 8.4,
@@ -39149,7 +39177,7 @@
         "sector": "Industrial Products",
         "industry": "Iron & Steel Products",
         "source_url": "https://www.screener.in/company/MAHASTEEL/consolidated/",
-        "fetched_at": "2026-12-02T07:14:56.814809+00:00",
+        "fetched_at": "2026-12-10T07:41:26.132099+00:00",
         "company": "Mahamaya Steel Industries Limited",
         "series": "BE",
         "isin": "INE451L01014",
@@ -39164,9 +39192,9 @@
         "fii_holding": 0.02,
         "dii_holding": null,
         "public_holding": 45.8,
-        "market_cap_cr": 278.0,
-        "current_price": 99.4,
-        "stock_pe": 21.6,
+        "market_cap_cr": 274.0,
+        "current_price": 98.2,
+        "stock_pe": 21.3,
         "book_value": 66.2,
         "dividend_yield": 0.0,
         "roce": 10.3,
@@ -39177,7 +39205,7 @@
         "sector": "Industrial Manufacturing",
         "industry": "Industrial Products",
         "source_url": "https://www.screener.in/company/MAHEPC/consolidated/",
-        "fetched_at": "2026-12-02T07:14:57.847134+00:00",
+        "fetched_at": "2026-12-10T07:41:27.109741+00:00",
         "company": "Mahindra EPC Irrigation Limited",
         "series": "EQ",
         "isin": "INE215D01010",
@@ -39192,9 +39220,9 @@
         "fii_holding": null,
         "dii_holding": null,
         "public_holding": 40.66,
-        "market_cap_cr": 216.0,
-        "current_price": 73.0,
-        "stock_pe": 13.5,
+        "market_cap_cr": 220.0,
+        "current_price": 74.3,
+        "stock_pe": 13.8,
         "book_value": 76.0,
         "dividend_yield": 0.0,
         "roce": 12.0,
@@ -39205,7 +39233,7 @@
         "sector": "Diversified",
         "industry": "Diversified",
         "source_url": "https://www.screener.in/company/MAHESHWARI/consolidated/",
-        "fetched_at": "2026-12-02T07:14:58.867953+00:00",
+        "fetched_at": "2026-12-10T07:41:28.077550+00:00",
         "company": "Maheshwari Logistics Limited",
         "series": "EQ",
         "isin": "INE263W01010",
@@ -39220,11 +39248,11 @@
         "fii_holding": 7.35,
         "dii_holding": 22.81,
         "public_holding": 17.45,
-        "market_cap_cr": 6387.0,
-        "current_price": 299.0,
-        "stock_pe": 22.9,
+        "market_cap_cr": 6338.0,
+        "current_price": 297.0,
+        "stock_pe": 22.7,
         "book_value": 172.0,
-        "dividend_yield": 1.15,
+        "dividend_yield": 1.19,
         "roce": 7.64,
         "roe": 9.91,
         "face_value": 10.0,
@@ -39233,7 +39261,7 @@
         "sector": "Realty",
         "industry": "Residential, Commercial Projects",
         "source_url": "https://www.screener.in/company/MAHLIFE/consolidated/",
-        "fetched_at": "2026-12-02T07:15:00.911057+00:00",
+        "fetched_at": "2026-12-10T07:41:30.087376+00:00",
         "company": "Mahindra Lifespace Developers Limited",
         "series": "EQ",
         "isin": "INE813A01018",
@@ -39248,11 +39276,11 @@
         "fii_holding": 5.33,
         "dii_holding": 13.78,
         "public_holding": 21.35,
-        "market_cap_cr": 3639.0,
-        "current_price": 367.0,
-        "stock_pe": 47.9,
+        "market_cap_cr": 3489.0,
+        "current_price": 351.0,
+        "stock_pe": 45.9,
         "book_value": 121.0,
-        "dividend_yield": 0.68,
+        "dividend_yield": 0.71,
         "roce": 7.36,
         "roe": 0.32,
         "face_value": 10.0,
@@ -39261,7 +39289,7 @@
         "sector": "Transport Services",
         "industry": "Logistics Solution Provider",
         "source_url": "https://www.screener.in/company/MAHLOG/consolidated/",
-        "fetched_at": "2026-12-02T07:15:01.997247+00:00",
+        "fetched_at": "2026-12-10T07:41:31.157047+00:00",
         "company": "Mahindra Logistics Limited",
         "series": "EQ",
         "isin": "INE766P01016",
@@ -39276,11 +39304,11 @@
         "fii_holding": 9.93,
         "dii_holding": 3.87,
         "public_holding": 15.9,
-        "market_cap_cr": 6445.0,
-        "current_price": 481.0,
-        "stock_pe": 9.39,
+        "market_cap_cr": 6632.0,
+        "current_price": 495.0,
+        "stock_pe": 9.65,
         "book_value": 529.0,
-        "dividend_yield": 2.12,
+        "dividend_yield": 2.01,
         "roce": 14.3,
         "roe": 10.7,
         "face_value": 5.0,
@@ -39289,7 +39317,7 @@
         "sector": "Industrial Products",
         "industry": "Iron & Steel Products",
         "source_url": "https://www.screener.in/company/MAHSEAMLES/consolidated/",
-        "fetched_at": "2026-12-02T07:15:04.068727+00:00",
+        "fetched_at": "2026-12-10T07:41:32.178089+00:00",
         "company": "Maharashtra Seamless Limited",
         "series": "EQ",
         "isin": "INE271B01025",
@@ -39304,11 +39332,11 @@
         "fii_holding": 0.7,
         "dii_holding": 0.0,
         "public_holding": 24.32,
-        "market_cap_cr": 2432.0,
-        "current_price": 835.0,
-        "stock_pe": 4.93,
+        "market_cap_cr": 2427.0,
+        "current_price": 834.0,
+        "stock_pe": 4.94,
         "book_value": 1570.0,
-        "dividend_yield": 2.03,
+        "dividend_yield": 2.01,
         "roce": 7.67,
         "roe": 0.54,
         "face_value": 10.0,
@@ -39317,7 +39345,7 @@
         "sector": "Ferrous Metals",
         "industry": "Ferro & Silica Manganese",
         "source_url": "https://www.screener.in/company/MAITHANALL/consolidated/",
-        "fetched_at": "2026-12-02T07:15:05.110325+00:00",
+        "fetched_at": "2026-12-10T07:41:33.184461+00:00",
         "company": "Maithan Alloys Limited",
         "series": "EQ",
         "isin": "INE683C01011",
@@ -39332,11 +39360,11 @@
         "fii_holding": 0.02,
         "dii_holding": 0.03,
         "public_holding": 24.97,
-        "market_cap_cr": 385.0,
-        "current_price": 370.0,
-        "stock_pe": 17.8,
+        "market_cap_cr": 376.0,
+        "current_price": 362.0,
+        "stock_pe": 17.4,
         "book_value": 655.0,
-        "dividend_yield": 6.76,
+        "dividend_yield": 6.9,
         "roce": 5.24,
         "roe": 3.51,
         "face_value": 10.0,
@@ -39345,7 +39373,7 @@
         "sector": "Commercial Services & Supplies",
         "industry": "Diversified Commercial Services",
         "source_url": "https://www.screener.in/company/MAJESAUT/consolidated/",
-        "fetched_at": "2026-12-02T07:15:07.164038+00:00",
+        "fetched_at": "2026-12-10T07:41:35.157745+00:00",
         "company": "Majestic Auto Limited",
         "series": "EQ",
         "isin": "INE201B01022",
@@ -39360,9 +39388,9 @@
         "fii_holding": null,
         "dii_holding": 0.39,
         "public_holding": 38.33,
-        "market_cap_cr": 140.0,
-        "current_price": 238.0,
-        "stock_pe": 18.8,
+        "market_cap_cr": 132.0,
+        "current_price": 224.0,
+        "stock_pe": 17.7,
         "book_value": 133.0,
         "dividend_yield": 0.0,
         "roce": 9.28,
@@ -39373,7 +39401,7 @@
         "sector": "Pharmaceuticals & Biotechnology",
         "industry": "Pharmaceuticals",
         "source_url": "https://www.screener.in/company/MAKERSL/consolidated/",
-        "fetched_at": "2026-12-02T07:15:08.210614+00:00",
+        "fetched_at": "2026-12-10T07:41:36.238896+00:00",
         "company": "Makers Laboratories Limited",
         "series": "BE",
         "isin": "INE987A01010",
@@ -39388,11 +39416,11 @@
         "fii_holding": 0.0,
         "dii_holding": 0.34,
         "public_holding": 25.51,
-        "market_cap_cr": 475.0,
-        "current_price": 762.0,
-        "stock_pe": 15.5,
+        "market_cap_cr": 485.0,
+        "current_price": 777.0,
+        "stock_pe": 15.8,
         "book_value": 531.0,
-        "dividend_yield": 0.39,
+        "dividend_yield": 0.38,
         "roce": 11.6,
         "roe": 9.88,
         "face_value": 10.0,
@@ -39401,7 +39429,7 @@
         "sector": "Industrial Products",
         "industry": "Other Industrial Products",
         "source_url": "https://www.screener.in/company/MALLCOM/consolidated/",
-        "fetched_at": "2026-12-02T07:15:11.249044+00:00",
+        "fetched_at": "2026-12-10T07:41:39.135370+00:00",
         "company": "Mallcom (India) Limited",
         "series": "EQ",
         "isin": "INE389C01015",
@@ -47662,7 +47690,7 @@
         "source_url": "https://www.screener.in/company/ORTINGLOBE/consolidated/",
         "fetched_at": "2026-11-24T14:55:53.726413+00:00",
         "company": "ORTIN GLOBAL LIMITED",
-        "series": "EQ",
+        "series": "BE",
         "isin": "INE749B01020",
         "listing_date": "30-MAR-2021",
         "segment": "MAIN"
@@ -60389,6 +60417,15 @@
         "segment": "MAIN"
       }
     },
+    "SKCIL": {
+      "screen_metrics": {
+        "company": "Shri Keshav Cements and Infra Limited",
+        "series": "EQ",
+        "isin": "INE260E01014",
+        "listing_date": "11-DEC-2026",
+        "segment": "MAIN"
+      }
+    },
     "SKFINDIA": {
       "screen_metrics": {
         "promoter_holding": 52.58,
@@ -61280,7 +61317,7 @@
         "fetched_at": "2026-11-25T16:16:50.747788+00:00",
         "company": "S. P. Apparels Limited",
         "series": "EQ",
-        "isin": "INE212I01016",
+        "isin": "INE212I01024",
         "listing_date": "12-AUG-2016",
         "segment": "MAIN"
       }
@@ -67112,7 +67149,7 @@
         "source_url": "https://www.screener.in/company/TOKYOPLAST/consolidated/",
         "fetched_at": "2026-11-26T00:30:22.275596+00:00",
         "company": "Tokyo Plast International Limited",
-        "series": "EQ",
+        "series": "BE",
         "isin": "INE932C01012",
         "listing_date": "11-OCT-1995",
         "segment": "MAIN"
@@ -67868,7 +67905,7 @@
         "source_url": "https://www.screener.in/company/TRU/consolidated/",
         "fetched_at": "2026-11-26T18:46:27.103313+00:00",
         "company": "TruCap Finance Limited",
-        "series": "EQ",
+        "series": "BE",
         "isin": "INE615R01029",
         "listing_date": "20-JUN-2023",
         "segment": "MAIN"
@@ -73998,7 +74035,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/AIRPRO/consolidated/",
-        "fetched_at": "2026-12-09T18:07:47.835086+00:00",
+        "fetched_at": "2026-12-10T07:38:39.643801+00:00",
         "company": "Airpro Technology India Limited",
         "series": "ST",
         "isin": "INE2DGI01010",
@@ -74021,15 +74058,6 @@
         "series": "ST",
         "isin": "INE11NS01011",
         "listing_date": "27-Nov-26",
-        "segment": "SME"
-      }
-    },
-    "IEML-RE1": {
-      "screen_metrics": {
-        "company": "Indian Emulsifiers Limited-RE",
-        "series": "ST",
-        "isin": "INE0RRU20024",
-        "listing_date": "16-Nov-26",
         "segment": "SME"
       }
     },
@@ -74090,6 +74118,25 @@
     },
     "LOANFRONT": {
       "screen_metrics": {
+        "promoter_holding": 72.34,
+        "promoter_change": null,
+        "fii_holding": 0.82,
+        "dii_holding": 12.29,
+        "public_holding": 14.56,
+        "market_cap_cr": null,
+        "current_price": null,
+        "stock_pe": null,
+        "book_value": null,
+        "dividend_yield": null,
+        "roce": null,
+        "roe": null,
+        "face_value": null,
+        "high_52w": null,
+        "low_52w": null,
+        "sector": null,
+        "industry": null,
+        "source_url": "https://www.screener.in/company/LOANFRONT/consolidated/",
+        "fetched_at": "2026-12-10T07:40:44.218118+00:00",
         "company": "Vaibhav Vyapaar Limited",
         "series": "SM",
         "isin": "INE1KAA01025",
@@ -74191,7 +74238,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/BMISL/consolidated/",
-        "fetched_at": "2026-12-09T18:08:18.143619+00:00",
+        "fetched_at": "2026-12-10T07:39:08.047781+00:00",
         "company": "Bench Mark Infotech Services Limited",
         "series": "ST",
         "isin": "INE2OKU01014",
@@ -74219,20 +74266,11 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/HIMALAYAN/consolidated/",
-        "fetched_at": "2026-12-09T18:09:03.443408+00:00",
+        "fetched_at": "2026-12-10T07:39:48.770502+00:00",
         "company": "Himalayan Solar Limited",
         "series": "SM",
         "isin": "INE1B7I01014",
         "listing_date": "05-Oct-26",
-        "segment": "SME"
-      }
-    },
-    "POOJALOGIS": {
-      "screen_metrics": {
-        "company": "Pooja Logistics Limited",
-        "series": "SM",
-        "isin": "INE1C2Q01017",
-        "listing_date": "30-Sep-26",
         "segment": "SME"
       }
     },
@@ -74264,6 +74302,15 @@
         "segment": "SME"
       }
     },
+    "POOJALOGIS": {
+      "screen_metrics": {
+        "company": "Pooja Logistics Limited",
+        "series": "SM",
+        "isin": "INE1C2Q01017",
+        "listing_date": "30-Sep-26",
+        "segment": "SME"
+      }
+    },
     "AXIOMGAS": {
       "screen_metrics": {
         "promoter_holding": 72.15,
@@ -74284,20 +74331,11 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/AXIOMGAS/consolidated/",
-        "fetched_at": "2026-12-09T18:08:07.400438+00:00",
+        "fetched_at": "2026-12-10T07:38:58.571421+00:00",
         "company": "Axiom Gas Engineering Limited",
         "series": "SM",
         "isin": "INE16J201028",
         "listing_date": "25-Sep-26",
-        "segment": "SME"
-      }
-    },
-    "SPECTRAA": {
-      "screen_metrics": {
-        "company": "SpectraA Technology Solutions Limited",
-        "series": "SM",
-        "isin": "INE0GAN01010",
-        "listing_date": "24-Sep-26",
         "segment": "SME"
       }
     },
@@ -74321,10 +74359,19 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/KHERIAAUTO/consolidated/",
-        "fetched_at": "2026-12-09T18:09:27.432511+00:00",
+        "fetched_at": "2026-12-10T07:40:09.470100+00:00",
         "company": "Kheria Autocomp Limited",
         "series": "SM",
         "isin": "INE0HOL01013",
+        "listing_date": "24-Sep-26",
+        "segment": "SME"
+      }
+    },
+    "SPECTRAA": {
+      "screen_metrics": {
+        "company": "SpectraA Technology Solutions Limited",
+        "series": "SM",
+        "isin": "INE0GAN01010",
         "listing_date": "24-Sep-26",
         "segment": "SME"
       }
@@ -74344,6 +74391,15 @@
         "series": "SM",
         "isin": "INE1XJ401012",
         "listing_date": "11-Sep-26",
+        "segment": "SME"
+      }
+    },
+    "SHANTIINOR": {
+      "screen_metrics": {
+        "company": "Shanti Inorganics Limited",
+        "series": "SM",
+        "isin": "INE1ZEE01019",
+        "listing_date": "07-Sep-26",
         "segment": "SME"
       }
     },
@@ -74367,19 +74423,10 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/ASHUTOSH/consolidated/",
-        "fetched_at": "2026-12-09T18:08:00.567040+00:00",
+        "fetched_at": "2026-12-10T07:38:51.990975+00:00",
         "company": "Ashutosh Fibre Limited",
         "series": "SM",
         "isin": "INE19FR01012",
-        "listing_date": "07-Sep-26",
-        "segment": "SME"
-      }
-    },
-    "SHANTIINOR": {
-      "screen_metrics": {
-        "company": "Shanti Inorganics Limited",
-        "series": "SM",
-        "isin": "INE1ZEE01019",
         "listing_date": "07-Sep-26",
         "segment": "SME"
       }
@@ -74390,15 +74437,6 @@
         "series": "SM",
         "isin": "INE11Z001019",
         "listing_date": "02-Sep-26",
-        "segment": "SME"
-      }
-    },
-    "MADHURKNIT": {
-      "screen_metrics": {
-        "company": "Madhur Knit Crafts Limited",
-        "series": "SM",
-        "isin": "INE1P5601010",
-        "listing_date": "01-Sep-26",
         "segment": "SME"
       }
     },
@@ -74430,6 +74468,34 @@
         "segment": "SME"
       }
     },
+    "MADHURKNIT": {
+      "screen_metrics": {
+        "promoter_holding": 70.55,
+        "promoter_change": null,
+        "fii_holding": 0.54,
+        "dii_holding": 2.1,
+        "public_holding": 26.82,
+        "market_cap_cr": null,
+        "current_price": null,
+        "stock_pe": null,
+        "book_value": null,
+        "dividend_yield": null,
+        "roce": null,
+        "roe": null,
+        "face_value": null,
+        "high_52w": null,
+        "low_52w": null,
+        "sector": null,
+        "industry": null,
+        "source_url": "https://www.screener.in/company/MADHURKNIT/consolidated/",
+        "fetched_at": "2026-12-10T07:41:16.202219+00:00",
+        "company": "Madhur Knit Crafts Limited",
+        "series": "SM",
+        "isin": "INE1P5601010",
+        "listing_date": "01-Sep-26",
+        "segment": "SME"
+      }
+    },
     "FASCINATE": {
       "screen_metrics": {
         "promoter_holding": 68.4,
@@ -74450,7 +74516,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/FASCINATE/consolidated/",
-        "fetched_at": "2026-12-09T18:08:48.929923+00:00",
+        "fetched_at": "2026-12-10T07:39:36.752932+00:00",
         "company": "Fascinate Textiles Limited",
         "series": "ST",
         "isin": "INE1Q2D01019",
@@ -74533,7 +74599,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/ANAWIL/consolidated/",
-        "fetched_at": "2026-12-09T18:07:52.729573+00:00",
+        "fetched_at": "2026-12-10T07:38:44.383614+00:00",
         "company": "Anawil Wire and Engineering Limited",
         "series": "SM",
         "isin": "INE1J5V01013",
@@ -74579,7 +74645,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/HAPPY/consolidated/",
-        "fetched_at": "2026-12-09T18:09:00.694322+00:00",
+        "fetched_at": "2026-12-10T07:39:47.083404+00:00",
         "company": "Happy Steels Limited",
         "series": "SM",
         "isin": "INE1GFG01011",
@@ -74615,20 +74681,20 @@
         "segment": "SME"
       }
     },
-    "VMOBILE": {
-      "screen_metrics": {
-        "company": "Vinit Mobile Limited",
-        "series": "ST",
-        "isin": "INE27V201011",
-        "listing_date": "07-Jul-26",
-        "segment": "SME"
-      }
-    },
     "TEJA": {
       "screen_metrics": {
         "company": "Teja Engineering Industries Limited",
         "series": "SM",
         "isin": "INE0R1301019",
+        "listing_date": "07-Jul-26",
+        "segment": "SME"
+      }
+    },
+    "VMOBILE": {
+      "screen_metrics": {
+        "company": "Vinit Mobile Limited",
+        "series": "ST",
+        "isin": "INE27V201011",
         "listing_date": "07-Jul-26",
         "segment": "SME"
       }
@@ -74837,7 +74903,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/AMBAAUTO/consolidated/",
-        "fetched_at": "2026-12-09T18:07:48.805334+00:00",
+        "fetched_at": "2026-12-10T07:38:40.570496+00:00",
         "company": "Amba Auto Sales and Services Limited",
         "series": "SM",
         "isin": "INE293601014",
@@ -74902,7 +74968,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/APSISAERO/consolidated/",
-        "fetched_at": "2026-12-09T18:07:55.655955+00:00",
+        "fetched_at": "2026-12-10T07:38:47.202698+00:00",
         "company": "Apsis Aerocom Limited",
         "series": "ST",
         "isin": "INE1OOJ01011",
@@ -75012,7 +75078,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/BIOPOL/consolidated/",
-        "fetched_at": "2026-12-09T18:08:14.230147+00:00",
+        "fetched_at": "2026-12-10T07:39:05.164810+00:00",
         "company": "Biopol Chemicals Limited",
         "series": "ST",
         "isin": "INE0XW001014",
@@ -75040,7 +75106,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/GJL/consolidated/",
-        "fetched_at": "2026-12-09T18:08:52.866791+00:00",
+        "fetched_at": "2026-12-10T07:39:39.553754+00:00",
         "company": "Grover Jewells Limited",
         "series": "ST",
         "isin": "INE1TY801010",
@@ -75096,7 +75162,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/CKKRETAIL/consolidated/",
-        "fetched_at": "2026-12-09T18:08:27.393601+00:00",
+        "fetched_at": "2026-12-10T07:39:16.971178+00:00",
         "company": "C K K Retail Mart Limited",
         "series": "ST",
         "isin": "INE0SMX01019",
@@ -75152,7 +75218,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/ARMOUR/consolidated/",
-        "fetched_at": "2026-12-09T18:07:58.613824+00:00",
+        "fetched_at": "2026-12-10T07:38:50.007083+00:00",
         "company": "Armour Security (India) Limited",
         "series": "SM",
         "isin": "INE0TZX01019",
@@ -75180,7 +75246,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/AVANA/consolidated/",
-        "fetched_at": "2026-12-09T18:08:05.432078+00:00",
+        "fetched_at": "2026-12-10T07:38:56.668782+00:00",
         "company": "Avana Electrosystems Limited",
         "series": "SM",
         "isin": "INE1KU201016",
@@ -75328,7 +75394,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/ASHWINI/consolidated/",
-        "fetched_at": "2026-12-09T18:08:01.539659+00:00",
+        "fetched_at": "2026-12-10T07:38:52.925673+00:00",
         "company": "Ashwini Container Movers Limited",
         "series": "SM",
         "isin": "INE1A6Q01010",
@@ -75438,34 +75504,6 @@
         "segment": "SME"
       }
     },
-    "CSSL": {
-      "screen_metrics": {
-        "promoter_holding": 73.03,
-        "promoter_change": 0.0,
-        "fii_holding": 4.12,
-        "dii_holding": 3.45,
-        "public_holding": 19.4,
-        "market_cap_cr": 173.0,
-        "current_price": 72.0,
-        "stock_pe": 7.9,
-        "book_value": 96.5,
-        "dividend_yield": 0.0,
-        "roce": 20.2,
-        "roe": 18.2,
-        "face_value": 10.0,
-        "high_52w": null,
-        "low_52w": null,
-        "sector": "Commercial Services & Supplies",
-        "industry": "Diversified Commercial Services",
-        "source_url": "https://www.screener.in/company/CSSL/consolidated/",
-        "fetched_at": "2026-12-05T04:08:34.316980+00:00",
-        "company": "Clear Secured Services Limited",
-        "series": "SM",
-        "isin": "INE1EF801010",
-        "listing_date": "08-Dec-25",
-        "segment": "SME"
-      }
-    },
     "INVICTA": {
       "screen_metrics": {
         "promoter_holding": 66.7,
@@ -75490,6 +75528,34 @@
         "company": "Invicta Diagnostic Limited",
         "series": "SM",
         "isin": "INE0XJ501010",
+        "listing_date": "08-Dec-25",
+        "segment": "SME"
+      }
+    },
+    "CSSL": {
+      "screen_metrics": {
+        "promoter_holding": 73.03,
+        "promoter_change": 0.0,
+        "fii_holding": 4.12,
+        "dii_holding": 3.45,
+        "public_holding": 19.4,
+        "market_cap_cr": 173.0,
+        "current_price": 72.0,
+        "stock_pe": 7.9,
+        "book_value": 96.5,
+        "dividend_yield": 0.0,
+        "roce": 20.2,
+        "roe": 18.2,
+        "face_value": 10.0,
+        "high_52w": null,
+        "low_52w": null,
+        "sector": "Commercial Services & Supplies",
+        "industry": "Diversified Commercial Services",
+        "source_url": "https://www.screener.in/company/CSSL/consolidated/",
+        "fetched_at": "2026-12-05T04:08:34.316980+00:00",
+        "company": "Clear Secured Services Limited",
+        "series": "SM",
+        "isin": "INE1EF801010",
         "listing_date": "08-Dec-25",
         "segment": "SME"
       }
@@ -75588,7 +75654,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/JAYESH/consolidated/",
-        "fetched_at": "2026-12-09T18:09:18.590754+00:00",
+        "fetched_at": "2026-12-10T07:40:01.907765+00:00",
         "company": "Jayesh Logistics Limited",
         "series": "SM",
         "isin": "INE1AE401014",
@@ -75624,15 +75690,6 @@
         "segment": "SME"
       }
     },
-    "SHEEL": {
-      "screen_metrics": {
-        "company": "Sheel Biotech Limited",
-        "series": "SM",
-        "isin": "INE0YJV01017",
-        "listing_date": "08-Oct-25",
-        "segment": "SME"
-      }
-    },
     "BAGDIGITAL": {
       "screen_metrics": {
         "promoter_holding": 65.94,
@@ -75653,10 +75710,19 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/BAGDIGITAL/consolidated/",
-        "fetched_at": "2026-12-09T18:08:08.376301+00:00",
+        "fetched_at": "2026-12-10T07:38:59.507185+00:00",
         "company": "B.A.G. Convergence Limited",
         "series": "SM",
         "isin": "INE17CQ01015",
+        "listing_date": "08-Oct-25",
+        "segment": "SME"
+      }
+    },
+    "SHEEL": {
+      "screen_metrics": {
+        "company": "Sheel Biotech Limited",
+        "series": "SM",
+        "isin": "INE0YJV01017",
         "listing_date": "08-Oct-25",
         "segment": "SME"
       }
@@ -75717,11 +75783,20 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/GURUNANAK/consolidated/",
-        "fetched_at": "2026-12-09T18:08:59.726644+00:00",
+        "fetched_at": "2026-12-10T07:39:46.151757+00:00",
         "company": "Gurunanak Agriculture India Limited",
         "series": "SM",
         "isin": "INE1CCX01012",
         "listing_date": "01-Oct-25",
+        "segment": "SME"
+      }
+    },
+    "MGSL": {
+      "screen_metrics": {
+        "company": "Matrix Geo Solutions Limited",
+        "series": "SM",
+        "isin": "INE132901013",
+        "listing_date": "30-Sep-25",
         "segment": "SME"
       }
     },
@@ -75749,15 +75824,6 @@
         "company": "Ecoline Exim Limited",
         "series": "SM",
         "isin": "INE0VBS01016",
-        "listing_date": "30-Sep-25",
-        "segment": "SME"
-      }
-    },
-    "MGSL": {
-      "screen_metrics": {
-        "company": "Matrix Geo Solutions Limited",
-        "series": "SM",
-        "isin": "INE132901013",
         "listing_date": "30-Sep-25",
         "segment": "SME"
       }
@@ -75809,7 +75875,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/GML/consolidated/",
-        "fetched_at": "2026-12-09T18:08:54.812061+00:00",
+        "fetched_at": "2026-12-10T07:39:41.466296+00:00",
         "company": "Galaxy Medicare Limited",
         "series": "SM",
         "isin": "INE09A801015",
@@ -75890,11 +75956,30 @@
         "segment": "SME"
       }
     },
-    "SHIVASHRIT": {
+    "CLASSICEIL": {
       "screen_metrics": {
-        "company": "Shivashrit Foods Limited",
+        "promoter_holding": 72.01,
+        "promoter_change": -0.01,
+        "fii_holding": 8.17,
+        "dii_holding": 3.11,
+        "public_holding": 16.71,
+        "market_cap_cr": null,
+        "current_price": null,
+        "stock_pe": null,
+        "book_value": null,
+        "dividend_yield": null,
+        "roce": null,
+        "roe": null,
+        "face_value": null,
+        "high_52w": null,
+        "low_52w": null,
+        "sector": null,
+        "industry": null,
+        "source_url": "https://www.screener.in/company/CLASSICEIL/consolidated/",
+        "fetched_at": "2026-12-10T07:39:17.915627+00:00",
+        "company": "Classic Electrodes (India) Limited",
         "series": "SM",
-        "isin": "INE1DLF01018",
+        "isin": "INE0UQ601012",
         "listing_date": "01-Sep-25",
         "segment": "SME"
       }
@@ -75927,30 +76012,11 @@
         "segment": "SME"
       }
     },
-    "CLASSICEIL": {
+    "SHIVASHRIT": {
       "screen_metrics": {
-        "promoter_holding": 72.01,
-        "promoter_change": -0.01,
-        "fii_holding": 8.17,
-        "dii_holding": 3.11,
-        "public_holding": 16.71,
-        "market_cap_cr": null,
-        "current_price": null,
-        "stock_pe": null,
-        "book_value": null,
-        "dividend_yield": null,
-        "roce": null,
-        "roe": null,
-        "face_value": null,
-        "high_52w": null,
-        "low_52w": null,
-        "sector": null,
-        "industry": null,
-        "source_url": "https://www.screener.in/company/CLASSICEIL/consolidated/",
-        "fetched_at": "2026-12-09T18:08:28.366719+00:00",
-        "company": "Classic Electrodes (India) Limited",
+        "company": "Shivashrit Foods Limited",
         "series": "SM",
-        "isin": "INE0UQ601012",
+        "isin": "INE1DLF01018",
         "listing_date": "01-Sep-25",
         "segment": "SME"
       }
@@ -75975,7 +76041,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/ARCIIL/consolidated/",
-        "fetched_at": "2026-12-09T18:07:56.630239+00:00",
+        "fetched_at": "2026-12-10T07:38:48.136618+00:00",
         "company": "ARC Insulation & Insulators Limited",
         "series": "SM",
         "isin": "INE0YDV01010",
@@ -76001,15 +76067,6 @@
         "segment": "SME"
       }
     },
-    "MEDISTEP": {
-      "screen_metrics": {
-        "company": "Medistep Healthcare Limited",
-        "series": "SM",
-        "isin": "INE0UOY01019",
-        "listing_date": "18-Aug-25",
-        "segment": "SME"
-      }
-    },
     "AMCL": {
       "screen_metrics": {
         "promoter_holding": 74.18,
@@ -76030,10 +76087,19 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/AMCL/consolidated/",
-        "fetched_at": "2026-12-09T18:07:49.803494+00:00",
+        "fetched_at": "2026-12-10T07:38:41.502070+00:00",
         "company": "ANB Metal Cast Limited",
         "series": "SM",
         "isin": "INE0VG001016",
+        "listing_date": "18-Aug-25",
+        "segment": "SME"
+      }
+    },
+    "MEDISTEP": {
+      "screen_metrics": {
+        "company": "Medistep Healthcare Limited",
+        "series": "SM",
+        "isin": "INE0UOY01019",
         "listing_date": "18-Aug-25",
         "segment": "SME"
       }
@@ -76067,7 +76133,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/CONNPLEX/consolidated/",
-        "fetched_at": "2026-12-09T18:08:30.317335+00:00",
+        "fetched_at": "2026-12-10T07:39:19.802054+00:00",
         "company": "Connplex Cinemas Limited",
         "series": "SM",
         "isin": "INE0EAS01014",
@@ -76095,7 +76161,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/AARADHYA/consolidated/",
-        "fetched_at": "2026-12-09T18:07:34.324462+00:00",
+        "fetched_at": "2026-12-10T07:38:27.305177+00:00",
         "company": "Aaradhya Disposal Industries Limited",
         "series": "ST",
         "isin": "INE124401014",
@@ -76132,7 +76198,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/BHADORA/consolidated/",
-        "fetched_at": "2026-12-09T18:08:13.262309+00:00",
+        "fetched_at": "2026-12-10T07:39:04.225269+00:00",
         "company": "Bhadora Industries Limited",
         "series": "SM",
         "isin": "INE0ZRC01017",
@@ -76196,6 +76262,15 @@
         "segment": "SME"
       }
     },
+    "RNPL": {
+      "screen_metrics": {
+        "company": "Renol Polychem Limited",
+        "series": "SM",
+        "isin": "INE0VZX01015",
+        "listing_date": "07-Aug-25",
+        "segment": "SME"
+      }
+    },
     "CUDML": {
       "screen_metrics": {
         "promoter_holding": 57.23,
@@ -76224,15 +76299,6 @@
         "segment": "SME"
       }
     },
-    "RNPL": {
-      "screen_metrics": {
-        "company": "Renol Polychem Limited",
-        "series": "SM",
-        "isin": "INE0VZX01015",
-        "listing_date": "07-Aug-25",
-        "segment": "SME"
-      }
-    },
     "KAYTEX": {
       "screen_metrics": {
         "promoter_holding": 74.38,
@@ -76253,7 +76319,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/KAYTEX/consolidated/",
-        "fetched_at": "2026-12-09T18:09:24.495421+00:00",
+        "fetched_at": "2026-12-10T07:40:07.592267+00:00",
         "company": "Kaytex Fabrics Limited",
         "series": "SM",
         "isin": "INE13ZD01013",
@@ -76335,20 +76401,11 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/ETL/consolidated/",
-        "fetched_at": "2026-12-09T18:08:45.975897+00:00",
+        "fetched_at": "2026-12-10T07:39:34.888687+00:00",
         "company": "Emkay Tools Limited",
         "series": "SM",
         "isin": "INE0PXC01024",
         "listing_date": "08-Jul-25",
-        "segment": "SME"
-      }
-    },
-    "PUSHPA": {
-      "screen_metrics": {
-        "company": "Pushpa Jewellers Limited",
-        "series": "SM",
-        "isin": "INE154801018",
-        "listing_date": "07-Jul-25",
         "segment": "SME"
       }
     },
@@ -76372,7 +76429,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/CEDAAR/consolidated/",
-        "fetched_at": "2026-12-09T18:08:23.469272+00:00",
+        "fetched_at": "2026-12-10T07:39:13.202627+00:00",
         "company": "Cedaar Textile Limited",
         "series": "ST",
         "isin": "INE11J101017",
@@ -76389,12 +76446,12 @@
         "segment": "SME"
       }
     },
-    "PROFX": {
+    "PUSHPA": {
       "screen_metrics": {
-        "company": "Pro FX Tech Limited",
+        "company": "Pushpa Jewellers Limited",
         "series": "SM",
-        "isin": "INE0VJT01017",
-        "listing_date": "03-Jul-25",
+        "isin": "INE154801018",
+        "listing_date": "07-Jul-25",
         "segment": "SME"
       }
     },
@@ -76403,6 +76460,15 @@
         "company": "Moving Media Entertainment Limited",
         "series": "ST",
         "isin": "INE0XM301010",
+        "listing_date": "03-Jul-25",
+        "segment": "SME"
+      }
+    },
+    "PROFX": {
+      "screen_metrics": {
+        "company": "Pro FX Tech Limited",
+        "series": "SM",
+        "isin": "INE0VJT01017",
         "listing_date": "03-Jul-25",
         "segment": "SME"
       }
@@ -76434,15 +76500,6 @@
         "segment": "SME"
       }
     },
-    "MAYASHEEL": {
-      "screen_metrics": {
-        "company": "Mayasheel Ventures Limited",
-        "series": "SM",
-        "isin": "INE0ZTO01018",
-        "listing_date": "27-Jun-25",
-        "segment": "SME"
-      }
-    },
     "AAKAAR": {
       "screen_metrics": {
         "promoter_holding": 67.05,
@@ -76463,10 +76520,19 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/AAKAAR/consolidated/",
-        "fetched_at": "2026-12-09T18:07:33.336571+00:00",
+        "fetched_at": "2026-12-10T07:38:26.348069+00:00",
         "company": "Aakaar Medical Technologies Limited",
         "series": "SM",
         "isin": "INE1GYP01013",
+        "listing_date": "27-Jun-25",
+        "segment": "SME"
+      }
+    },
+    "MAYASHEEL": {
+      "screen_metrics": {
+        "company": "Mayasheel Ventures Limited",
+        "series": "SM",
+        "isin": "INE0ZTO01018",
         "listing_date": "27-Jun-25",
         "segment": "SME"
       }
@@ -76528,20 +76594,11 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/EEPL/consolidated/",
-        "fetched_at": "2026-12-09T18:08:42.085456+00:00",
+        "fetched_at": "2026-12-10T07:39:30.169227+00:00",
         "company": "Eppeltone Engineers Limited",
         "series": "SM",
         "isin": "INE11HF01010",
         "listing_date": "24-Jun-25",
-        "segment": "SME"
-      }
-    },
-    "SAMAY": {
-      "screen_metrics": {
-        "company": "Samay Project Services Limited",
-        "series": "SM",
-        "isin": "INE124101010",
-        "listing_date": "23-Jun-25",
         "segment": "SME"
       }
     },
@@ -76550,6 +76607,15 @@
         "company": "Patil Automation Limited",
         "series": "ST",
         "isin": "INE17GV01016",
+        "listing_date": "23-Jun-25",
+        "segment": "SME"
+      }
+    },
+    "SAMAY": {
+      "screen_metrics": {
+        "company": "Samay Project Services Limited",
+        "series": "SM",
+        "isin": "INE124101010",
         "listing_date": "23-Jun-25",
         "segment": "SME"
       }
@@ -76583,7 +76649,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/JAINIK/consolidated/",
-        "fetched_at": "2026-12-09T18:09:16.637839+00:00",
+        "fetched_at": "2026-12-10T07:40:00.029195+00:00",
         "company": "Jainik Power Cables Limited",
         "series": "ST",
         "isin": "INE0XIL01012",
@@ -76675,7 +76741,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/BLUEWATER/consolidated/",
-        "fetched_at": "2026-12-09T18:08:17.172097+00:00",
+        "fetched_at": "2026-12-10T07:39:07.118619+00:00",
         "company": "Blue Water Logistics Limited",
         "series": "ST",
         "isin": "INE0X3M01010",
@@ -76703,7 +76769,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/DCCL/consolidated/",
-        "fetched_at": "2026-12-09T18:08:33.293981+00:00",
+        "fetched_at": "2026-12-10T07:39:22.619611+00:00",
         "company": "Dar Credit & Capital Limited",
         "series": "SM",
         "isin": "INE04Q901010",
@@ -76731,7 +76797,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/ACCPL/consolidated/",
-        "fetched_at": "2026-12-09T18:07:39.216566+00:00",
+        "fetched_at": "2026-12-10T07:38:32.047834+00:00",
         "company": "Accretion Pharmaceuticals Limited",
         "series": "ST",
         "isin": "INE0T8T01010",
@@ -76759,7 +76825,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/INTEGRITY/consolidated/",
-        "fetched_at": "2026-12-09T18:09:12.702299+00:00",
+        "fetched_at": "2026-12-10T07:39:56.244535+00:00",
         "company": "Integrity Infrabuild Developers Limited",
         "series": "SM",
         "isin": "INE0YSH01017",
@@ -76824,7 +76890,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/IWARE/consolidated/",
-        "fetched_at": "2026-12-09T18:09:15.669116+00:00",
+        "fetched_at": "2026-12-10T07:39:59.107794+00:00",
         "company": "Iware Supplychain Services Limited",
         "series": "SM",
         "isin": "INE1AII01014",
@@ -76861,7 +76927,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/ATCENERGY/consolidated/",
-        "fetched_at": "2026-12-09T18:08:03.487676+00:00",
+        "fetched_at": "2026-12-10T07:38:54.796517+00:00",
         "company": "ATC Energies System Limited",
         "series": "SM",
         "isin": "INE0V0Q01019",
@@ -77019,7 +77085,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/HPTL/consolidated/",
-        "fetched_at": "2026-12-09T18:09:04.417429+00:00",
+        "fetched_at": "2026-12-10T07:39:49.706730+00:00",
         "company": "HP Telecom India Limited",
         "series": "ST",
         "isin": "INE0VA601019",
@@ -77054,20 +77120,20 @@
         "segment": "SME"
       }
     },
-    "MAXVOLT": {
-      "screen_metrics": {
-        "company": "Maxvolt Energy Industries Limited",
-        "series": "SM",
-        "isin": "INE10A501018",
-        "listing_date": "19-Feb-25",
-        "segment": "SME"
-      }
-    },
     "VOLERCAR": {
       "screen_metrics": {
         "company": "Voler Car Limited",
         "series": "ST",
         "isin": "INE241X01014",
+        "listing_date": "19-Feb-25",
+        "segment": "SME"
+      }
+    },
+    "MAXVOLT": {
+      "screen_metrics": {
+        "company": "Maxvolt Energy Industries Limited",
+        "series": "SM",
+        "isin": "INE10A501018",
         "listing_date": "19-Feb-25",
         "segment": "SME"
       }
@@ -77185,7 +77251,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/CHAMUNDA/consolidated/",
-        "fetched_at": "2026-12-09T18:08:25.444583+00:00",
+        "fetched_at": "2026-12-10T07:39:15.072226+00:00",
         "company": "Chamunda Electrical Limited",
         "series": "SM",
         "isin": "INE11HG01018",
@@ -77380,7 +77446,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/IDENTICAL/consolidated/",
-        "fetched_at": "2026-12-09T18:09:08.352336+00:00",
+        "fetched_at": "2026-12-10T07:39:53.435465+00:00",
         "company": "Identical Brains Studios Limited",
         "series": "SM",
         "isin": "INE0TD101011",
@@ -77426,7 +77492,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/DHANLAXMI/consolidated/",
-        "fetched_at": "2026-12-09T18:08:36.211732+00:00",
+        "fetched_at": "2026-12-10T07:39:25.479655+00:00",
         "company": "Dhanlaxmi Crop Science Limited",
         "series": "SM",
         "isin": "INE0V9V01010",
@@ -77510,39 +77576,11 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/AGARWALTUF/consolidated/",
-        "fetched_at": "2026-12-09T18:07:43.141275+00:00",
+        "fetched_at": "2026-12-10T07:38:34.902286+00:00",
         "company": "Agarwal Toughened Glass India Limited",
         "series": "SM",
         "isin": "INE0P8X01016",
         "listing_date": "05-Dec-24",
-        "segment": "SME"
-      }
-    },
-    "APEXECO": {
-      "screen_metrics": {
-        "promoter_holding": 69.31,
-        "promoter_change": 0.02,
-        "fii_holding": 0.0,
-        "dii_holding": 8.29,
-        "public_holding": 22.4,
-        "market_cap_cr": null,
-        "current_price": null,
-        "stock_pe": null,
-        "book_value": null,
-        "dividend_yield": null,
-        "roce": null,
-        "roe": null,
-        "face_value": null,
-        "high_52w": null,
-        "low_52w": null,
-        "sector": null,
-        "industry": null,
-        "source_url": "https://www.screener.in/company/APEXECO/consolidated/",
-        "fetched_at": "2026-12-09T18:07:54.685072+00:00",
-        "company": "Apex Ecotech Limited",
-        "series": "SM",
-        "isin": "INE0T4V01015",
-        "listing_date": "04-Dec-24",
         "segment": "SME"
       }
     },
@@ -77566,10 +77604,38 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/ABHAPOWER/consolidated/",
-        "fetched_at": "2026-12-09T18:07:36.278024+00:00",
+        "fetched_at": "2026-12-10T07:38:29.225982+00:00",
         "company": "Abha Power and Steel Limited",
-        "series": "SM",
+        "series": "ST",
         "isin": "INE0UYG01015",
+        "listing_date": "04-Dec-24",
+        "segment": "SME"
+      }
+    },
+    "APEXECO": {
+      "screen_metrics": {
+        "promoter_holding": 69.31,
+        "promoter_change": 0.02,
+        "fii_holding": 0.0,
+        "dii_holding": 8.29,
+        "public_holding": 22.4,
+        "market_cap_cr": null,
+        "current_price": null,
+        "stock_pe": null,
+        "book_value": null,
+        "dividend_yield": null,
+        "roce": null,
+        "roe": null,
+        "face_value": null,
+        "high_52w": null,
+        "low_52w": null,
+        "sector": null,
+        "industry": null,
+        "source_url": "https://www.screener.in/company/APEXECO/consolidated/",
+        "fetched_at": "2026-12-10T07:38:46.270421+00:00",
+        "company": "Apex Ecotech Limited",
+        "series": "SM",
+        "isin": "INE0T4V01015",
         "listing_date": "04-Dec-24",
         "segment": "SME"
       }
@@ -77603,7 +77669,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/C2C/consolidated/",
-        "fetched_at": "2026-12-09T18:08:22.497390+00:00",
+        "fetched_at": "2026-12-10T07:39:12.265932+00:00",
         "company": "C2C Advanced Systems Limited",
         "series": "SM",
         "isin": "INE0U7V01015",
@@ -77631,7 +77697,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/ITTL/consolidated/",
-        "fetched_at": "2026-12-09T18:09:14.694425+00:00",
+        "fetched_at": "2026-12-10T07:39:58.175582+00:00",
         "company": "Innovative Tyres & Tubes Limited",
         "series": "ST",
         "isin": "INE070Y01023",
@@ -77659,7 +77725,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/LAMOSAIC/consolidated/",
-        "fetched_at": "2026-12-09T18:10:43.823556+00:00",
+        "fetched_at": "2026-12-10T07:40:12.443102+00:00",
         "company": "Lamosaic India Limited",
         "series": "SM",
         "isin": "INE0R0201012",
@@ -77823,15 +77889,6 @@
         "segment": "SME"
       }
     },
-    "SAJHOTELS": {
-      "screen_metrics": {
-        "company": "Saj Hotels Limited",
-        "series": "SM",
-        "isin": "INE00MT01022",
-        "listing_date": "07-Oct-24",
-        "segment": "SME"
-      }
-    },
     "HVAX": {
       "screen_metrics": {
         "promoter_holding": 66.65,
@@ -77856,6 +77913,15 @@
         "company": "HVAX Technologies Limited",
         "series": "SM",
         "isin": "INE0TO501019",
+        "listing_date": "07-Oct-24",
+        "segment": "SME"
+      }
+    },
+    "SAJHOTELS": {
+      "screen_metrics": {
+        "company": "Saj Hotels Limited",
+        "series": "SM",
+        "isin": "INE00MT01022",
         "listing_date": "07-Oct-24",
         "segment": "SME"
       }
@@ -77888,6 +77954,15 @@
         "segment": "SME"
       }
     },
+    "SAHASRA": {
+      "screen_metrics": {
+        "company": "Sahasra Electronic Solutions Limited",
+        "series": "SM",
+        "isin": "INE0RBQ01018",
+        "listing_date": "04-Oct-24",
+        "segment": "SME"
+      }
+    },
     "DIVYADHAN": {
       "screen_metrics": {
         "promoter_holding": 69.94,
@@ -77908,7 +77983,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/DIVYADHAN/consolidated/",
-        "fetched_at": "2026-12-09T18:08:37.182699+00:00",
+        "fetched_at": "2026-12-10T07:39:26.430465+00:00",
         "company": "Divyadhan Recycling Industries Limited",
         "series": "SM",
         "isin": "INE0QYI01019",
@@ -77916,12 +77991,12 @@
         "segment": "SME"
       }
     },
-    "SAHASRA": {
+    "UNILEX": {
       "screen_metrics": {
-        "company": "Sahasra Electronic Solutions Limited",
+        "company": "Unilex Colours and Chemicals Limited",
         "series": "SM",
-        "isin": "INE0RBQ01018",
-        "listing_date": "04-Oct-24",
+        "isin": "INE0B2801011",
+        "listing_date": "03-Oct-24",
         "segment": "SME"
       }
     },
@@ -77943,15 +78018,6 @@
         "segment": "SME"
       }
     },
-    "UNILEX": {
-      "screen_metrics": {
-        "company": "Unilex Colours and Chemicals Limited",
-        "series": "SM",
-        "isin": "INE0B2801011",
-        "listing_date": "03-Oct-24",
-        "segment": "SME"
-      }
-    },
     "WOL3D": {
       "screen_metrics": {
         "company": "Wol 3D India Limited",
@@ -77967,24 +78033,6 @@
         "series": "SM",
         "isin": "INE0MVO01012",
         "listing_date": "30-Sep-24",
-        "segment": "SME"
-      }
-    },
-    "PHOGLOBAL": {
-      "screen_metrics": {
-        "company": "Phoenix Overseas Limited",
-        "series": "SM",
-        "isin": "INE0FPO01018",
-        "listing_date": "27-Sep-24",
-        "segment": "SME"
-      }
-    },
-    "SDREAMS": {
-      "screen_metrics": {
-        "company": "S D Retail Limited",
-        "series": "SM",
-        "isin": "INE0X6F01017",
-        "listing_date": "27-Sep-24",
         "segment": "SME"
       }
     },
@@ -78008,10 +78056,19 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/AVIANSH/consolidated/",
-        "fetched_at": "2026-12-09T18:08:06.434157+00:00",
+        "fetched_at": "2026-12-10T07:38:57.602816+00:00",
         "company": "Avi Ansh Textile Limited",
         "series": "SM",
         "isin": "INE0TFB01017",
+        "listing_date": "27-Sep-24",
+        "segment": "SME"
+      }
+    },
+    "SDREAMS": {
+      "screen_metrics": {
+        "company": "S D Retail Limited",
+        "series": "SM",
+        "isin": "INE0X6F01017",
         "listing_date": "27-Sep-24",
         "segment": "SME"
       }
@@ -78044,6 +78101,15 @@
         "segment": "SME"
       }
     },
+    "PHOGLOBAL": {
+      "screen_metrics": {
+        "company": "Phoenix Overseas Limited",
+        "series": "SM",
+        "isin": "INE0FPO01018",
+        "listing_date": "27-Sep-24",
+        "segment": "SME"
+      }
+    },
     "KALANA": {
       "screen_metrics": {
         "promoter_holding": 66.88,
@@ -78064,7 +78130,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/KALANA/consolidated/",
-        "fetched_at": "2026-12-09T18:09:21.521599+00:00",
+        "fetched_at": "2026-12-10T07:40:04.790682+00:00",
         "company": "Kalana Ispat Limited",
         "series": "SM",
         "isin": "INE0T0L01014",
@@ -78078,6 +78144,43 @@
         "series": "SM",
         "isin": "INE0Q6001012",
         "listing_date": "25-Sep-24",
+        "segment": "SME"
+      }
+    },
+    "OSELDEVICE": {
+      "screen_metrics": {
+        "company": "Osel Devices Limited",
+        "series": "SM",
+        "isin": "INE0RMF01018",
+        "listing_date": "24-Sep-24",
+        "segment": "SME"
+      }
+    },
+    "ENVIRO": {
+      "screen_metrics": {
+        "promoter_holding": 69.78,
+        "promoter_change": 0.93,
+        "fii_holding": 1.06,
+        "dii_holding": 0.0,
+        "public_holding": 29.16,
+        "market_cap_cr": null,
+        "current_price": null,
+        "stock_pe": null,
+        "book_value": null,
+        "dividend_yield": null,
+        "roce": null,
+        "roe": null,
+        "face_value": null,
+        "high_52w": null,
+        "low_52w": null,
+        "sector": null,
+        "industry": null,
+        "source_url": "https://www.screener.in/company/ENVIRO/consolidated/",
+        "fetched_at": "2026-12-10T07:39:33.964792+00:00",
+        "company": "Envirotech Systems Limited",
+        "series": "SM",
+        "isin": "INE0SUH01015",
+        "listing_date": "24-Sep-24",
         "segment": "SME"
       }
     },
@@ -78109,48 +78212,11 @@
         "segment": "SME"
       }
     },
-    "ENVIRO": {
-      "screen_metrics": {
-        "promoter_holding": 69.78,
-        "promoter_change": 0.93,
-        "fii_holding": 1.06,
-        "dii_holding": 0.0,
-        "public_holding": 29.16,
-        "market_cap_cr": null,
-        "current_price": null,
-        "stock_pe": null,
-        "book_value": null,
-        "dividend_yield": null,
-        "roce": null,
-        "roe": null,
-        "face_value": null,
-        "high_52w": null,
-        "low_52w": null,
-        "sector": null,
-        "industry": null,
-        "source_url": "https://www.screener.in/company/ENVIRO/consolidated/",
-        "fetched_at": "2026-12-09T18:08:45.010587+00:00",
-        "company": "Envirotech Systems Limited",
-        "series": "SM",
-        "isin": "INE0SUH01015",
-        "listing_date": "24-Sep-24",
-        "segment": "SME"
-      }
-    },
     "PELATRO": {
       "screen_metrics": {
         "company": "Pelatro Limited",
         "series": "SM",
         "isin": "INE0VG601013",
-        "listing_date": "24-Sep-24",
-        "segment": "SME"
-      }
-    },
-    "OSELDEVICE": {
-      "screen_metrics": {
-        "company": "Osel Devices Limited",
-        "series": "SM",
-        "isin": "INE0RMF01018",
         "listing_date": "24-Sep-24",
         "segment": "SME"
       }
@@ -78220,30 +78286,11 @@
         "segment": "SME"
       }
     },
-    "GAJANAND": {
+    "SHUBHSHREE": {
       "screen_metrics": {
-        "promoter_holding": 62.94,
-        "promoter_change": 0.0,
-        "fii_holding": 0.25,
-        "dii_holding": null,
-        "public_holding": 36.8,
-        "market_cap_cr": null,
-        "current_price": null,
-        "stock_pe": null,
-        "book_value": null,
-        "dividend_yield": null,
-        "roce": null,
-        "roe": null,
-        "face_value": null,
-        "high_52w": null,
-        "low_52w": null,
-        "sector": null,
-        "industry": null,
-        "source_url": "https://www.screener.in/company/GAJANAND/consolidated/",
-        "fetched_at": "2026-12-09T18:08:50.876458+00:00",
-        "company": "Gajanand International Limited",
+        "company": "Shubhshree Biofuels Energy Limited",
         "series": "SM",
-        "isin": "INE0QTE01018",
+        "isin": "INE0UL701015",
         "listing_date": "16-Sep-24",
         "segment": "SME"
       }
@@ -78268,7 +78315,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/AUSL/consolidated/",
-        "fetched_at": "2026-12-09T18:08:04.459491+00:00",
+        "fetched_at": "2026-12-10T07:38:55.727466+00:00",
         "company": "Aditya Ultra Steel Limited",
         "series": "SM",
         "isin": "INE01YQ01013",
@@ -78276,11 +78323,30 @@
         "segment": "SME"
       }
     },
-    "SHUBHSHREE": {
+    "GAJANAND": {
       "screen_metrics": {
-        "company": "Shubhshree Biofuels Energy Limited",
+        "promoter_holding": 62.94,
+        "promoter_change": 0.0,
+        "fii_holding": 0.25,
+        "dii_holding": null,
+        "public_holding": 36.8,
+        "market_cap_cr": null,
+        "current_price": null,
+        "stock_pe": null,
+        "book_value": null,
+        "dividend_yield": null,
+        "roce": null,
+        "roe": null,
+        "face_value": null,
+        "high_52w": null,
+        "low_52w": null,
+        "sector": null,
+        "industry": null,
+        "source_url": "https://www.screener.in/company/GAJANAND/consolidated/",
+        "fetched_at": "2026-12-10T07:39:38.618225+00:00",
+        "company": "Gajanand International Limited",
         "series": "SM",
-        "isin": "INE0UL701015",
+        "isin": "INE0QTE01018",
         "listing_date": "16-Sep-24",
         "segment": "SME"
       }
@@ -78360,7 +78426,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/BOSS/consolidated/",
-        "fetched_at": "2026-12-09T18:08:20.549647+00:00",
+        "fetched_at": "2026-12-10T07:39:10.388803+00:00",
         "company": "Boss Packaging Solutions Limited",
         "series": "ST",
         "isin": "INE0QNI01012",
@@ -78397,7 +78463,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/AERON/consolidated/",
-        "fetched_at": "2026-12-09T18:07:41.168415+00:00",
+        "fetched_at": "2026-12-10T07:38:32.985997+00:00",
         "company": "Aeron Composite Limited",
         "series": "SM",
         "isin": "INE0WL801011",
@@ -78405,30 +78471,11 @@
         "segment": "SME"
       }
     },
-    "JAYBEE": {
+    "VDEAL": {
       "screen_metrics": {
-        "promoter_holding": 70.61,
-        "promoter_change": 0.0,
-        "fii_holding": 0.7,
-        "dii_holding": 0.11,
-        "public_holding": 28.58,
-        "market_cap_cr": null,
-        "current_price": null,
-        "stock_pe": null,
-        "book_value": null,
-        "dividend_yield": null,
-        "roce": null,
-        "roe": null,
-        "face_value": null,
-        "high_52w": null,
-        "low_52w": null,
-        "sector": null,
-        "industry": null,
-        "source_url": "https://www.screener.in/company/JAYBEE/consolidated/",
-        "fetched_at": "2026-12-09T18:09:17.617351+00:00",
-        "company": "Jay Bee Laminations Limited",
+        "company": "Vdeal System Limited",
         "series": "SM",
-        "isin": "INE0SMY01017",
+        "isin": "INE0U2M01015",
         "listing_date": "03-Sep-24",
         "segment": "SME"
       }
@@ -78461,11 +78508,30 @@
         "segment": "SME"
       }
     },
-    "VDEAL": {
+    "JAYBEE": {
       "screen_metrics": {
-        "company": "Vdeal System Limited",
+        "promoter_holding": 70.61,
+        "promoter_change": 0.0,
+        "fii_holding": 0.7,
+        "dii_holding": 0.11,
+        "public_holding": 28.58,
+        "market_cap_cr": null,
+        "current_price": null,
+        "stock_pe": null,
+        "book_value": null,
+        "dividend_yield": null,
+        "roce": null,
+        "roe": null,
+        "face_value": null,
+        "high_52w": null,
+        "low_52w": null,
+        "sector": null,
+        "industry": null,
+        "source_url": "https://www.screener.in/company/JAYBEE/consolidated/",
+        "fetched_at": "2026-12-10T07:40:00.971635+00:00",
+        "company": "Jay Bee Laminations Limited",
         "series": "SM",
-        "isin": "INE0U2M01015",
+        "isin": "INE0SMY01017",
         "listing_date": "03-Sep-24",
         "segment": "SME"
       }
@@ -78490,7 +78556,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/IDEALTECHO/consolidated/",
-        "fetched_at": "2026-12-09T18:09:07.373286+00:00",
+        "fetched_at": "2026-12-10T07:39:52.500493+00:00",
         "company": "Ideal Technoplast Industries Limited",
         "series": "SM",
         "isin": "INE0T9I01011",
@@ -78504,6 +78570,34 @@
         "series": "SM",
         "isin": "INE0KZF01015",
         "listing_date": "28-Aug-24",
+        "segment": "SME"
+      }
+    },
+    "FORCAS": {
+      "screen_metrics": {
+        "promoter_holding": 60.3,
+        "promoter_change": 0.0,
+        "fii_holding": 0.0,
+        "dii_holding": 0.01,
+        "public_holding": 39.7,
+        "market_cap_cr": null,
+        "current_price": null,
+        "stock_pe": null,
+        "book_value": null,
+        "dividend_yield": null,
+        "roce": null,
+        "roe": null,
+        "face_value": null,
+        "high_52w": null,
+        "low_52w": null,
+        "sector": null,
+        "industry": null,
+        "source_url": "https://www.screener.in/company/FORCAS/consolidated/",
+        "fetched_at": "2026-12-10T07:39:37.685927+00:00",
+        "company": "Forcas Studio Limited",
+        "series": "SM",
+        "isin": "INE0U2501017",
+        "listing_date": "26-Aug-24",
         "segment": "SME"
       }
     },
@@ -78535,34 +78629,6 @@
         "segment": "SME"
       }
     },
-    "FORCAS": {
-      "screen_metrics": {
-        "promoter_holding": 60.3,
-        "promoter_change": 0.0,
-        "fii_holding": 0.0,
-        "dii_holding": 0.01,
-        "public_holding": 39.7,
-        "market_cap_cr": null,
-        "current_price": null,
-        "stock_pe": null,
-        "book_value": null,
-        "dividend_yield": null,
-        "roce": null,
-        "roe": null,
-        "face_value": null,
-        "high_52w": null,
-        "low_52w": null,
-        "sector": null,
-        "industry": null,
-        "source_url": "https://www.screener.in/company/FORCAS/consolidated/",
-        "fetched_at": "2026-12-09T18:08:49.906707+00:00",
-        "company": "Forcas Studio Limited",
-        "series": "SM",
-        "isin": "INE0U2501017",
-        "listing_date": "26-Aug-24",
-        "segment": "SME"
-      }
-    },
     "BALCO": {
       "screen_metrics": {
         "promoter_holding": 63.35,
@@ -78583,7 +78649,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/BALCO/consolidated/",
-        "fetched_at": "2026-12-09T18:08:10.342149+00:00",
+        "fetched_at": "2026-12-10T07:39:01.397639+00:00",
         "company": "Solve Plastic Products Limited",
         "series": "SM",
         "isin": "INE0U0201016",
@@ -78683,15 +78749,6 @@
         "segment": "SME"
       }
     },
-    "SSEGL": {
-      "screen_metrics": {
-        "company": "Sathlokhar Synergys E&C Global Limited",
-        "series": "SM",
-        "isin": "INE0RFP01011",
-        "listing_date": "06-Aug-24",
-        "segment": "SME"
-      }
-    },
     "ASHALOG": {
       "screen_metrics": {
         "promoter_holding": 68.03,
@@ -78729,6 +78786,15 @@
         "segment": "SME"
       }
     },
+    "SSEGL": {
+      "screen_metrics": {
+        "company": "Sathlokhar Synergys E&C Global Limited",
+        "series": "SM",
+        "isin": "INE0RFP01011",
+        "listing_date": "06-Aug-24",
+        "segment": "SME"
+      }
+    },
     "BULKCORP": {
       "screen_metrics": {
         "promoter_holding": 72.26,
@@ -78749,20 +78815,11 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/BULKCORP/consolidated/",
-        "fetched_at": "2026-12-09T18:08:21.521536+00:00",
+        "fetched_at": "2026-12-10T07:39:11.327704+00:00",
         "company": "Bulkcorp International Limited",
         "series": "SM",
         "isin": "INE0SZ301012",
         "listing_date": "06-Aug-24",
-        "segment": "SME"
-      }
-    },
-    "SATECH": {
-      "screen_metrics": {
-        "company": "S A Tech Software India Limited",
-        "series": "SM",
-        "isin": "INE0BSN01013",
-        "listing_date": "02-Aug-24",
         "segment": "SME"
       }
     },
@@ -78790,6 +78847,15 @@
         "company": "Esprit Stones Limited",
         "series": "SM",
         "isin": "INE0SBP01018",
+        "listing_date": "02-Aug-24",
+        "segment": "SME"
+      }
+    },
+    "SATECH": {
+      "screen_metrics": {
+        "company": "S A Tech Software India Limited",
+        "series": "SM",
+        "isin": "INE0BSN01013",
         "listing_date": "02-Aug-24",
         "segment": "SME"
       }
@@ -78888,6 +78954,25 @@
     },
     "MACOBSTECH": {
       "screen_metrics": {
+        "promoter_holding": 47.78,
+        "promoter_change": 0.0,
+        "fii_holding": 0.0,
+        "dii_holding": 0.23,
+        "public_holding": 51.99,
+        "market_cap_cr": 191.0,
+        "current_price": 195.0,
+        "stock_pe": 45.7,
+        "book_value": 45.2,
+        "dividend_yield": 0.0,
+        "roce": 11.0,
+        "roe": 8.33,
+        "face_value": 10.0,
+        "high_52w": null,
+        "low_52w": null,
+        "sector": "Personal Products",
+        "industry": "Personal Care",
+        "source_url": "https://www.screener.in/company/MACOBSTECH/consolidated/",
+        "fetched_at": "2026-12-10T07:41:10.261392+00:00",
         "company": "Macobs Technologies Limited",
         "series": "SM",
         "isin": "INE0R0J01010",
@@ -78915,7 +79000,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/KATARIA/consolidated/",
-        "fetched_at": "2026-12-09T18:09:23.519301+00:00",
+        "fetched_at": "2026-12-10T07:40:06.663321+00:00",
         "company": "Kataria Industries Limited",
         "series": "ST",
         "isin": "INE0SVY01018",
@@ -79007,7 +79092,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/EFFWA/consolidated/",
-        "fetched_at": "2026-12-09T18:08:43.060228+00:00",
+        "fetched_at": "2026-12-10T07:39:31.104515+00:00",
         "company": "Effwa Infra & Research Limited",
         "series": "SM",
         "isin": "INE0U9101019",
@@ -79080,30 +79165,11 @@
         "segment": "SME"
       }
     },
-    "AKIKO": {
+    "PCCL": {
       "screen_metrics": {
-        "promoter_holding": 67.29,
-        "promoter_change": 0.0,
-        "fii_holding": 0.03,
-        "dii_holding": 2.3,
-        "public_holding": 30.39,
-        "market_cap_cr": 474.0,
-        "current_price": 440.0,
-        "stock_pe": 20.0,
-        "book_value": 69.9,
-        "dividend_yield": 0.0,
-        "roce": 37.3,
-        "roe": 29.4,
-        "face_value": 10.0,
-        "high_52w": null,
-        "low_52w": null,
-        "sector": "Finance",
-        "industry": "Other Financial Services",
-        "source_url": "https://www.screener.in/company/AKIKO/consolidated/",
-        "fetched_at": "2026-12-05T04:07:03.408455+00:00",
-        "company": "Akiko Global Services Limited",
-        "series": "SM",
-        "isin": "INE0PMR01017",
+        "company": "Petro Carbon and Chemicals Limited",
+        "series": "ST",
+        "isin": "INE998U01015",
         "listing_date": "02-Jul-24",
         "segment": "SME"
       }
@@ -79136,21 +79202,31 @@
         "segment": "SME"
       }
     },
-    "PCCL": {
+    "AKIKO": {
       "screen_metrics": {
-        "company": "Petro Carbon and Chemicals Limited",
-        "series": "ST",
-        "isin": "INE998U01015",
-        "listing_date": "02-Jul-24",
-        "segment": "SME"
-      }
-    },
-    "SPCL": {
-      "screen_metrics": {
-        "company": "Shivalic Power Control Limited",
+        "promoter_holding": 67.29,
+        "promoter_change": 0.0,
+        "fii_holding": 0.03,
+        "dii_holding": 2.3,
+        "public_holding": 30.39,
+        "market_cap_cr": 474.0,
+        "current_price": 440.0,
+        "stock_pe": 20.0,
+        "book_value": 69.9,
+        "dividend_yield": 0.0,
+        "roce": 37.3,
+        "roe": 29.4,
+        "face_value": 10.0,
+        "high_52w": null,
+        "low_52w": null,
+        "sector": "Finance",
+        "industry": "Other Financial Services",
+        "source_url": "https://www.screener.in/company/AKIKO/consolidated/",
+        "fetched_at": "2026-12-05T04:07:03.408455+00:00",
+        "company": "Akiko Global Services Limited",
         "series": "SM",
-        "isin": "INE0T7B01010",
-        "listing_date": "01-Jul-24",
+        "isin": "INE0PMR01017",
+        "listing_date": "02-Jul-24",
         "segment": "SME"
       }
     },
@@ -79159,6 +79235,15 @@
         "company": "Mason Infratech Limited",
         "series": "SM",
         "isin": "INE0SH001010",
+        "listing_date": "01-Jul-24",
+        "segment": "SME"
+      }
+    },
+    "SYLVANPLY": {
+      "screen_metrics": {
+        "company": "Sylvan Plyboard (India) Limited",
+        "series": "SM",
+        "isin": "INE01IH01015",
         "listing_date": "01-Jul-24",
         "segment": "SME"
       }
@@ -79172,11 +79257,11 @@
         "segment": "SME"
       }
     },
-    "SYLVANPLY": {
+    "SPCL": {
       "screen_metrics": {
-        "company": "Sylvan Plyboard (India) Limited",
+        "company": "Shivalic Power Control Limited",
         "series": "SM",
-        "isin": "INE01IH01015",
+        "isin": "INE0T7B01010",
         "listing_date": "01-Jul-24",
         "segment": "SME"
       }
@@ -79219,7 +79304,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/FALCONTECH/consolidated/",
-        "fetched_at": "2026-12-09T18:08:47.933235+00:00",
+        "fetched_at": "2026-12-10T07:39:35.825411+00:00",
         "company": "Falcon Technoprojects India Limited",
         "series": "SM",
         "isin": "INE0PQK01013",
@@ -79247,7 +79332,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/DURLAX/consolidated/",
-        "fetched_at": "2026-12-09T18:08:40.108854+00:00",
+        "fetched_at": "2026-12-10T07:39:29.236936+00:00",
         "company": "Durlax Top Surface Limited",
         "series": "SM",
         "isin": "INE0OUW01013",
@@ -79386,11 +79471,20 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/GSMFOILS/consolidated/",
-        "fetched_at": "2026-12-09T18:08:57.782103+00:00",
+        "fetched_at": "2026-12-10T07:39:44.289400+00:00",
         "company": "GSM Foils Limited",
         "series": "SM",
         "isin": "INE0SQY01018",
         "listing_date": "31-May-24",
+        "segment": "SME"
+      }
+    },
+    "RULKA": {
+      "screen_metrics": {
+        "company": "Rulka Electricals Limited",
+        "series": "SM",
+        "isin": "INE0R7301013",
+        "listing_date": "24-May-24",
         "segment": "SME"
       }
     },
@@ -79418,15 +79512,6 @@
         "company": "Hoac Foods India Limited",
         "series": "SM",
         "isin": "INE0S6S01017",
-        "listing_date": "24-May-24",
-        "segment": "SME"
-      }
-    },
-    "RULKA": {
-      "screen_metrics": {
-        "company": "Rulka Electricals Limited",
-        "series": "SM",
-        "isin": "INE0R7301013",
         "listing_date": "24-May-24",
         "segment": "SME"
       }
@@ -79477,6 +79562,15 @@
         "segment": "SME"
       }
     },
+    "MANDEEP": {
+      "screen_metrics": {
+        "company": "Mandeep Auto Industries Limited",
+        "series": "SM",
+        "isin": "INE0R3T01013",
+        "listing_date": "21-May-24",
+        "segment": "SME"
+      }
+    },
     "ABSMARINE": {
       "screen_metrics": {
         "promoter_holding": 64.04,
@@ -79501,15 +79595,6 @@
         "company": "ABS Marine Services Limited",
         "series": "SM",
         "isin": "INE0QRV01016",
-        "listing_date": "21-May-24",
-        "segment": "SME"
-      }
-    },
-    "MANDEEP": {
-      "screen_metrics": {
-        "company": "Mandeep Auto Industries Limited",
-        "series": "SM",
-        "isin": "INE0R3T01013",
         "listing_date": "21-May-24",
         "segment": "SME"
       }
@@ -79560,20 +79645,20 @@
         "segment": "SME"
       }
     },
-    "WINSOL": {
-      "screen_metrics": {
-        "company": "Winsol Engineers Limited",
-        "series": "SM",
-        "isin": "INE0S3D01016",
-        "listing_date": "14-May-24",
-        "segment": "SME"
-      }
-    },
     "REFRACTORY": {
       "screen_metrics": {
         "company": "Refractory Shapes Limited",
         "series": "ST",
         "isin": "INE0TNX01015",
+        "listing_date": "14-May-24",
+        "segment": "SME"
+      }
+    },
+    "WINSOL": {
+      "screen_metrics": {
+        "company": "Winsol Engineers Limited",
+        "series": "SM",
+        "isin": "INE0S3D01016",
         "listing_date": "14-May-24",
         "segment": "SME"
       }
@@ -79616,7 +79701,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/BIRDYS/consolidated/",
-        "fetched_at": "2026-12-09T18:08:15.234285+00:00",
+        "fetched_at": "2026-12-10T07:39:06.109532+00:00",
         "company": "Grill Splendour Services Limited",
         "series": "SM",
         "isin": "INE0PC901019",
@@ -79681,7 +79766,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/DRSCARGO/consolidated/",
-        "fetched_at": "2026-12-09T18:08:39.132830+00:00",
+        "fetched_at": "2026-12-10T07:39:28.296954+00:00",
         "company": "DRS Cargo Movers Limited",
         "series": "SM",
         "isin": "INE0QZM01018",
@@ -79745,15 +79830,6 @@
         "segment": "SME"
       }
     },
-    "YASHOPTICS": {
-      "screen_metrics": {
-        "company": "Yash Optics & Lens Limited",
-        "series": "SM",
-        "isin": "INE0TO601017",
-        "listing_date": "08-Apr-24",
-        "segment": "SME"
-      }
-    },
     "K2INFRA": {
       "screen_metrics": {
         "promoter_holding": 40.94,
@@ -79778,6 +79854,15 @@
         "company": "K2 Infragen Limited",
         "series": "SM",
         "isin": "INE0DEZ01013",
+        "listing_date": "08-Apr-24",
+        "segment": "SME"
+      }
+    },
+    "YASHOPTICS": {
+      "screen_metrics": {
+        "company": "Yash Optics & Lens Limited",
+        "series": "SM",
+        "isin": "INE0TO601017",
         "listing_date": "08-Apr-24",
         "segment": "SME"
       }
@@ -79809,34 +79894,6 @@
         "segment": "SME"
       }
     },
-    "ASPIRE": {
-      "screen_metrics": {
-        "promoter_holding": 72.77,
-        "promoter_change": 0.42,
-        "fii_holding": 0.0,
-        "dii_holding": 1.53,
-        "public_holding": 25.7,
-        "market_cap_cr": null,
-        "current_price": null,
-        "stock_pe": null,
-        "book_value": null,
-        "dividend_yield": null,
-        "roce": null,
-        "roe": null,
-        "face_value": null,
-        "high_52w": null,
-        "low_52w": null,
-        "sector": null,
-        "industry": null,
-        "source_url": "https://www.screener.in/company/ASPIRE/consolidated/",
-        "fetched_at": "2026-12-09T18:08:02.512107+00:00",
-        "company": "Aspire & Innovative Advertising Limited",
-        "series": "ST",
-        "isin": "INE0S7801010",
-        "listing_date": "03-Apr-24",
-        "segment": "SME"
-      }
-    },
     "BLUEPEBBLE": {
       "screen_metrics": {
         "promoter_holding": 73.59,
@@ -79865,6 +79922,34 @@
         "segment": "SME"
       }
     },
+    "ASPIRE": {
+      "screen_metrics": {
+        "promoter_holding": 72.77,
+        "promoter_change": 0.42,
+        "fii_holding": 0.0,
+        "dii_holding": 1.53,
+        "public_holding": 25.7,
+        "market_cap_cr": null,
+        "current_price": null,
+        "stock_pe": null,
+        "book_value": null,
+        "dividend_yield": null,
+        "roce": null,
+        "roe": null,
+        "face_value": null,
+        "high_52w": null,
+        "low_52w": null,
+        "sector": null,
+        "industry": null,
+        "source_url": "https://www.screener.in/company/ASPIRE/consolidated/",
+        "fetched_at": "2026-12-10T07:38:53.861304+00:00",
+        "company": "Aspire & Innovative Advertising Limited",
+        "series": "ST",
+        "isin": "INE0S7801010",
+        "listing_date": "03-Apr-24",
+        "segment": "SME"
+      }
+    },
     "NAMAN": {
       "screen_metrics": {
         "company": "Naman Industries Proxima Limited",
@@ -79880,34 +79965,6 @@
         "series": "SM",
         "isin": "INE0S2E01016",
         "listing_date": "01-Apr-24",
-        "segment": "SME"
-      }
-    },
-    "ENFUSE": {
-      "screen_metrics": {
-        "promoter_holding": 70.62,
-        "promoter_change": 0.0,
-        "fii_holding": 0.0,
-        "dii_holding": 2.08,
-        "public_holding": 27.3,
-        "market_cap_cr": 108.0,
-        "current_price": 122.0,
-        "stock_pe": null,
-        "book_value": 18.6,
-        "dividend_yield": 0.0,
-        "roce": -22.0,
-        "roe": -56.3,
-        "face_value": 10.0,
-        "high_52w": null,
-        "low_52w": null,
-        "sector": "IT - Services",
-        "industry": "IT Enabled Services",
-        "source_url": "https://www.screener.in/company/ENFUSE/consolidated/",
-        "fetched_at": "2026-12-05T04:09:16.645252+00:00",
-        "company": "Enfuse Solutions Limited",
-        "series": "SM",
-        "isin": "INE0S3X01014",
-        "listing_date": "22-Mar-24",
         "segment": "SME"
       }
     },
@@ -79935,6 +79992,34 @@
         "company": "Enser Communications Limited",
         "series": "SM",
         "isin": "INE0R9I01021",
+        "listing_date": "22-Mar-24",
+        "segment": "SME"
+      }
+    },
+    "ENFUSE": {
+      "screen_metrics": {
+        "promoter_holding": 70.62,
+        "promoter_change": 0.0,
+        "fii_holding": 0.0,
+        "dii_holding": 2.08,
+        "public_holding": 27.3,
+        "market_cap_cr": 108.0,
+        "current_price": 122.0,
+        "stock_pe": null,
+        "book_value": 18.6,
+        "dividend_yield": 0.0,
+        "roce": -22.0,
+        "roe": -56.3,
+        "face_value": 10.0,
+        "high_52w": null,
+        "low_52w": null,
+        "sector": "IT - Services",
+        "industry": "IT Enabled Services",
+        "source_url": "https://www.screener.in/company/ENFUSE/consolidated/",
+        "fetched_at": "2026-12-05T04:09:16.645252+00:00",
+        "company": "Enfuse Solutions Limited",
+        "series": "SM",
+        "isin": "INE0S3X01014",
         "listing_date": "22-Mar-24",
         "segment": "SME"
       }
@@ -80048,15 +80133,6 @@
         "segment": "SME"
       }
     },
-    "ZENITHDRUG": {
-      "screen_metrics": {
-        "company": "Zenith Drugs Limited",
-        "series": "SM",
-        "isin": "INE0QWN01013",
-        "listing_date": "27-Feb-24",
-        "segment": "SME"
-      }
-    },
     "DEEM": {
       "screen_metrics": {
         "promoter_holding": 67.1,
@@ -80077,11 +80153,29 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/DEEM/consolidated/",
-        "fetched_at": "2026-12-09T18:08:34.267146+00:00",
+        "fetched_at": "2026-12-10T07:39:23.598507+00:00",
         "company": "Deem Roll Tech Limited",
         "series": "SM",
         "isin": "INE586O01011",
         "listing_date": "27-Feb-24",
+        "segment": "SME"
+      }
+    },
+    "ZENITHDRUG": {
+      "screen_metrics": {
+        "company": "Zenith Drugs Limited",
+        "series": "SM",
+        "isin": "INE0QWN01013",
+        "listing_date": "27-Feb-24",
+        "segment": "SME"
+      }
+    },
+    "TCL": {
+      "screen_metrics": {
+        "company": "Thaai Casting Limited",
+        "series": "SM",
+        "isin": "INE0QJL01014",
+        "listing_date": "23-Feb-24",
         "segment": "SME"
       }
     },
@@ -80169,15 +80263,6 @@
         "segment": "SME"
       }
     },
-    "TCL": {
-      "screen_metrics": {
-        "company": "Thaai Casting Limited",
-        "series": "SM",
-        "isin": "INE0QJL01014",
-        "listing_date": "23-Feb-24",
-        "segment": "SME"
-      }
-    },
     "WTICAB": {
       "screen_metrics": {
         "company": "Wise Travel India Limited",
@@ -80244,7 +80329,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/ITALIANE/consolidated/",
-        "fetched_at": "2026-12-09T18:09:13.680714+00:00",
+        "fetched_at": "2026-12-10T07:39:57.226565+00:00",
         "company": "Italian Edibles Limited",
         "series": "SM",
         "isin": "INE0R7R01018",
@@ -80289,30 +80374,30 @@
         "segment": "SME"
       }
     },
-    "FONEBOX": {
+    "DELAPLEX": {
       "screen_metrics": {
-        "promoter_holding": 71.89,
-        "promoter_change": -1.52,
-        "fii_holding": 3.3,
+        "promoter_holding": 73.86,
+        "promoter_change": -0.39,
+        "fii_holding": 0.0,
         "dii_holding": 0.0,
-        "public_holding": 24.81,
-        "market_cap_cr": 157.0,
-        "current_price": 119.0,
-        "stock_pe": 98.3,
-        "book_value": 56.3,
+        "public_holding": 26.14,
+        "market_cap_cr": 93.8,
+        "current_price": 103.0,
+        "stock_pe": 8.38,
+        "book_value": 105.0,
         "dividend_yield": 0.0,
-        "roce": 56.8,
-        "roe": 114.0,
+        "roce": 20.1,
+        "roe": 15.7,
         "face_value": 10.0,
         "high_52w": null,
         "low_52w": null,
-        "sector": "Retailing",
-        "industry": "Speciality Retail",
-        "source_url": "https://www.screener.in/company/FONEBOX/consolidated/",
-        "fetched_at": "2026-12-05T04:09:33.899477+00:00",
-        "company": "Fonebox Retail Limited",
+        "sector": "IT - Software",
+        "industry": "Computers - Software & Consulting",
+        "source_url": "https://www.screener.in/company/DELAPLEX/consolidated/",
+        "fetched_at": "2026-12-05T04:08:43.129738+00:00",
+        "company": "Delaplex Limited",
         "series": "ST",
-        "isin": "INE0Q4701019",
+        "isin": "INE0SK801018",
         "listing_date": "02-Feb-24",
         "segment": "SME"
       }
@@ -80345,59 +80430,31 @@
         "segment": "SME"
       }
     },
-    "DELAPLEX": {
+    "FONEBOX": {
       "screen_metrics": {
-        "promoter_holding": 73.86,
-        "promoter_change": -0.39,
-        "fii_holding": 0.0,
+        "promoter_holding": 71.89,
+        "promoter_change": -1.52,
+        "fii_holding": 3.3,
         "dii_holding": 0.0,
-        "public_holding": 26.14,
-        "market_cap_cr": 93.8,
-        "current_price": 103.0,
-        "stock_pe": 8.38,
-        "book_value": 105.0,
+        "public_holding": 24.81,
+        "market_cap_cr": 157.0,
+        "current_price": 119.0,
+        "stock_pe": 98.3,
+        "book_value": 56.3,
         "dividend_yield": 0.0,
-        "roce": 20.1,
-        "roe": 15.7,
+        "roce": 56.8,
+        "roe": 114.0,
         "face_value": 10.0,
         "high_52w": null,
         "low_52w": null,
-        "sector": "IT - Software",
-        "industry": "Computers - Software & Consulting",
-        "source_url": "https://www.screener.in/company/DELAPLEX/consolidated/",
-        "fetched_at": "2026-12-05T04:08:43.129738+00:00",
-        "company": "Delaplex Limited",
+        "sector": "Retailing",
+        "industry": "Speciality Retail",
+        "source_url": "https://www.screener.in/company/FONEBOX/consolidated/",
+        "fetched_at": "2026-12-05T04:09:33.899477+00:00",
+        "company": "Fonebox Retail Limited",
         "series": "ST",
-        "isin": "INE0SK801018",
+        "isin": "INE0Q4701019",
         "listing_date": "02-Feb-24",
-        "segment": "SME"
-      }
-    },
-    "ADDICTIVE": {
-      "screen_metrics": {
-        "promoter_holding": 63.96,
-        "promoter_change": -1.14,
-        "fii_holding": 0.57,
-        "dii_holding": 0.08,
-        "public_holding": 35.4,
-        "market_cap_cr": 63.1,
-        "current_price": 39.6,
-        "stock_pe": null,
-        "book_value": 51.2,
-        "dividend_yield": 0.0,
-        "roce": 0.9,
-        "roe": -0.56,
-        "face_value": 10.0,
-        "high_52w": null,
-        "low_52w": null,
-        "sector": "Other Consumer Services",
-        "industry": "E-Learning",
-        "source_url": "https://www.screener.in/company/ADDICTIVE/consolidated/",
-        "fetched_at": "2026-12-05T04:06:48.573787+00:00",
-        "company": "Addictive Learning Technology Limited",
-        "series": "ST",
-        "isin": "INE0RDH01021",
-        "listing_date": "30-Jan-24",
         "segment": "SME"
       }
     },
@@ -80425,6 +80482,34 @@
         "company": "Konstelec Engineers Limited",
         "series": "SM",
         "isin": "INE0QEI01011",
+        "listing_date": "30-Jan-24",
+        "segment": "SME"
+      }
+    },
+    "ADDICTIVE": {
+      "screen_metrics": {
+        "promoter_holding": 63.96,
+        "promoter_change": -1.14,
+        "fii_holding": 0.57,
+        "dii_holding": 0.08,
+        "public_holding": 35.4,
+        "market_cap_cr": 63.1,
+        "current_price": 39.6,
+        "stock_pe": null,
+        "book_value": 51.2,
+        "dividend_yield": 0.0,
+        "roce": 0.9,
+        "roe": -0.56,
+        "face_value": 10.0,
+        "high_52w": null,
+        "low_52w": null,
+        "sector": "Other Consumer Services",
+        "industry": "E-Learning",
+        "source_url": "https://www.screener.in/company/ADDICTIVE/consolidated/",
+        "fetched_at": "2026-12-05T04:06:48.573787+00:00",
+        "company": "Addictive Learning Technology Limited",
+        "series": "ST",
+        "isin": "INE0RDH01021",
         "listing_date": "30-Jan-24",
         "segment": "SME"
       }
@@ -80486,7 +80571,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/IBLFL/consolidated/",
-        "fetched_at": "2026-12-09T18:09:06.404378+00:00",
+        "fetched_at": "2026-12-10T07:39:51.572574+00:00",
         "company": "IBL Finance Limited",
         "series": "SM",
         "isin": "INE0O7401018",
@@ -80570,7 +80655,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/HRHNEXT/consolidated/",
-        "fetched_at": "2026-12-09T18:09:05.426364+00:00",
+        "fetched_at": "2026-12-10T07:39:50.645732+00:00",
         "company": "HRH Next Services Limited",
         "series": "SM",
         "isin": "INE0R3501012",
@@ -80615,24 +80700,6 @@
         "segment": "SME"
       }
     },
-    "TECHLABS": {
-      "screen_metrics": {
-        "company": "Trident Techlabs Limited",
-        "series": "SM",
-        "isin": "INE0QD201012",
-        "listing_date": "29-Dec-23",
-        "segment": "SME"
-      }
-    },
-    "SUPREMEPWR": {
-      "screen_metrics": {
-        "company": "Supreme Power Equipment Limited",
-        "series": "SM",
-        "isin": "INE0QHG01026",
-        "listing_date": "29-Dec-23",
-        "segment": "SME"
-      }
-    },
     "INDIFRA": {
       "screen_metrics": {
         "promoter_holding": 67.56,
@@ -80653,10 +80720,28 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/INDIFRA/consolidated/",
-        "fetched_at": "2026-12-09T18:09:10.755294+00:00",
+        "fetched_at": "2026-12-10T07:39:54.375386+00:00",
         "company": "Indifra Limited",
         "series": "SM",
         "isin": "INE0PS301014",
+        "listing_date": "29-Dec-23",
+        "segment": "SME"
+      }
+    },
+    "SUPREMEPWR": {
+      "screen_metrics": {
+        "company": "Supreme Power Equipment Limited",
+        "series": "SM",
+        "isin": "INE0QHG01026",
+        "listing_date": "29-Dec-23",
+        "segment": "SME"
+      }
+    },
+    "TECHLABS": {
+      "screen_metrics": {
+        "company": "Trident Techlabs Limited",
+        "series": "SM",
+        "isin": "INE0QD201012",
         "listing_date": "29-Dec-23",
         "segment": "SME"
       }
@@ -80681,7 +80766,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/EFORCE/consolidated/",
-        "fetched_at": "2026-12-09T18:08:44.031167+00:00",
+        "fetched_at": "2026-12-10T07:39:32.084438+00:00",
         "company": "Electro Force (India) Limited",
         "series": "SM",
         "isin": "INE0Q1W01012",
@@ -80736,7 +80821,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/ACCENTMIC/consolidated/",
-        "fetched_at": "2026-12-09T18:07:37.264184+00:00",
+        "fetched_at": "2026-12-10T07:38:30.162537+00:00",
         "company": "Accent Microcell Limited",
         "series": "SM",
         "isin": "INE0Q5D01013",
@@ -80781,6 +80866,15 @@
         "segment": "SME"
       }
     },
+    "MARINETRAN": {
+      "screen_metrics": {
+        "company": "Marinetrans India Limited",
+        "series": "SM",
+        "isin": "INE0P1P01017",
+        "listing_date": "08-Dec-23",
+        "segment": "SME"
+      }
+    },
     "CBAZAAR": {
       "screen_metrics": {
         "promoter_holding": 39.54,
@@ -80805,15 +80899,6 @@
         "company": "Net Avenue Technologies Limited",
         "series": "SM",
         "isin": "INE518X01015",
-        "listing_date": "08-Dec-23",
-        "segment": "SME"
-      }
-    },
-    "MARINETRAN": {
-      "screen_metrics": {
-        "company": "Marinetrans India Limited",
-        "series": "SM",
-        "isin": "INE0P1P01017",
         "listing_date": "08-Dec-23",
         "segment": "SME"
       }
@@ -80893,6 +80978,25 @@
     },
     "MAITREYA": {
       "screen_metrics": {
+        "promoter_holding": 73.11,
+        "promoter_change": 0.0,
+        "fii_holding": 0.0,
+        "dii_holding": 0.0,
+        "public_holding": 26.89,
+        "market_cap_cr": 78.3,
+        "current_price": 116.0,
+        "stock_pe": null,
+        "book_value": 41.3,
+        "dividend_yield": 0.0,
+        "roce": -1.85,
+        "roe": -9.34,
+        "face_value": 10.0,
+        "high_52w": null,
+        "low_52w": null,
+        "sector": "Healthcare Services",
+        "industry": "Hospital",
+        "source_url": "https://www.screener.in/company/MAITREYA/consolidated/",
+        "fetched_at": "2026-12-10T07:41:34.181445+00:00",
         "company": "Maitreya Medicare Limited",
         "series": "ST",
         "isin": "INE0PLQ01011",
@@ -80909,20 +81013,20 @@
         "segment": "SME"
       }
     },
-    "PARAGON": {
-      "screen_metrics": {
-        "company": "Paragon Fine and Speciality Chemical Limited",
-        "series": "SM",
-        "isin": "INE0N4G01012",
-        "listing_date": "03-Nov-23",
-        "segment": "SME"
-      }
-    },
     "SHANTHALA": {
       "screen_metrics": {
         "company": "Shanthala FMCG Products Limited",
         "series": "SM",
         "isin": "INE0Q9Q01017",
+        "listing_date": "03-Nov-23",
+        "segment": "SME"
+      }
+    },
+    "PARAGON": {
+      "screen_metrics": {
+        "company": "Paragon Fine and Speciality Chemical Limited",
+        "series": "SM",
+        "isin": "INE0N4G01012",
         "listing_date": "03-Nov-23",
         "segment": "SME"
       }
@@ -81019,15 +81123,6 @@
         "segment": "SME"
       }
     },
-    "SCML": {
-      "screen_metrics": {
-        "company": "Sharp Chucks and Machines Limited",
-        "series": "SM",
-        "isin": "INE460Q01014",
-        "listing_date": "12-Oct-23",
-        "segment": "SME"
-      }
-    },
     "KARNIKA": {
       "screen_metrics": {
         "promoter_holding": 73.39,
@@ -81056,31 +81151,12 @@
         "segment": "SME"
       }
     },
-    "GOYALSALT": {
+    "SCML": {
       "screen_metrics": {
-        "promoter_holding": 72.61,
-        "promoter_change": 0.0,
-        "fii_holding": 0.04,
-        "dii_holding": 2.37,
-        "public_holding": 24.97,
-        "market_cap_cr": 170.0,
-        "current_price": 95.0,
-        "stock_pe": 17.7,
-        "book_value": 40.0,
-        "dividend_yield": 0.0,
-        "roce": null,
-        "roe": null,
-        "face_value": 10.0,
-        "high_52w": null,
-        "low_52w": null,
-        "sector": "Food Products",
-        "industry": "Other Food Products",
-        "source_url": "https://www.screener.in/company/GOYALSALT/consolidated/",
-        "fetched_at": "2026-12-07T07:20:40.244478+00:00",
-        "company": "Goyal Salt Limited",
+        "company": "Sharp Chucks and Machines Limited",
         "series": "SM",
-        "isin": "INE0QFE01017",
-        "listing_date": "11-Oct-23",
+        "isin": "INE460Q01014",
+        "listing_date": "12-Oct-23",
         "segment": "SME"
       }
     },
@@ -81108,6 +81184,34 @@
         "company": "Canarys Automations Limited",
         "series": "SM",
         "isin": "INE0QG301017",
+        "listing_date": "11-Oct-23",
+        "segment": "SME"
+      }
+    },
+    "GOYALSALT": {
+      "screen_metrics": {
+        "promoter_holding": 72.61,
+        "promoter_change": 0.0,
+        "fii_holding": 0.04,
+        "dii_holding": 2.37,
+        "public_holding": 24.97,
+        "market_cap_cr": 170.0,
+        "current_price": 95.0,
+        "stock_pe": 17.7,
+        "book_value": 40.0,
+        "dividend_yield": 0.0,
+        "roce": null,
+        "roe": null,
+        "face_value": 10.0,
+        "high_52w": null,
+        "low_52w": null,
+        "sector": "Food Products",
+        "industry": "Other Food Products",
+        "source_url": "https://www.screener.in/company/GOYALSALT/consolidated/",
+        "fetched_at": "2026-12-07T07:20:40.244478+00:00",
+        "company": "Goyal Salt Limited",
+        "series": "SM",
+        "isin": "INE0QFE01017",
         "listing_date": "11-Oct-23",
         "segment": "SME"
       }
@@ -81141,39 +81245,11 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/KONTOR/consolidated/",
-        "fetched_at": "2026-12-09T18:09:49.895719+00:00",
+        "fetched_at": "2026-12-10T07:40:11.368440+00:00",
         "company": "Kontor Space Limited",
         "series": "SM",
         "isin": "INE0KZ301010",
         "listing_date": "10-Oct-23",
-        "segment": "SME"
-      }
-    },
-    "EFACTOR": {
-      "screen_metrics": {
-        "promoter_holding": 69.62,
-        "promoter_change": 0.06,
-        "fii_holding": 0.6,
-        "dii_holding": 4.58,
-        "public_holding": 25.2,
-        "market_cap_cr": 299.0,
-        "current_price": 228.0,
-        "stock_pe": 13.7,
-        "book_value": 73.4,
-        "dividend_yield": 0.53,
-        "roce": 27.3,
-        "roe": 24.5,
-        "face_value": 10.0,
-        "high_52w": null,
-        "low_52w": null,
-        "sector": "Other Consumer Services",
-        "industry": "Other Consumer Services",
-        "source_url": "https://www.screener.in/company/EFACTOR/consolidated/",
-        "fetched_at": "2026-12-05T04:09:09.110201+00:00",
-        "company": "E Factor Experiences Limited",
-        "series": "SM",
-        "isin": "INE0KFF01017",
-        "listing_date": "09-Oct-23",
         "segment": "SME"
       }
     },
@@ -81205,21 +81281,40 @@
         "segment": "SME"
       }
     },
+    "EFACTOR": {
+      "screen_metrics": {
+        "promoter_holding": 69.62,
+        "promoter_change": 0.06,
+        "fii_holding": 0.6,
+        "dii_holding": 4.58,
+        "public_holding": 25.2,
+        "market_cap_cr": 299.0,
+        "current_price": 228.0,
+        "stock_pe": 13.7,
+        "book_value": 73.4,
+        "dividend_yield": 0.53,
+        "roce": 27.3,
+        "roe": 24.5,
+        "face_value": 10.0,
+        "high_52w": null,
+        "low_52w": null,
+        "sector": "Other Consumer Services",
+        "industry": "Other Consumer Services",
+        "source_url": "https://www.screener.in/company/EFACTOR/consolidated/",
+        "fetched_at": "2026-12-05T04:09:09.110201+00:00",
+        "company": "E Factor Experiences Limited",
+        "series": "SM",
+        "isin": "INE0KFF01017",
+        "listing_date": "09-Oct-23",
+        "segment": "SME"
+      }
+    },
     "VINYAS": {
       "screen_metrics": {
         "company": "Vinyas Innovative Technologies Limited",
         "series": "SM",
         "isin": "INE0OLS01010",
         "listing_date": "06-Oct-23",
-        "segment": "SME"
-      }
-    },
-    "NEWJAISA": {
-      "screen_metrics": {
-        "company": "Newjaisa Technologies Limited",
-        "series": "SM",
-        "isin": "INE0PW501021",
-        "listing_date": "05-Oct-23",
         "segment": "SME"
       }
     },
@@ -81243,7 +81338,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/INSPIRE/consolidated/",
-        "fetched_at": "2026-12-09T18:09:11.729954+00:00",
+        "fetched_at": "2026-12-10T07:39:55.315191+00:00",
         "company": "Inspire Films Limited",
         "series": "ST",
         "isin": "INE0NDX01019",
@@ -81251,12 +81346,12 @@
         "segment": "SME"
       }
     },
-    "MAL": {
+    "NEWJAISA": {
       "screen_metrics": {
-        "company": "Mangalam Alloys Limited",
-        "series": "ST",
-        "isin": "INE00C401011",
-        "listing_date": "04-Oct-23",
+        "company": "Newjaisa Technologies Limited",
+        "series": "SM",
+        "isin": "INE0PW501021",
+        "listing_date": "05-Oct-23",
         "segment": "SME"
       }
     },
@@ -81282,8 +81377,36 @@
         "source_url": "https://www.screener.in/company/DIGIKORE/consolidated/",
         "fetched_at": "2026-12-05T04:08:52.757778+00:00",
         "company": "Digikore Studios Limited",
-        "series": "SM",
+        "series": "ST",
         "isin": "INE0QJ901011",
+        "listing_date": "04-Oct-23",
+        "segment": "SME"
+      }
+    },
+    "MAL": {
+      "screen_metrics": {
+        "promoter_holding": 59.74,
+        "promoter_change": 0.0,
+        "fii_holding": 0.46,
+        "dii_holding": 0.0,
+        "public_holding": 39.58,
+        "market_cap_cr": 82.4,
+        "current_price": 33.4,
+        "stock_pe": 53.5,
+        "book_value": null,
+        "dividend_yield": 0.0,
+        "roce": 7.43,
+        "roe": 2.41,
+        "face_value": 10.0,
+        "high_52w": null,
+        "low_52w": null,
+        "sector": "Industrial Products",
+        "industry": "Iron & Steel Products",
+        "source_url": "https://www.screener.in/company/MAL/consolidated/",
+        "fetched_at": "2026-12-10T07:41:38.139966+00:00",
+        "company": "Mangalam Alloys Limited",
+        "series": "ST",
+        "isin": "INE00C401011",
         "listing_date": "04-Oct-23",
         "segment": "SME"
       }
@@ -81399,17 +81522,27 @@
         "segment": "SME"
       }
     },
-    "VISDEM": {
-      "screen_metrics": {
-        "company": "Visdem Technosys Limited",
-        "series": "SM",
-        "isin": "INE0OWX01025",
-        "listing_date": "26-Sep-23",
-        "segment": "SME"
-      }
-    },
     "MADHUSUDAN": {
       "screen_metrics": {
+        "promoter_holding": 70.44,
+        "promoter_change": -0.03,
+        "fii_holding": 0.68,
+        "dii_holding": 0.86,
+        "public_holding": 28.02,
+        "market_cap_cr": 387.0,
+        "current_price": 240.0,
+        "stock_pe": 16.3,
+        "book_value": 91.6,
+        "dividend_yield": 0.0,
+        "roce": 17.0,
+        "roe": 17.1,
+        "face_value": 10.0,
+        "high_52w": null,
+        "low_52w": null,
+        "sector": "Food Products",
+        "industry": "Other Food Products",
+        "source_url": "https://www.screener.in/company/MADHUSUDAN/consolidated/",
+        "fetched_at": "2026-12-10T07:41:17.186530+00:00",
         "company": "Madhusudan Masala Limited",
         "series": "SM",
         "isin": "INE0P6701019",
@@ -81417,31 +81550,12 @@
         "segment": "SME"
       }
     },
-    "CHAVDA": {
+    "VISDEM": {
       "screen_metrics": {
-        "promoter_holding": 55.14,
-        "promoter_change": 0.02,
-        "fii_holding": 0.0,
-        "dii_holding": 1.39,
-        "public_holding": 43.47,
-        "market_cap_cr": null,
-        "current_price": null,
-        "stock_pe": null,
-        "book_value": null,
-        "dividend_yield": null,
-        "roce": null,
-        "roe": null,
-        "face_value": null,
-        "high_52w": null,
-        "low_52w": null,
-        "sector": null,
-        "industry": null,
-        "source_url": "https://www.screener.in/company/CHAVDA/consolidated/",
-        "fetched_at": "2026-12-09T18:08:26.420892+00:00",
-        "company": "Chavda Infra Limited",
-        "series": "ST",
-        "isin": "INE0PT101017",
-        "listing_date": "25-Sep-23",
+        "company": "Visdem Technosys Limited",
+        "series": "SM",
+        "isin": "INE0OWX01025",
+        "listing_date": "26-Sep-23",
         "segment": "SME"
       }
     },
@@ -81469,6 +81583,34 @@
         "company": "Holmarc Opto-Mechatronics Limited",
         "series": "SM",
         "isin": "INE0LXA01019",
+        "listing_date": "25-Sep-23",
+        "segment": "SME"
+      }
+    },
+    "CHAVDA": {
+      "screen_metrics": {
+        "promoter_holding": 55.14,
+        "promoter_change": 0.02,
+        "fii_holding": 0.0,
+        "dii_holding": 1.39,
+        "public_holding": 43.47,
+        "market_cap_cr": null,
+        "current_price": null,
+        "stock_pe": null,
+        "book_value": null,
+        "dividend_yield": null,
+        "roce": null,
+        "roe": null,
+        "face_value": null,
+        "high_52w": null,
+        "low_52w": null,
+        "sector": null,
+        "industry": null,
+        "source_url": "https://www.screener.in/company/CHAVDA/consolidated/",
+        "fetched_at": "2026-12-10T07:39:16.007305+00:00",
+        "company": "Chavda Infra Limited",
+        "series": "ST",
+        "isin": "INE0PT101017",
         "listing_date": "25-Sep-23",
         "segment": "SME"
       }
@@ -81510,20 +81652,20 @@
         "segment": "SME"
       }
     },
-    "SAROJA": {
-      "screen_metrics": {
-        "company": "Saroja Pharma Industries India Limited",
-        "series": "SM",
-        "isin": "INE0PCL01011",
-        "listing_date": "13-Sep-23",
-        "segment": "SME"
-      }
-    },
     "PRAMARA": {
       "screen_metrics": {
         "company": "Pramara Promotions Limited",
         "series": "SM",
         "isin": "INE0O7A01017",
+        "listing_date": "13-Sep-23",
+        "segment": "SME"
+      }
+    },
+    "SAROJA": {
+      "screen_metrics": {
+        "company": "Saroja Pharma Industries India Limited",
+        "series": "SM",
+        "isin": "INE0PCL01011",
         "listing_date": "13-Sep-23",
         "segment": "SME"
       }
@@ -81556,15 +81698,6 @@
         "segment": "SME"
       }
     },
-    "MONOPHARMA": {
-      "screen_metrics": {
-        "company": "Mono Pharmacare Limited",
-        "series": "SM",
-        "isin": "INE0OIP01012",
-        "listing_date": "07-Sep-23",
-        "segment": "SME"
-      }
-    },
     "CPS": {
       "screen_metrics": {
         "promoter_holding": 64.88,
@@ -81585,10 +81718,19 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/CPS/consolidated/",
-        "fetched_at": "2026-12-09T18:08:32.279588+00:00",
+        "fetched_at": "2026-12-10T07:39:21.677766+00:00",
         "company": "C P S Shapers Limited",
         "series": "SM",
         "isin": "INE0QBU01012",
+        "listing_date": "07-Sep-23",
+        "segment": "SME"
+      }
+    },
+    "MONOPHARMA": {
+      "screen_metrics": {
+        "company": "Mono Pharmacare Limited",
+        "series": "SM",
+        "isin": "INE0OIP01012",
         "listing_date": "07-Sep-23",
         "segment": "SME"
       }
@@ -81731,20 +81873,11 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/DRONE/consolidated/",
-        "fetched_at": "2026-12-09T18:08:38.156751+00:00",
+        "fetched_at": "2026-12-10T07:39:27.363940+00:00",
         "company": "Drone Destination Limited",
         "series": "SM",
         "isin": "INE0P7201019",
         "listing_date": "21-Jul-23",
-        "segment": "SME"
-      }
-    },
-    "SYNOPTICS": {
-      "screen_metrics": {
-        "company": "Synoptics Technologies Limited",
-        "series": "SM",
-        "isin": "INE0BTR01012",
-        "listing_date": "13-Jul-23",
         "segment": "SME"
       }
     },
@@ -81753,6 +81886,15 @@
         "company": "Tridhya Tech Limited",
         "series": "SM",
         "isin": "INE0LWY01029",
+        "listing_date": "13-Jul-23",
+        "segment": "SME"
+      }
+    },
+    "SYNOPTICS": {
+      "screen_metrics": {
+        "company": "Synoptics Technologies Limited",
+        "series": "SM",
+        "isin": "INE0BTR01012",
         "listing_date": "13-Jul-23",
         "segment": "SME"
       }
@@ -81777,7 +81919,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/GLOBALPET/consolidated/",
-        "fetched_at": "2026-12-09T18:08:53.843132+00:00",
+        "fetched_at": "2026-12-10T07:39:40.531857+00:00",
         "company": "Global Pet Industries Limited",
         "series": "SM",
         "isin": "INE0PS501019",
@@ -81791,6 +81933,34 @@
         "series": "ST",
         "isin": "INE0ORS01017",
         "listing_date": "07-Jul-23",
+        "segment": "SME"
+      }
+    },
+    "MAGSON": {
+      "screen_metrics": {
+        "promoter_holding": 31.39,
+        "promoter_change": 11.66,
+        "fii_holding": 0.69,
+        "dii_holding": 2.07,
+        "public_holding": 65.84,
+        "market_cap_cr": 241.0,
+        "current_price": 159.0,
+        "stock_pe": 167.0,
+        "book_value": 68.0,
+        "dividend_yield": 0.0,
+        "roce": 3.31,
+        "roe": 1.54,
+        "face_value": 10.0,
+        "high_52w": null,
+        "low_52w": null,
+        "sector": "Food Products",
+        "industry": "Packaged Foods",
+        "source_url": "https://www.screener.in/company/MAGSON/consolidated/",
+        "fetched_at": "2026-12-10T07:41:22.118976+00:00",
+        "company": "Magson Retail And Distribution Limited",
+        "series": "SM",
+        "isin": "INE0O1S01012",
+        "listing_date": "06-Jul-23",
         "segment": "SME"
       }
     },
@@ -81822,12 +81992,12 @@
         "segment": "SME"
       }
     },
-    "MAGSON": {
+    "VILINBIO": {
       "screen_metrics": {
-        "company": "Magson Retail And Distribution Limited",
+        "company": "Vilin Bio Med Limited",
         "series": "SM",
-        "isin": "INE0O1S01012",
-        "listing_date": "06-Jul-23",
+        "isin": "INE0L4V01013",
+        "listing_date": "30-Jun-23",
         "segment": "SME"
       }
     },
@@ -81851,19 +82021,10 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/AATMAJ/consolidated/",
-        "fetched_at": "2026-12-09T18:07:35.305481+00:00",
+        "fetched_at": "2026-12-10T07:38:28.247514+00:00",
         "company": "Aatmaj Healthcare Limited",
         "series": "SM",
         "isin": "INE0OB201016",
-        "listing_date": "30-Jun-23",
-        "segment": "SME"
-      }
-    },
-    "VILINBIO": {
-      "screen_metrics": {
-        "company": "Vilin Bio Med Limited",
-        "series": "SM",
-        "isin": "INE0L4V01013",
         "listing_date": "30-Jun-23",
         "segment": "SME"
       }
@@ -81888,7 +82049,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/CELLPOINT/consolidated/",
-        "fetched_at": "2026-12-09T18:08:24.441854+00:00",
+        "fetched_at": "2026-12-10T07:39:14.138101+00:00",
         "company": "Cell Point (India) Limited",
         "series": "SM",
         "isin": "INE0O0001013",
@@ -81979,34 +82140,6 @@
         "segment": "SME"
       }
     },
-    "DENTALKART": {
-      "screen_metrics": {
-        "promoter_holding": 59.65,
-        "promoter_change": -0.54,
-        "fii_holding": 7.67,
-        "dii_holding": 1.93,
-        "public_holding": 30.75,
-        "market_cap_cr": 813.0,
-        "current_price": 465.0,
-        "stock_pe": 67.6,
-        "book_value": 109.0,
-        "dividend_yield": 0.0,
-        "roce": 6.95,
-        "roe": 5.38,
-        "face_value": 10.0,
-        "high_52w": null,
-        "low_52w": null,
-        "sector": "Healthcare Equipment & Supplies",
-        "industry": "Medical Equipment & Supplies",
-        "source_url": "https://www.screener.in/company/DENTALKART/consolidated/",
-        "fetched_at": "2026-12-05T04:08:46.024826+00:00",
-        "company": "Vasa Denticity Limited",
-        "series": "SM",
-        "isin": "INE0N5801013",
-        "listing_date": "02-Jun-23",
-        "segment": "SME"
-      }
-    },
     "CRAYONS": {
       "screen_metrics": {
         "promoter_holding": 73.5,
@@ -82031,6 +82164,34 @@
         "company": "Crayons Advertising Limited",
         "series": "SM",
         "isin": "INE0OFK01019",
+        "listing_date": "02-Jun-23",
+        "segment": "SME"
+      }
+    },
+    "DENTALKART": {
+      "screen_metrics": {
+        "promoter_holding": 59.65,
+        "promoter_change": -0.54,
+        "fii_holding": 7.67,
+        "dii_holding": 1.93,
+        "public_holding": 30.75,
+        "market_cap_cr": 813.0,
+        "current_price": 465.0,
+        "stock_pe": 67.6,
+        "book_value": 109.0,
+        "dividend_yield": 0.0,
+        "roce": 6.95,
+        "roe": 5.38,
+        "face_value": 10.0,
+        "high_52w": null,
+        "low_52w": null,
+        "sector": "Healthcare Equipment & Supplies",
+        "industry": "Medical Equipment & Supplies",
+        "source_url": "https://www.screener.in/company/DENTALKART/consolidated/",
+        "fetched_at": "2026-12-05T04:08:46.024826+00:00",
+        "company": "Vasa Denticity Limited",
+        "series": "SM",
+        "isin": "INE0N5801013",
         "listing_date": "02-Jun-23",
         "segment": "SME"
       }
@@ -82157,7 +82318,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/AGUL/consolidated/",
-        "fetched_at": "2026-12-09T18:07:45.120874+00:00",
+        "fetched_at": "2026-12-10T07:38:36.827362+00:00",
         "company": "A G Universal Limited",
         "series": "ST",
         "isin": "INE0O6N01012",
@@ -82228,20 +82389,20 @@
         "segment": "SME"
       }
     },
-    "VERTEXPLUS": {
-      "screen_metrics": {
-        "company": "Vertexplus Technologies Limited",
-        "series": "ST",
-        "isin": "INE0NLB01018",
-        "listing_date": "15-Mar-23",
-        "segment": "SME"
-      }
-    },
     "SYSTANGO": {
       "screen_metrics": {
         "company": "Systango Technologies Limited",
         "series": "SM",
         "isin": "INE0O7R01011",
+        "listing_date": "15-Mar-23",
+        "segment": "SME"
+      }
+    },
+    "VERTEXPLUS": {
+      "screen_metrics": {
+        "company": "Vertexplus Technologies Limited",
+        "series": "ST",
+        "isin": "INE0NLB01018",
         "listing_date": "15-Mar-23",
         "segment": "SME"
       }
@@ -82284,7 +82445,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/AGARWALFT/consolidated/",
-        "fetched_at": "2026-12-09T18:07:42.170133+00:00",
+        "fetched_at": "2026-12-10T07:38:33.917494+00:00",
         "company": "Agarwal Float Glass India Limited",
         "series": "SM",
         "isin": "INE0MLA01012",
@@ -82294,6 +82455,25 @@
     },
     "LRRPL": {
       "screen_metrics": {
+        "promoter_holding": 55.68,
+        "promoter_change": 2.44,
+        "fii_holding": null,
+        "dii_holding": 0.0,
+        "public_holding": 44.32,
+        "market_cap_cr": 92.5,
+        "current_price": 95.0,
+        "stock_pe": 14.7,
+        "book_value": 43.1,
+        "dividend_yield": 0.0,
+        "roce": 21.4,
+        "roe": 18.5,
+        "face_value": 10.0,
+        "high_52w": null,
+        "low_52w": null,
+        "sector": "Industrial Products",
+        "industry": "Rubber",
+        "source_url": "https://www.screener.in/company/LRRPL/consolidated/",
+        "fetched_at": "2026-12-10T07:40:54.112396+00:00",
         "company": "Lead Reclaim And Rubber Products Limited",
         "series": "SM",
         "isin": "INE0H4B01011",
@@ -82330,7 +82510,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/GRCL/consolidated/",
-        "fetched_at": "2026-12-09T18:08:56.805481+00:00",
+        "fetched_at": "2026-12-10T07:39:43.354255+00:00",
         "company": "Gayatri Rubbers And Chemicals Limited",
         "series": "SM",
         "isin": "INE0LVM01018",
@@ -82358,7 +82538,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/ARISTO/consolidated/",
-        "fetched_at": "2026-12-09T18:07:57.639471+00:00",
+        "fetched_at": "2026-12-10T07:38:49.083014+00:00",
         "company": "Aristo Bio-Tech And Lifescience Limited",
         "series": "SM",
         "isin": "INE082101010",
@@ -82414,7 +82594,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/CMNL/consolidated/",
-        "fetched_at": "2026-12-09T18:08:29.346893+00:00",
+        "fetched_at": "2026-12-10T07:39:18.857026+00:00",
         "company": "Chaman Metallics Limited",
         "series": "SM",
         "isin": "INE06PV01010",
@@ -82442,7 +82622,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/ANLON/consolidated/",
-        "fetched_at": "2026-12-09T18:07:53.709950+00:00",
+        "fetched_at": "2026-12-10T07:38:45.327654+00:00",
         "company": "Anlon Technology Solutions Limited",
         "series": "SM",
         "isin": "INE0LR101013",
@@ -82590,20 +82770,11 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/AMIABLE/consolidated/",
-        "fetched_at": "2026-12-09T18:07:51.763215+00:00",
+        "fetched_at": "2026-12-10T07:38:43.459348+00:00",
         "company": "Amiable Logistics (India) Limited",
         "series": "SM",
         "isin": "INE0MTP01013",
         "listing_date": "16-Nov-22",
-        "segment": "SME"
-      }
-    },
-    "RITEZONE": {
-      "screen_metrics": {
-        "company": "Rite Zone Chemcon India Limited",
-        "series": "SM",
-        "isin": "INE0MRA01019",
-        "listing_date": "11-Nov-22",
         "segment": "SME"
       }
     },
@@ -82631,6 +82802,15 @@
         "company": "Integrated Personnel Services Limited",
         "series": "SM",
         "isin": "INE02EE01019",
+        "listing_date": "11-Nov-22",
+        "segment": "SME"
+      }
+    },
+    "RITEZONE": {
+      "screen_metrics": {
+        "company": "Rite Zone Chemcon India Limited",
+        "series": "SM",
+        "isin": "INE0MRA01019",
         "listing_date": "11-Nov-22",
         "segment": "SME"
       }
@@ -82683,6 +82863,25 @@
     },
     "LLOYDS": {
       "screen_metrics": {
+        "promoter_holding": 68.37,
+        "promoter_change": 0.0,
+        "fii_holding": null,
+        "dii_holding": 0.03,
+        "public_holding": 31.31,
+        "market_cap_cr": null,
+        "current_price": null,
+        "stock_pe": null,
+        "book_value": null,
+        "dividend_yield": null,
+        "roce": null,
+        "roe": null,
+        "face_value": null,
+        "high_52w": null,
+        "low_52w": null,
+        "sector": null,
+        "industry": null,
+        "source_url": "https://www.screener.in/company/LLOYDS/consolidated/",
+        "fetched_at": "2026-12-10T07:40:39.232338+00:00",
         "company": "Lloyds Luxuries Limited",
         "series": "SM",
         "isin": "INE0DTQ01028",
@@ -82718,6 +82917,34 @@
         "segment": "SME"
       }
     },
+    "MAKS": {
+      "screen_metrics": {
+        "promoter_holding": 71.19,
+        "promoter_change": 0.0,
+        "fii_holding": null,
+        "dii_holding": 0.0,
+        "public_holding": 28.81,
+        "market_cap_cr": 9.43,
+        "current_price": 13.6,
+        "stock_pe": null,
+        "book_value": null,
+        "dividend_yield": 0.0,
+        "roce": 13.2,
+        "roe": -4.91,
+        "face_value": 10.0,
+        "high_52w": null,
+        "low_52w": null,
+        "sector": "Industrial Products",
+        "industry": "Compressors, Pumps & Diesel Engines",
+        "source_url": "https://www.screener.in/company/MAKS/consolidated/",
+        "fetched_at": "2026-12-10T07:41:37.171104+00:00",
+        "company": "Maks Energy Solutions India Limited",
+        "series": "SM",
+        "isin": "INE0CDK01019",
+        "listing_date": "28-Sep-22",
+        "segment": "SME"
+      }
+    },
     "KANDARP": {
       "screen_metrics": {
         "promoter_holding": 58.77,
@@ -82738,29 +82965,11 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/KANDARP/consolidated/",
-        "fetched_at": "2026-12-09T18:09:22.539034+00:00",
+        "fetched_at": "2026-12-10T07:40:05.734510+00:00",
         "company": "Kandarp Digi Smart BPO Limited",
         "series": "SM",
         "isin": "INE0MOT01016",
         "listing_date": "28-Sep-22",
-        "segment": "SME"
-      }
-    },
-    "MAKS": {
-      "screen_metrics": {
-        "company": "Maks Energy Solutions India Limited",
-        "series": "SM",
-        "isin": "INE0CDK01019",
-        "listing_date": "28-Sep-22",
-        "segment": "SME"
-      }
-    },
-    "TAPIFRUIT": {
-      "screen_metrics": {
-        "company": "Tapi Fruit Processing Limited",
-        "series": "SM",
-        "isin": "INE0M7001010",
-        "listing_date": "22-Sep-22",
         "segment": "SME"
       }
     },
@@ -82792,6 +83001,15 @@
         "segment": "SME"
       }
     },
+    "TAPIFRUIT": {
+      "screen_metrics": {
+        "company": "Tapi Fruit Processing Limited",
+        "series": "SM",
+        "isin": "INE0M7001010",
+        "listing_date": "22-Sep-22",
+        "segment": "SME"
+      }
+    },
     "SABAR": {
       "screen_metrics": {
         "company": "Sabar Flex India Limited",
@@ -82807,34 +83025,6 @@
         "series": "ST",
         "isin": "INE0G1D01014",
         "listing_date": "19-Sep-22",
-        "segment": "SME"
-      }
-    },
-    "KORE": {
-      "screen_metrics": {
-        "promoter_holding": 69.2,
-        "promoter_change": 0.0,
-        "fii_holding": 0.6,
-        "dii_holding": 0.0,
-        "public_holding": 30.2,
-        "market_cap_cr": 303.0,
-        "current_price": 250.0,
-        "stock_pe": 21.0,
-        "book_value": 76.7,
-        "dividend_yield": 0.0,
-        "roce": 18.1,
-        "roe": 13.7,
-        "face_value": 10.0,
-        "high_52w": null,
-        "low_52w": null,
-        "sector": "Retailing",
-        "industry": "Diversified Retail",
-        "source_url": "https://www.screener.in/company/KORE/consolidated/",
-        "fetched_at": "2026-12-09T18:09:51.957769+00:00",
-        "company": "Jay Jalaram Technologies Limited",
-        "series": "ST",
-        "isin": "INE0J6801010",
-        "listing_date": "08-Sep-22",
         "segment": "SME"
       }
     },
@@ -82858,7 +83048,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/JFLLIFE/consolidated/",
-        "fetched_at": "2026-12-09T18:09:20.553680+00:00",
+        "fetched_at": "2026-12-10T07:40:03.856986+00:00",
         "company": "Jfl Life Sciences Limited",
         "series": "SM",
         "isin": "INE0LA901015",
@@ -82886,10 +83076,38 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/AMEYA/consolidated/",
-        "fetched_at": "2026-12-09T18:07:50.788233+00:00",
+        "fetched_at": "2026-12-10T07:38:42.481516+00:00",
         "company": "Ameya Precision Engineers Limited",
         "series": "ST",
         "isin": "INE0KT901015",
+        "listing_date": "08-Sep-22",
+        "segment": "SME"
+      }
+    },
+    "KORE": {
+      "screen_metrics": {
+        "promoter_holding": 69.2,
+        "promoter_change": 0.0,
+        "fii_holding": 0.6,
+        "dii_holding": 0.0,
+        "public_holding": 30.2,
+        "market_cap_cr": 303.0,
+        "current_price": 250.0,
+        "stock_pe": 21.0,
+        "book_value": 76.7,
+        "dividend_yield": 0.0,
+        "roce": 18.1,
+        "roe": 13.7,
+        "face_value": 10.0,
+        "high_52w": null,
+        "low_52w": null,
+        "sector": "Retailing",
+        "industry": "Diversified Retail",
+        "source_url": "https://www.screener.in/company/KORE/consolidated/",
+        "fetched_at": "2026-12-09T18:09:51.957769+00:00",
+        "company": "Jay Jalaram Technologies Limited",
+        "series": "ST",
+        "isin": "INE0J6801010",
         "listing_date": "08-Sep-22",
         "segment": "SME"
       }
@@ -82932,7 +83150,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/AGNI/consolidated/",
-        "fetched_at": "2026-12-09T18:07:44.138181+00:00",
+        "fetched_at": "2026-12-10T07:38:35.890281+00:00",
         "company": "Agni Green Power Limited",
         "series": "SM",
         "isin": "INE0LF301013",
@@ -82969,11 +83187,20 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/KCK/consolidated/",
-        "fetched_at": "2026-12-09T18:09:25.476091+00:00",
+        "fetched_at": "2026-12-10T07:40:08.538178+00:00",
         "company": "Kck Industries Limited",
         "series": "SM",
         "isin": "INE0J1E01027",
         "listing_date": "08-Jul-22",
+        "segment": "SME"
+      }
+    },
+    "RILINFRA": {
+      "screen_metrics": {
+        "company": "Rachana Infrastructure Limited",
+        "series": "SM",
+        "isin": "INE02OY01016",
+        "listing_date": "10-Jun-22",
         "segment": "SME"
       }
     },
@@ -83005,15 +83232,6 @@
         "segment": "SME"
       }
     },
-    "RILINFRA": {
-      "screen_metrics": {
-        "company": "Rachana Infrastructure Limited",
-        "series": "SM",
-        "isin": "INE02OY01016",
-        "listing_date": "10-Jun-22",
-        "segment": "SME"
-      }
-    },
     "GSTL": {
       "screen_metrics": {
         "promoter_holding": 27.83,
@@ -83034,7 +83252,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/GSTL/consolidated/",
-        "fetched_at": "2026-12-09T18:08:58.752866+00:00",
+        "fetched_at": "2026-12-10T07:39:45.221998+00:00",
         "company": "Globesecure Technologies Limited",
         "series": "SM",
         "isin": "INE00WS01056",
@@ -83108,6 +83326,25 @@
     },
     "MADHAVBAUG": {
       "screen_metrics": {
+        "promoter_holding": 66.34,
+        "promoter_change": 0.0,
+        "fii_holding": null,
+        "dii_holding": 0.0,
+        "public_holding": 33.66,
+        "market_cap_cr": 171.0,
+        "current_price": 162.0,
+        "stock_pe": 43.4,
+        "book_value": 82.1,
+        "dividend_yield": 0.0,
+        "roce": 15.4,
+        "roe": 12.0,
+        "face_value": 10.0,
+        "high_52w": null,
+        "low_52w": null,
+        "sector": "Healthcare Equipment & Supplies",
+        "industry": "Medical Equipment & Supplies",
+        "source_url": "https://www.screener.in/company/MADHAVBAUG/consolidated/",
+        "fetched_at": "2026-12-10T07:41:13.198391+00:00",
         "company": "Vaidya Sane Ayurved Laboratories Limited",
         "series": "SM",
         "isin": "INE0JR301013",
@@ -83236,7 +83473,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/DESTINY/consolidated/",
-        "fetched_at": "2026-12-09T18:08:35.241708+00:00",
+        "fetched_at": "2026-12-10T07:39:24.541772+00:00",
         "company": "Destiny Logistics & Infra Limited",
         "series": "SM",
         "isin": "INE0IGO01011",
@@ -83357,7 +83594,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/BEWLTD/consolidated/",
-        "fetched_at": "2026-12-09T18:08:12.289294+00:00",
+        "fetched_at": "2026-12-10T07:39:03.284994+00:00",
         "company": "BEW Engineering Limited",
         "series": "SM",
         "isin": "INE0HQI01014",
@@ -83431,7 +83668,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/AILIMITED/consolidated/",
-        "fetched_at": "2026-12-09T18:07:47.082593+00:00",
+        "fetched_at": "2026-12-10T07:38:38.721350+00:00",
         "company": "Abhishek Integrations Limited",
         "series": "SM",
         "isin": "INE0CAJ01017",
@@ -83486,7 +83723,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/ASCOM/consolidated/",
-        "fetched_at": "2026-12-09T18:07:59.595733+00:00",
+        "fetched_at": "2026-12-10T07:38:51.052378+00:00",
         "company": "Ascom Leasing & Investments Limited",
         "series": "SM",
         "isin": "INE08KD01015",
@@ -83514,7 +83751,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/GOLDKART/consolidated/",
-        "fetched_at": "2026-12-09T18:08:55.797869+00:00",
+        "fetched_at": "2026-12-10T07:39:42.415317+00:00",
         "company": "Goldkart Jewels Limited",
         "series": "SM",
         "isin": "INE06MH01016",
@@ -83681,6 +83918,25 @@
     },
     "MAHICKRA": {
       "screen_metrics": {
+        "promoter_holding": 40.1,
+        "promoter_change": 0.0,
+        "fii_holding": 0.0,
+        "dii_holding": 0.0,
+        "public_holding": 59.9,
+        "market_cap_cr": 338.0,
+        "current_price": 346.0,
+        "stock_pe": 45.5,
+        "book_value": 71.5,
+        "dividend_yield": 0.04,
+        "roce": 12.7,
+        "roe": 10.0,
+        "face_value": 10.0,
+        "high_52w": null,
+        "low_52w": null,
+        "sector": "Chemicals & Petrochemicals",
+        "industry": "Dyes And Pigments",
+        "source_url": "https://www.screener.in/company/MAHICKRA/consolidated/",
+        "fetched_at": "2026-12-10T07:41:29.040567+00:00",
         "company": "Mahickra Chemicals Limited",
         "series": "SM",
         "isin": "INE961Y01015",
@@ -83717,7 +83973,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/CONTI/consolidated/",
-        "fetched_at": "2026-12-09T18:08:31.306283+00:00",
+        "fetched_at": "2026-12-10T07:39:20.744577+00:00",
         "company": "Continental Seeds and Chemicals Limited",
         "series": "SM",
         "isin": "INE340Z01019",
@@ -83993,7 +84249,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/ACCORD/consolidated/",
-        "fetched_at": "2026-12-09T18:07:38.245537+00:00",
+        "fetched_at": "2026-12-10T07:38:31.112634+00:00",
         "company": "Accord Synergy Limited",
         "series": "ST",
         "isin": "INE113X01015",
@@ -84179,7 +84435,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/JETKNIT/consolidated/",
-        "fetched_at": "2026-12-09T18:09:19.579834+00:00",
+        "fetched_at": "2026-12-10T07:40:02.867548+00:00",
         "company": "Jet Knitwears Limited",
         "series": "ST",
         "isin": "INE564T01017",
@@ -84235,7 +84491,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/KKVAPOW/consolidated/",
-        "fetched_at": "2026-12-09T18:09:35.626968+00:00",
+        "fetched_at": "2026-12-10T07:40:10.419984+00:00",
         "company": "KKV Agro Powers Limited",
         "series": "SM",
         "isin": "INE239T01016",
@@ -84272,7 +84528,7 @@
         "sector": null,
         "industry": null,
         "source_url": "https://www.screener.in/company/AHIMSA/consolidated/",
-        "fetched_at": "2026-12-09T18:07:46.104352+00:00",
+        "fetched_at": "2026-12-10T07:38:37.778762+00:00",
         "company": "Ahimsa Industries Limited",
         "series": "ST",
         "isin": "INE136T01014",
@@ -84321,11 +84577,6 @@
   "errors": [
     {
       "symbol": "BONLON-RE",
-      "stage": "screener",
-      "error": "HTTP 404"
-    },
-    {
-      "symbol": "IEML-RE1",
       "stage": "screener",
       "error": "HTTP 404"
     }
