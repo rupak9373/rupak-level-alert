@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T15:55:23.721648+00:00",
+  "updated_at": "2026-12-12T07:59:41.706856+00:00",
   "source": "NSE India + Screener.in public company pages",
   "chart_timeframes": [
     "1D",
@@ -42115,9 +42115,104 @@
   },
   "errors": [
     {
+      "symbol": "RELIANCE",
+      "stage": "history",
+      "error": "Expecting value: line 2 column 1 (char 1)"
+    },
+    {
+      "symbol": "TCS",
+      "stage": "history",
+      "error": "Expecting value: line 2 column 1 (char 1)"
+    },
+    {
+      "symbol": "HDFCBANK",
+      "stage": "history",
+      "error": "Expecting value: line 2 column 1 (char 1)"
+    },
+    {
+      "symbol": "ICICIBANK",
+      "stage": "history",
+      "error": "Expecting value: line 2 column 1 (char 1)"
+    },
+    {
+      "symbol": "INFY",
+      "stage": "history",
+      "error": "Expecting value: line 2 column 1 (char 1)"
+    },
+    {
+      "symbol": "SBIN",
+      "stage": "history",
+      "error": "Expecting value: line 2 column 1 (char 1)"
+    },
+    {
+      "symbol": "BHARTIARTL",
+      "stage": "history",
+      "error": "Expecting value: line 2 column 1 (char 1)"
+    },
+    {
+      "symbol": "ITC",
+      "stage": "history",
+      "error": "Expecting value: line 2 column 1 (char 1)"
+    },
+    {
+      "symbol": "LT",
+      "stage": "history",
+      "error": "Expecting value: line 2 column 1 (char 1)"
+    },
+    {
+      "symbol": "AXISBANK",
+      "stage": "history",
+      "error": "Expecting value: line 2 column 1 (char 1)"
+    },
+    {
+      "symbol": "KOTAKBANK",
+      "stage": "history",
+      "error": "Expecting value: line 2 column 1 (char 1)"
+    },
+    {
+      "symbol": "HINDUNILVR",
+      "stage": "history",
+      "error": "Expecting value: line 2 column 1 (char 1)"
+    },
+    {
+      "symbol": "BAJFINANCE",
+      "stage": "history",
+      "error": "Expecting value: line 2 column 1 (char 1)"
+    },
+    {
+      "symbol": "MARUTI",
+      "stage": "history",
+      "error": "Expecting value: line 2 column 1 (char 1)"
+    },
+    {
+      "symbol": "SUNPHARMA",
+      "stage": "history",
+      "error": "Expecting value: line 2 column 1 (char 1)"
+    },
+    {
       "symbol": "TATAMOTORS",
-      "stage": "screener",
-      "error": "HTTP 404"
+      "stage": "history",
+      "error": "Expecting value: line 2 column 1 (char 1)"
+    },
+    {
+      "symbol": "TATASTEEL",
+      "stage": "history",
+      "error": "Expecting value: line 2 column 1 (char 1)"
+    },
+    {
+      "symbol": "ADANIENT",
+      "stage": "history",
+      "error": "Expecting value: line 2 column 1 (char 1)"
+    },
+    {
+      "symbol": "ADANIPORTS",
+      "stage": "history",
+      "error": "Expecting value: line 2 column 1 (char 1)"
+    },
+    {
+      "symbol": "ASIANPAINT",
+      "stage": "history",
+      "error": "Expecting value: line 2 column 1 (char 1)"
     }
   ]
 }
