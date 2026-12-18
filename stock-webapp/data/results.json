@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T16:12:10.138728+00:00",
+  "updated_at": "2026-12-18T20:34:50.371536+00:00",
   "market": "NSE",
   "source": "NSE India",
   "count": 19,
@@ -3115,10 +3115,10 @@
       "day_high": 305.65,
       "day_low": 299.2,
       "vwap": null,
-      "sma20": 303.28,
+      "sma20": 303.29,
       "sma50": 284.59,
       "sma200": 286.94,
-      "sma20_distance_pct": 0.57,
+      "sma20_distance_pct": 0.56,
       "sma50_distance_pct": 7.17,
       "sma200_distance_pct": 6.29,
       "near_sma20": true,
@@ -3127,8 +3127,8 @@
       "sma_by_tf": {
         "1D": {
           "available": true,
-          "sma20": 303.28,
-          "distance20_pct": 0.57,
+          "sma20": 303.29,
+          "distance20_pct": 0.56,
           "near_sma20": true,
           "above_sma20": true,
           "sma50": 284.59,
@@ -3179,7 +3179,7 @@
         "Above SMA20",
         "SMA20 > SMA50",
         "Above SMA200",
-        "Near SMA20 (0.57%)",
+        "Near SMA20 (0.56%)",
         "Near PDH (0.21%)"
       ],
       "patterns": {
@@ -8589,7 +8589,7 @@
       "day_high": 1863.0,
       "day_low": 1825.4,
       "vwap": null,
-      "sma20": 1885.37,
+      "sma20": 1885.36,
       "sma50": 1852.16,
       "sma200": 1725.13,
       "sma20_distance_pct": 3.18,
@@ -8601,7 +8601,7 @@
       "sma_by_tf": {
         "1D": {
           "available": true,
-          "sma20": 1885.37,
+          "sma20": 1885.36,
           "distance20_pct": 3.18,
           "near_sma20": false,
           "above_sma20": false,
