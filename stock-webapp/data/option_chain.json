@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T17:22:11.427878+00:00",
+  "updated_at": "2026-12-22T22:16:39.691180+00:00",
   "source": "NSE India + BSE India public derivatives endpoints",
   "symbols": [
     "BANKNIFTY",
@@ -197816,7 +197816,7 @@
                 "oi_change": 0,
                 "oi_change_pct": 0.0,
                 "volume": 0,
-                "iv": 58.57,
+                "iv": 66.22,
                 "bid_qty": null,
                 "bid": null,
                 "ask": null,
@@ -197944,7 +197944,7 @@
                 "oi_change": 0,
                 "oi_change_pct": 0.0,
                 "volume": 0,
-                "iv": 60.24,
+                "iv": 65.29,
                 "bid_qty": null,
                 "bid": null,
                 "ask": null,
@@ -198008,7 +198008,7 @@
                 "oi_change": 0,
                 "oi_change_pct": 0.0,
                 "volume": 0,
-                "iv": 67.8,
+                "iv": 71.78,
                 "bid_qty": null,
                 "bid": null,
                 "ask": null,

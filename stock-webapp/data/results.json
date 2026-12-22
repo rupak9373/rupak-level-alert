@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T17:18:05.375852+00:00",
+  "updated_at": "2026-12-22T22:13:24.764591+00:00",
   "market": "NSE",
   "source": "NSE India",
   "count": 19,
@@ -10399,7 +10399,7 @@
       "day_high": 2287.9,
       "day_low": 2251.8,
       "vwap": null,
-      "sma20": 2519.45,
+      "sma20": 2519.44,
       "sma50": 2598.58,
       "sma200": 2685.62,
       "sma20_distance_pct": 9.97,
@@ -10411,7 +10411,7 @@
       "sma_by_tf": {
         "1D": {
           "available": true,
-          "sma20": 2519.45,
+          "sma20": 2519.44,
           "distance20_pct": 9.97,
           "near_sma20": false,
           "above_sma20": false,
