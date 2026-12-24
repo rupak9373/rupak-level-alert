@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T21:35:57.592917+00:00",
+  "updated_at": "2026-12-24T01:54:13.199666+00:00",
   "source": "NSE India + BSE India public derivatives endpoints",
   "symbols": [
     "BANKNIFTY",
@@ -313603,6 +313603,11 @@
     }
   },
   "errors": [
+    {
+      "symbol": "EICHERMOT",
+      "exchange": "NSE",
+      "error": "('Connection broken: IncompleteRead(10 bytes read, 1 more expected)', IncompleteRead(10 bytes read, 1 more expected))"
+    },
     {
       "symbol": "SENSEX",
       "exchange": "BSE",
