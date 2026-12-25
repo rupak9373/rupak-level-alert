@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T07:38:52.148277+00:00",
+  "updated_at": "2026-12-25T15:14:14.020798+00:00",
   "market": "NSE",
   "source": "NSE India",
   "count": 19,
@@ -84,12 +84,12 @@
         },
         "1W": {
           "available": true,
-          "sma20": 3981.42,
-          "distance20_pct": 5.99,
+          "sma20": 3989.62,
+          "distance20_pct": 5.77,
           "near_sma20": false,
           "above_sma20": true,
-          "sma50": 3959.97,
-          "distance50_pct": 6.57,
+          "sma50": 3963.86,
+          "distance50_pct": 6.46,
           "near_sma50": false,
           "above_sma50": true,
           "sma200": null,
@@ -170,14 +170,16 @@
           }
         },
         "1W": {
-          "patterns": [],
+          "patterns": [
+            "Dark Cloud Cover"
+          ],
           "available": true,
           "candle": {
-            "date": "2026-12-18",
-            "open": 4167.3,
-            "high": 4358.5,
-            "low": 4151.4,
-            "close": 4324.8
+            "date": "2026-12-25",
+            "open": 4360.0,
+            "high": 4363.7,
+            "low": 4207.5,
+            "close": 4220.0
           }
         },
         "1M": {
@@ -693,12 +695,12 @@
         },
         "1W": {
           "available": true,
-          "sma20": 1873.32,
-          "distance20_pct": 13.73,
+          "sma20": 1882.6,
+          "distance20_pct": 13.17,
           "near_sma20": false,
           "above_sma20": true,
-          "sma50": 1818.72,
-          "distance50_pct": 17.14,
+          "sma50": 1826.74,
+          "distance50_pct": 16.63,
           "near_sma50": false,
           "above_sma50": true,
           "sma200": null,
@@ -775,16 +777,14 @@
           }
         },
         "1W": {
-          "patterns": [
-            "Bullish Marubozu"
-          ],
+          "patterns": [],
           "available": true,
           "candle": {
-            "date": "2026-12-18",
-            "open": 1949.0,
-            "high": 2176.0,
-            "low": 1949.0,
-            "close": 2170.8
+            "date": "2026-12-25",
+            "open": 2170.8,
+            "high": 2182.2,
+            "low": 2124.4,
+            "close": 2130.5
           }
         },
         "1M": {
@@ -1302,12 +1302,12 @@
         },
         "1W": {
           "available": true,
-          "sma20": 1044.09,
-          "distance20_pct": 2.96,
+          "sma20": 1043.94,
+          "distance20_pct": 2.98,
           "near_sma20": false,
           "above_sma20": true,
-          "sma50": 987.65,
-          "distance50_pct": 8.84,
+          "sma50": 989.96,
+          "distance50_pct": 8.59,
           "near_sma50": false,
           "above_sma50": true,
           "sma200": null,
@@ -1388,16 +1388,14 @@
           }
         },
         "1W": {
-          "patterns": [
-            "Bearish Harami"
-          ],
+          "patterns": [],
           "available": true,
           "candle": {
-            "date": "2026-12-18",
-            "open": 1091.9,
-            "high": 1110.9,
-            "low": 1043.6,
-            "close": 1088.0
+            "date": "2026-12-25",
+            "open": 1092.5,
+            "high": 1092.5,
+            "low": 1049.2,
+            "close": 1075.0
           }
         },
         "1M": {
@@ -1920,12 +1918,12 @@
         },
         "1W": {
           "available": true,
-          "sma20": 1040.79,
-          "distance20_pct": 4.92,
+          "sma20": 1040.53,
+          "distance20_pct": 4.95,
           "near_sma20": false,
           "above_sma20": true,
-          "sma50": 1047.69,
-          "distance50_pct": 4.23,
+          "sma50": 1049.52,
+          "distance50_pct": 4.05,
           "near_sma50": false,
           "above_sma50": true,
           "sma200": null,
@@ -2007,11 +2005,11 @@
           "patterns": [],
           "available": true,
           "candle": {
-            "date": "2026-12-18",
-            "open": 1135.0,
-            "high": 1137.7,
-            "low": 1070.7,
-            "close": 1112.0
+            "date": "2026-12-25",
+            "open": 1106.0,
+            "high": 1109.0,
+            "low": 1061.9,
+            "close": 1092.0
           }
         },
         "1M": {
@@ -2529,12 +2527,12 @@
         },
         "1W": {
           "available": true,
-          "sma20": 451.14,
-          "distance20_pct": 13.05,
+          "sma20": 457.11,
+          "distance20_pct": 11.57,
           "near_sma20": false,
           "above_sma20": true,
-          "sma50": 416.22,
-          "distance50_pct": 22.53,
+          "sma50": 417.92,
+          "distance50_pct": 22.03,
           "near_sma50": false,
           "above_sma50": true,
           "sma200": null,
@@ -2613,11 +2611,11 @@
           "patterns": [],
           "available": true,
           "candle": {
-            "date": "2026-12-18",
-            "open": 523.9,
-            "high": 527.5,
-            "low": 512.9,
-            "close": 520.85
+            "date": "2026-12-25",
+            "open": 521.2,
+            "high": 525.0,
+            "low": 507.2,
+            "close": 510.0
           }
         },
         "1M": {
@@ -3138,12 +3136,12 @@
         },
         "1W": {
           "available": true,
-          "sma20": 1468.26,
-          "distance20_pct": 11.02,
+          "sma20": 1478.71,
+          "distance20_pct": 10.23,
           "near_sma20": false,
           "above_sma20": true,
-          "sma50": 1389.73,
-          "distance50_pct": 17.29,
+          "sma50": 1394.24,
+          "distance50_pct": 16.91,
           "near_sma50": false,
           "above_sma50": true,
           "sma200": null,
@@ -3222,16 +3220,14 @@
           }
         },
         "1W": {
-          "patterns": [
-            "Bearish Engulfing"
-          ],
+          "patterns": [],
           "available": true,
           "candle": {
-            "date": "2026-12-18",
-            "open": 1679.0,
-            "high": 1683.0,
-            "low": 1630.1,
-            "close": 1636.3
+            "date": "2026-12-25",
+            "open": 1641.1,
+            "high": 1645.0,
+            "low": 1608.6,
+            "close": 1630.0
           }
         },
         "1M": {
@@ -3722,7 +3718,7 @@
       "vwap": null,
       "sma20": 1296.75,
       "sma50": 1287.48,
-      "sma200": 1309.08,
+      "sma200": 1309.09,
       "sma20_distance_pct": 5.24,
       "sma50_distance_pct": 4.56,
       "sma200_distance_pct": 6.13,
@@ -3740,19 +3736,19 @@
           "distance50_pct": 4.56,
           "near_sma50": false,
           "above_sma50": false,
-          "sma200": 1309.08,
+          "sma200": 1309.09,
           "distance200_pct": 6.13,
           "near_sma200": false,
           "above_sma200": false
         },
         "1W": {
           "available": true,
-          "sma20": 1273.8,
-          "distance20_pct": 3.53,
+          "sma20": 1268.5,
+          "distance20_pct": 3.13,
           "near_sma20": false,
           "above_sma20": false,
-          "sma50": 1328.61,
-          "distance50_pct": 7.51,
+          "sma50": 1323.68,
+          "distance50_pct": 7.17,
           "near_sma50": false,
           "above_sma50": false,
           "sma200": null,
@@ -3831,11 +3827,11 @@
           "patterns": [],
           "available": true,
           "candle": {
-            "date": "2026-12-18",
-            "open": 1285.5,
-            "high": 1294.1,
-            "low": 1227.3,
-            "close": 1246.0
+            "date": "2026-12-25",
+            "open": 1244.6,
+            "high": 1247.6,
+            "low": 1219.2,
+            "close": 1228.8
           }
         },
         "1M": {
@@ -3936,10 +3932,10 @@
         },
         {
           "date": "2026-10-08",
-          "open": 1176.0,
-          "high": 1176.0,
-          "low": 1176.0,
-          "close": 1176.0
+          "open": 1207.7,
+          "high": 1208.0,
+          "low": 1173.0,
+          "close": 1178.0
         },
         {
           "date": "2026-10-09",
@@ -4358,12 +4354,12 @@
         },
         "1W": {
           "available": true,
-          "sma20": 1298.06,
-          "distance20_pct": 7.34,
+          "sma20": 1305.83,
+          "distance20_pct": 6.7,
           "near_sma20": false,
           "above_sma20": true,
-          "sma50": 1298.92,
-          "distance50_pct": 7.27,
+          "sma50": 1301.35,
+          "distance50_pct": 7.07,
           "near_sma50": false,
           "above_sma50": true,
           "sma200": null,
@@ -4440,16 +4436,14 @@
           }
         },
         "1W": {
-          "patterns": [
-            "Bearish Engulfing"
-          ],
+          "patterns": [],
           "available": true,
           "candle": {
-            "date": "2026-12-18",
-            "open": 1472.0,
-            "high": 1481.0,
-            "low": 1405.4,
-            "close": 1405.4
+            "date": "2026-12-25",
+            "open": 1400.0,
+            "high": 1409.5,
+            "low": 1375.0,
+            "close": 1393.3
           }
         },
         "1M": {
@@ -4940,10 +4934,10 @@
       "vwap": null,
       "sma20": 867.5,
       "sma50": 802.02,
-      "sma200": 772.47,
+      "sma200": 772.51,
       "sma20_distance_pct": 0.89,
       "sma50_distance_pct": 7.2,
-      "sma200_distance_pct": 11.31,
+      "sma200_distance_pct": 11.3,
       "near_sma20": true,
       "near_sma50": false,
       "near_sma200": false,
@@ -4958,19 +4952,19 @@
           "distance50_pct": 7.2,
           "near_sma50": false,
           "above_sma50": true,
-          "sma200": 772.47,
-          "distance200_pct": 11.31,
+          "sma200": 772.51,
+          "distance200_pct": 11.3,
           "near_sma200": false,
           "above_sma200": true
         },
         "1W": {
           "available": true,
-          "sma20": 761.84,
-          "distance20_pct": 12.86,
+          "sma20": 768.28,
+          "distance20_pct": 11.91,
           "near_sma20": false,
           "above_sma20": true,
-          "sma50": 796.34,
-          "distance50_pct": 7.97,
+          "sma50": 794.76,
+          "distance50_pct": 8.18,
           "near_sma50": false,
           "above_sma50": true,
           "sma200": null,
@@ -5048,16 +5042,14 @@
           }
         },
         "1W": {
-          "patterns": [
-            "Doji"
-          ],
+          "patterns": [],
           "available": true,
           "candle": {
-            "date": "2026-12-18",
-            "open": 874.55,
-            "high": 886.3,
-            "low": 858.0,
-            "close": 876.45
+            "date": "2026-12-25",
+            "open": 876.45,
+            "high": 878.95,
+            "low": 852.3,
+            "close": 859.8
           }
         },
         "1M": {
@@ -5580,12 +5572,12 @@
         },
         "1W": {
           "available": true,
-          "sma20": 2373.27,
-          "distance20_pct": 4.28,
+          "sma20": 2374.38,
+          "distance20_pct": 4.23,
           "near_sma20": false,
           "above_sma20": true,
-          "sma50": 2443.31,
-          "distance50_pct": 1.29,
+          "sma50": 2428.65,
+          "distance50_pct": 1.9,
           "near_sma50": false,
           "above_sma50": true,
           "sma200": null,
@@ -5664,11 +5656,11 @@
           "patterns": [],
           "available": true,
           "candle": {
-            "date": "2026-12-18",
-            "open": 2628.0,
-            "high": 2671.8,
-            "low": 2468.3,
-            "close": 2540.0
+            "date": "2026-12-25",
+            "open": 2527.0,
+            "high": 2552.8,
+            "low": 2456.9,
+            "close": 2474.9
           }
         },
         "1M": {
@@ -6184,12 +6176,12 @@
         },
         "1W": {
           "available": true,
-          "sma20": 1796.95,
-          "distance20_pct": 0.02,
+          "sma20": 1802.14,
+          "distance20_pct": 0.27,
           "near_sma20": true,
-          "above_sma20": true,
-          "sma50": 1685.2,
-          "distance50_pct": 6.65,
+          "above_sma20": false,
+          "sma50": 1692.42,
+          "distance50_pct": 6.2,
           "near_sma50": false,
           "above_sma50": true,
           "sma200": null,
@@ -6269,11 +6261,11 @@
           "patterns": [],
           "available": true,
           "candle": {
-            "date": "2026-12-18",
-            "open": 1885.0,
-            "high": 1895.4,
-            "low": 1810.5,
-            "close": 1825.4
+            "date": "2026-12-25",
+            "open": 1859.6,
+            "high": 1859.7,
+            "low": 1782.4,
+            "close": 1797.3
           }
         },
         "1M": {
@@ -6791,12 +6783,12 @@
         },
         "1W": {
           "available": true,
-          "sma20": 12761.15,
-          "distance20_pct": 3.68,
+          "sma20": 12720.85,
+          "distance20_pct": 4.01,
           "near_sma20": false,
           "above_sma20": true,
-          "sma50": 13438.6,
-          "distance50_pct": 1.54,
+          "sma50": 13373.2,
+          "distance50_pct": 1.06,
           "near_sma50": false,
           "above_sma50": false,
           "sma200": null,
@@ -6872,16 +6864,14 @@
           }
         },
         "1W": {
-          "patterns": [
-            "Bearish Harami"
-          ],
+          "patterns": [],
           "available": true,
           "candle": {
-            "date": "2026-12-18",
-            "open": 13678.0,
-            "high": 13848.0,
-            "low": 13271.0,
-            "close": 13576.0
+            "date": "2026-12-25",
+            "open": 13625.0,
+            "high": 13674.0,
+            "low": 13190.0,
+            "close": 13231.0
           }
         },
         "1M": {
@@ -7397,12 +7387,12 @@
         },
         "1W": {
           "available": true,
-          "sma20": 2512.33,
-          "distance20_pct": 1.68,
+          "sma20": 2499.08,
+          "distance20_pct": 1.16,
           "near_sma20": false,
           "above_sma20": false,
-          "sma50": 2523.08,
-          "distance50_pct": 2.1,
+          "sma50": 2515.97,
+          "distance50_pct": 1.83,
           "near_sma50": false,
           "above_sma50": false,
           "sma200": null,
@@ -7480,16 +7470,14 @@
           }
         },
         "1W": {
-          "patterns": [
-            "Bearish Engulfing"
-          ],
+          "patterns": [],
           "available": true,
           "candle": {
-            "date": "2026-12-18",
-            "open": 2640.0,
-            "high": 2655.0,
-            "low": 2512.7,
-            "close": 2536.7
+            "date": "2026-12-25",
+            "open": 2536.7,
+            "high": 2556.6,
+            "low": 2452.2,
+            "close": 2470.0
           }
         },
         "1M": {
@@ -7978,10 +7966,10 @@
       "day_high": 1109.5,
       "day_low": 1079.0,
       "vwap": null,
-      "sma20": 1161.24,
+      "sma20": 1161.25,
       "sma50": 1150.47,
       "sma200": 1147.46,
-      "sma20_distance_pct": 6.69,
+      "sma20_distance_pct": 6.7,
       "sma50_distance_pct": 5.82,
       "sma200_distance_pct": 5.57,
       "near_sma20": false,
@@ -7990,8 +7978,8 @@
       "sma_by_tf": {
         "1D": {
           "available": true,
-          "sma20": 1161.24,
-          "distance20_pct": 6.69,
+          "sma20": 1161.25,
+          "distance20_pct": 6.7,
           "near_sma20": false,
           "above_sma20": false,
           "sma50": 1150.47,
@@ -8005,12 +7993,12 @@
         },
         "1W": {
           "available": true,
-          "sma20": 1121.67,
-          "distance20_pct": 3.4,
+          "sma20": 1117.09,
+          "distance20_pct": 3.01,
           "near_sma20": false,
           "above_sma20": false,
-          "sma50": 1206.64,
-          "distance50_pct": 10.21,
+          "sma50": 1196.03,
+          "distance50_pct": 9.41,
           "near_sma50": false,
           "above_sma50": false,
           "sma200": null,
@@ -8088,11 +8076,11 @@
           "patterns": [],
           "available": true,
           "candle": {
-            "date": "2026-12-18",
-            "open": 1195.8,
-            "high": 1205.7,
-            "low": 1087.8,
-            "close": 1098.9
+            "date": "2026-12-25",
+            "open": 1105.1,
+            "high": 1132.9,
+            "low": 1079.0,
+            "close": 1083.5
           }
         },
         "1M": {
@@ -8610,12 +8598,12 @@
         },
         "1W": {
           "available": true,
-          "sma20": 277.42,
-          "distance20_pct": 6.88,
+          "sma20": 277.94,
+          "distance20_pct": 6.68,
           "near_sma20": false,
           "above_sma20": true,
-          "sma50": 292.75,
-          "distance50_pct": 1.28,
+          "sma50": 291.93,
+          "distance50_pct": 1.57,
           "near_sma50": false,
           "above_sma50": true,
           "sma200": null,
@@ -8693,16 +8681,14 @@
           }
         },
         "1W": {
-          "patterns": [
-            "Hanging Man"
-          ],
+          "patterns": [],
           "available": true,
           "candle": {
-            "date": "2026-12-18",
-            "open": 305.5,
-            "high": 306.6,
-            "low": 292.2,
-            "close": 305.0
+            "date": "2026-12-25",
+            "open": 303.0,
+            "high": 305.55,
+            "low": 295.45,
+            "close": 296.5
           }
         },
         "1M": {
@@ -9218,12 +9204,12 @@
         },
         "1W": {
           "available": true,
-          "sma20": 1948.27,
-          "distance20_pct": 0.42,
+          "sma20": 1947.28,
+          "distance20_pct": 0.37,
           "near_sma20": true,
           "above_sma20": false,
-          "sma50": 1917.33,
-          "distance50_pct": 1.18,
+          "sma50": 1915.59,
+          "distance50_pct": 1.27,
           "near_sma50": false,
           "above_sma50": true,
           "sma200": null,
@@ -9302,11 +9288,11 @@
           "patterns": [],
           "available": true,
           "candle": {
-            "date": "2026-12-18",
-            "open": 2022.0,
-            "high": 2044.5,
-            "low": 1984.0,
-            "close": 2002.4
+            "date": "2026-12-25",
+            "open": 2006.0,
+            "high": 2022.9,
+            "low": 1930.6,
+            "close": 1940.0
           }
         },
         "1M": {
@@ -9822,12 +9808,12 @@
         },
         "1W": {
           "available": true,
-          "sma20": 1999.2,
-          "distance20_pct": 6.29,
+          "sma20": 2000.64,
+          "distance20_pct": 6.22,
           "near_sma20": false,
           "above_sma20": true,
-          "sma50": 2135.64,
-          "distance50_pct": 0.5,
+          "sma50": 2130.68,
+          "distance50_pct": 0.27,
           "near_sma50": true,
           "above_sma50": false,
           "sma200": null,
@@ -9907,11 +9893,11 @@
           "patterns": [],
           "available": true,
           "candle": {
-            "date": "2026-12-18",
-            "open": 2200.0,
-            "high": 2227.6,
-            "low": 2133.0,
-            "close": 2177.6
+            "date": "2026-12-25",
+            "open": 2179.0,
+            "high": 2189.0,
+            "low": 2115.6,
+            "close": 2125.0
           }
         },
         "1M": {
@@ -10429,12 +10415,12 @@
         },
         "1W": {
           "available": true,
-          "sma20": 2780.03,
-          "distance20_pct": 17.74,
+          "sma20": 2743.37,
+          "distance20_pct": 16.64,
           "near_sma20": false,
           "above_sma20": false,
-          "sma50": 2591.14,
-          "distance50_pct": 11.75,
+          "sma50": 2593.8,
+          "distance50_pct": 11.84,
           "near_sma50": false,
           "above_sma50": false,
           "sma200": null,
@@ -10509,11 +10495,11 @@
           "patterns": [],
           "available": true,
           "candle": {
-            "date": "2026-12-18",
-            "open": 2490.0,
-            "high": 2518.7,
-            "low": 2385.8,
-            "close": 2385.8
+            "date": "2026-12-25",
+            "open": 2300.0,
+            "high": 2322.5,
+            "low": 2170.0,
+            "close": 2286.8
           }
         },
         "1M": {
@@ -11031,12 +11017,12 @@
         },
         "1W": {
           "available": true,
-          "sma20": 177.48,
-          "distance20_pct": 10.74,
+          "sma20": 176.02,
+          "distance20_pct": 10.0,
           "near_sma20": false,
           "above_sma20": false,
-          "sma50": 190.08,
-          "distance50_pct": 16.66,
+          "sma50": 189.68,
+          "distance50_pct": 16.49,
           "near_sma50": false,
           "above_sma50": false,
           "sma200": null,
@@ -11110,16 +11096,14 @@
           }
         },
         "1W": {
-          "patterns": [
-            "Hammer"
-          ],
+          "patterns": [],
           "available": true,
           "candle": {
-            "date": "2026-12-18",
-            "open": 162.27,
-            "high": 163.39,
-            "low": 159.75,
-            "close": 163.04
+            "date": "2026-12-25",
+            "open": 163.0,
+            "high": 163.55,
+            "low": 157.76,
+            "close": 158.41
           }
         },
         "1M": {
