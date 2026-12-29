@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T15:46:54.270296+00:00",
+  "updated_at": "2026-12-29T22:01:09.911724+00:00",
   "source": "NSE India + BSE India public derivatives endpoints",
   "symbols": [
     "BANKNIFTY",
@@ -66,6 +66,7 @@
     "CROMPTON",
     "CUB",
     "CUMMINSIND",
+    "CUPID",
     "DABUR",
     "DATAPATTNS",
     "DELHIVERY",
@@ -87,9 +88,11 @@
     "GODREJCP",
     "GODREJPROP",
     "GRASIM",
+    "GROWW",
     "GVT&D",
     "HAL",
     "HAVELLS",
+    "HBLENGINE",
     "HCLTECH",
     "HDFCAMC",
     "HDFCBANK",
@@ -111,7 +114,6 @@
     "INDUSINDBK",
     "INDUSTOWER",
     "INFY",
-    "INOXWIND",
     "IOC",
     "IRFC",
     "ITC",
@@ -128,8 +130,10 @@
     "KOTAKBANK",
     "KPITTECH",
     "LAURUSLABS",
+    "LENSKART",
     "LICHSGFIN",
     "LICI",
+    "LLOYDSME",
     "LODHA",
     "LT",
     "LTF",
@@ -208,6 +212,7 @@
     "TATAPOWER",
     "TATASTEEL",
     "TCS",
+    "TDPOWERSYS",
     "TECHM",
     "TIINDIA",
     "TITAN",
@@ -227,15 +232,16 @@
     "VOLTAS",
     "WAAREEENER",
     "WIPRO",
+    "WOCKPHARMA",
     "YESBANK",
     "ZYDUSLIFE"
   ],
   "counts": {
-    "all": 227,
-    "nse": 224,
+    "all": 233,
+    "nse": 230,
     "bse": 3,
     "indices": 8,
-    "stocks": 219
+    "stocks": 225
   },
   "data": {
     "BANKNIFTY": {
@@ -80117,6 +80123,16 @@
       },
       "timestamp": "29-Dec-2026 15:45:00"
     },
+    "CUPID": {
+      "symbol": "CUPID",
+      "exchange": "NSE",
+      "type": "equity",
+      "lot_size": null,
+      "underlying": null,
+      "expiries": [],
+      "chains": {},
+      "timestamp": null
+    },
     "DABUR": {
       "symbol": "DABUR",
       "exchange": "NSE",
@@ -106372,6 +106388,16 @@
       },
       "timestamp": "29-Dec-2026 15:45:00"
     },
+    "GROWW": {
+      "symbol": "GROWW",
+      "exchange": "NSE",
+      "type": "equity",
+      "lot_size": null,
+      "underlying": null,
+      "expiries": [],
+      "chains": {},
+      "timestamp": null
+    },
     "GVT&D": {
       "symbol": "GVT&D",
       "exchange": "NSE",
@@ -110236,6 +110262,16 @@
         }
       },
       "timestamp": "29-Dec-2026 15:45:00"
+    },
+    "HBLENGINE": {
+      "symbol": "HBLENGINE",
+      "exchange": "NSE",
+      "type": "equity",
+      "lot_size": null,
+      "underlying": null,
+      "expiries": [],
+      "chains": {},
+      "timestamp": null
     },
     "HCLTECH": {
       "symbol": "HCLTECH",
@@ -135724,1273 +135760,6 @@
       },
       "timestamp": "29-Dec-2026 15:45:00"
     },
-    "INOXWIND": {
-      "symbol": "INOXWIND",
-      "exchange": "NSE",
-      "type": "equity",
-      "lot_size": null,
-      "underlying": 49.5,
-      "expiries": [
-        "29-12-2026"
-      ],
-      "chains": {
-        "29-12-2026": {
-          "rows": [
-            {
-              "strike": 36.0,
-              "expiry": "29-12-2026",
-              "ce": {
-                "ltp": 0.0,
-                "change": 0.0,
-                "pchange": 0.0,
-                "oi": 0,
-                "oi_change": 0,
-                "oi_change_pct": 0.0,
-                "volume": 0,
-                "iv": 0.0,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              },
-              "pe": {
-                "ltp": 0.0,
-                "change": 0.0,
-                "pchange": 0.0,
-                "oi": 0,
-                "oi_change": 0,
-                "oi_change_pct": 0.0,
-                "volume": 0,
-                "iv": 0.0,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              }
-            },
-            {
-              "strike": 38.0,
-              "expiry": "29-12-2026",
-              "ce": {
-                "ltp": 0.0,
-                "change": 0.0,
-                "pchange": 0.0,
-                "oi": 0,
-                "oi_change": 0,
-                "oi_change_pct": 0.0,
-                "volume": 0,
-                "iv": 0.0,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              },
-              "pe": {
-                "ltp": 0.08,
-                "change": 0.0,
-                "pchange": 0.0,
-                "oi": 1,
-                "oi_change": 0,
-                "oi_change_pct": 0.0,
-                "volume": 0,
-                "iv": 79.11,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              }
-            },
-            {
-              "strike": 40.0,
-              "expiry": "29-12-2026",
-              "ce": {
-                "ltp": 10.6,
-                "change": -21.53,
-                "pchange": -67.01,
-                "oi": 1,
-                "oi_change": 1,
-                "oi_change_pct": 0.0,
-                "volume": 1,
-                "iv": 458.86,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              },
-              "pe": {
-                "ltp": 0.01,
-                "change": -0.01,
-                "pchange": -50.0,
-                "oi": 12,
-                "oi_change": 1,
-                "oi_change_pct": 9.09,
-                "volume": 2,
-                "iv": 168.31,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              }
-            },
-            {
-              "strike": 41.0,
-              "expiry": "29-12-2026",
-              "ce": {
-                "ltp": 0.0,
-                "change": 0.0,
-                "pchange": 0.0,
-                "oi": 0,
-                "oi_change": 0,
-                "oi_change_pct": 0.0,
-                "volume": 0,
-                "iv": 0.0,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              },
-              "pe": {
-                "ltp": 0.0,
-                "change": 0.0,
-                "pchange": 0.0,
-                "oi": 0,
-                "oi_change": 0,
-                "oi_change_pct": 0.0,
-                "volume": 0,
-                "iv": 0.0,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              }
-            },
-            {
-              "strike": 42.0,
-              "expiry": "29-12-2026",
-              "ce": {
-                "ltp": 6.6,
-                "change": 0.0,
-                "pchange": 0.0,
-                "oi": 3,
-                "oi_change": 0,
-                "oi_change_pct": 0.0,
-                "volume": 0,
-                "iv": 0.0,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              },
-              "pe": {
-                "ltp": 0.01,
-                "change": 0.0,
-                "pchange": 0.0,
-                "oi": 36,
-                "oi_change": 0,
-                "oi_change_pct": 0.0,
-                "volume": 0,
-                "iv": 177.89,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              }
-            },
-            {
-              "strike": 43.0,
-              "expiry": "29-12-2026",
-              "ce": {
-                "ltp": 0.0,
-                "change": 0.0,
-                "pchange": 0.0,
-                "oi": 0,
-                "oi_change": 0,
-                "oi_change_pct": 0.0,
-                "volume": 0,
-                "iv": 0.0,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              },
-              "pe": {
-                "ltp": 0.02,
-                "change": 0.0,
-                "pchange": 0.0,
-                "oi": 4,
-                "oi_change": 0,
-                "oi_change_pct": 0.0,
-                "volume": 0,
-                "iv": 65.41,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              }
-            },
-            {
-              "strike": 44.0,
-              "expiry": "29-12-2026",
-              "ce": {
-                "ltp": 0.0,
-                "change": 0.0,
-                "pchange": 0.0,
-                "oi": 0,
-                "oi_change": 0,
-                "oi_change_pct": 0.0,
-                "volume": 0,
-                "iv": 0.0,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              },
-              "pe": {
-                "ltp": 0.01,
-                "change": 0.0,
-                "pchange": 0.0,
-                "oi": 48,
-                "oi_change": 0,
-                "oi_change_pct": 0.0,
-                "volume": 0,
-                "iv": 158.88,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              }
-            },
-            {
-              "strike": 45.0,
-              "expiry": "29-12-2026",
-              "ce": {
-                "ltp": 6.41,
-                "change": -1.81,
-                "pchange": -22.02,
-                "oi": 3,
-                "oi_change": -2,
-                "oi_change_pct": -40.0,
-                "volume": 2,
-                "iv": 378.99,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              },
-              "pe": {
-                "ltp": 0.01,
-                "change": 0.0,
-                "pchange": 0.0,
-                "oi": 263,
-                "oi_change": -2,
-                "oi_change_pct": -0.75,
-                "volume": 6,
-                "iv": 82.93,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              }
-            },
-            {
-              "strike": 46.0,
-              "expiry": "29-12-2026",
-              "ce": {
-                "ltp": 3.39,
-                "change": 0.0,
-                "pchange": 0.0,
-                "oi": 1,
-                "oi_change": 0,
-                "oi_change_pct": 0.0,
-                "volume": 0,
-                "iv": 0.0,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              },
-              "pe": {
-                "ltp": 0.01,
-                "change": 0.0,
-                "pchange": 0.0,
-                "oi": 112,
-                "oi_change": -5,
-                "oi_change_pct": -4.27,
-                "volume": 72,
-                "iv": 66.14,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              }
-            },
-            {
-              "strike": 47.0,
-              "expiry": "29-12-2026",
-              "ce": {
-                "ltp": 1.37,
-                "change": -6.13,
-                "pchange": -81.73,
-                "oi": 13,
-                "oi_change": -11,
-                "oi_change_pct": -45.83,
-                "volume": 16,
-                "iv": 0.0,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              },
-              "pe": {
-                "ltp": 0.01,
-                "change": 0.0,
-                "pchange": 0.0,
-                "oi": 117,
-                "oi_change": -20,
-                "oi_change_pct": -14.6,
-                "volume": 186,
-                "iv": 49.2,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              }
-            },
-            {
-              "strike": 48.0,
-              "expiry": "29-12-2026",
-              "ce": {
-                "ltp": 1.6,
-                "change": -4.08,
-                "pchange": -71.83,
-                "oi": 622,
-                "oi_change": 0,
-                "oi_change_pct": 0.0,
-                "volume": 30,
-                "iv": 53.13,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              },
-              "pe": {
-                "ltp": 0.01,
-                "change": 0.0,
-                "pchange": 0.0,
-                "oi": 157,
-                "oi_change": -44,
-                "oi_change_pct": -21.89,
-                "volume": 500,
-                "iv": 31.84,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              }
-            },
-            {
-              "strike": 49.0,
-              "expiry": "29-12-2026",
-              "ce": {
-                "ltp": 0.01,
-                "change": -4.77,
-                "pchange": -99.79,
-                "oi": 83,
-                "oi_change": -6,
-                "oi_change_pct": -6.74,
-                "volume": 43,
-                "iv": 0.0,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              },
-              "pe": {
-                "ltp": 0.01,
-                "change": -0.01,
-                "pchange": -50.0,
-                "oi": 70,
-                "oi_change": -6,
-                "oi_change_pct": -7.89,
-                "volume": 1049,
-                "iv": 13.2,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              }
-            },
-            {
-              "strike": 50.0,
-              "expiry": "29-12-2026",
-              "ce": {
-                "ltp": 0.01,
-                "change": -3.84,
-                "pchange": -99.74,
-                "oi": 385,
-                "oi_change": -94,
-                "oi_change_pct": -19.62,
-                "volume": 370,
-                "iv": 12.67,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              },
-              "pe": {
-                "ltp": 0.01,
-                "change": -0.03,
-                "pchange": -75.0,
-                "oi": 213,
-                "oi_change": -127,
-                "oi_change_pct": -37.35,
-                "volume": 3160,
-                "iv": 0.0,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              }
-            },
-            {
-              "strike": 51.0,
-              "expiry": "29-12-2026",
-              "ce": {
-                "ltp": 0.01,
-                "change": -2.96,
-                "pchange": -99.66,
-                "oi": 129,
-                "oi_change": -8,
-                "oi_change_pct": -5.84,
-                "volume": 900,
-                "iv": 30.56,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              },
-              "pe": {
-                "ltp": 1.2,
-                "change": 1.09,
-                "pchange": 990.91,
-                "oi": 86,
-                "oi_change": -110,
-                "oi_change_pct": -56.12,
-                "volume": 2071,
-                "iv": 0.0,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              }
-            },
-            {
-              "strike": 52.0,
-              "expiry": "29-12-2026",
-              "ce": {
-                "ltp": 0.06,
-                "change": -2.01,
-                "pchange": -97.1,
-                "oi": 146,
-                "oi_change": -69,
-                "oi_change_pct": -32.09,
-                "volume": 1355,
-                "iv": 65.63,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              },
-              "pe": {
-                "ltp": 3.36,
-                "change": 3.17,
-                "pchange": 1668.42,
-                "oi": 65,
-                "oi_change": -188,
-                "oi_change_pct": -74.31,
-                "volume": 483,
-                "iv": 175.2,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              }
-            },
-            {
-              "strike": 53.0,
-              "expiry": "29-12-2026",
-              "ce": {
-                "ltp": 0.01,
-                "change": -1.26,
-                "pchange": -99.21,
-                "oi": 465,
-                "oi_change": 0,
-                "oi_change_pct": 0.0,
-                "volume": 1427,
-                "iv": 61.32,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              },
-              "pe": {
-                "ltp": 4.29,
-                "change": 3.89,
-                "pchange": 972.5,
-                "oi": 68,
-                "oi_change": -131,
-                "oi_change_pct": -65.83,
-                "volume": 315,
-                "iv": 196.41,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              }
-            },
-            {
-              "strike": 54.0,
-              "expiry": "29-12-2026",
-              "ce": {
-                "ltp": 0.01,
-                "change": -0.72,
-                "pchange": -98.63,
-                "oi": 214,
-                "oi_change": -60,
-                "oi_change_pct": -21.9,
-                "volume": 920,
-                "iv": 75.43,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              },
-              "pe": {
-                "ltp": 5.29,
-                "change": 4.53,
-                "pchange": 596.05,
-                "oi": 136,
-                "oi_change": -146,
-                "oi_change_pct": -51.77,
-                "volume": 334,
-                "iv": 223.17,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              }
-            },
-            {
-              "strike": 55.0,
-              "expiry": "29-12-2026",
-              "ce": {
-                "ltp": 0.01,
-                "change": -0.43,
-                "pchange": -97.73,
-                "oi": 654,
-                "oi_change": -271,
-                "oi_change_pct": -29.3,
-                "volume": 1729,
-                "iv": 88.92,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              },
-              "pe": {
-                "ltp": 6.79,
-                "change": 5.33,
-                "pchange": 365.07,
-                "oi": 209,
-                "oi_change": -89,
-                "oi_change_pct": -29.87,
-                "volume": 185,
-                "iv": 308.16,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              }
-            },
-            {
-              "strike": 56.0,
-              "expiry": "29-12-2026",
-              "ce": {
-                "ltp": 0.01,
-                "change": -0.21,
-                "pchange": -95.45,
-                "oi": 381,
-                "oi_change": -205,
-                "oi_change_pct": -34.98,
-                "volume": 979,
-                "iv": 101.89,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              },
-              "pe": {
-                "ltp": 5.72,
-                "change": 3.52,
-                "pchange": 160.0,
-                "oi": 197,
-                "oi_change": 2,
-                "oi_change_pct": 1.03,
-                "volume": 55,
-                "iv": 0.0,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              }
-            },
-            {
-              "strike": 57.0,
-              "expiry": "29-12-2026",
-              "ce": {
-                "ltp": 0.01,
-                "change": -0.11,
-                "pchange": -91.67,
-                "oi": 170,
-                "oi_change": -173,
-                "oi_change_pct": -50.44,
-                "volume": 329,
-                "iv": 114.46,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              },
-              "pe": {
-                "ltp": 8.28,
-                "change": 4.98,
-                "pchange": 150.91,
-                "oi": 94,
-                "oi_change": 2,
-                "oi_change_pct": 2.17,
-                "volume": 38,
-                "iv": 293.3,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              }
-            },
-            {
-              "strike": 58.0,
-              "expiry": "29-12-2026",
-              "ce": {
-                "ltp": 0.01,
-                "change": -0.06,
-                "pchange": -85.71,
-                "oi": 82,
-                "oi_change": -88,
-                "oi_change_pct": -51.76,
-                "volume": 164,
-                "iv": 126.62,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              },
-              "pe": {
-                "ltp": 9.27,
-                "change": 5.1,
-                "pchange": 122.3,
-                "oi": 19,
-                "oi_change": 0,
-                "oi_change_pct": 0.0,
-                "volume": 3,
-                "iv": 313.47,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              }
-            },
-            {
-              "strike": 59.0,
-              "expiry": "29-12-2026",
-              "ce": {
-                "ltp": 0.03,
-                "change": -0.02,
-                "pchange": -40.0,
-                "oi": 53,
-                "oi_change": -46,
-                "oi_change_pct": -46.46,
-                "volume": 82,
-                "iv": 160.21,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              },
-              "pe": {
-                "ltp": 9.09,
-                "change": 4.54,
-                "pchange": 99.78,
-                "oi": 37,
-                "oi_change": -2,
-                "oi_change_pct": -5.13,
-                "volume": 8,
-                "iv": 0.0,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              }
-            },
-            {
-              "strike": 60.0,
-              "expiry": "29-12-2026",
-              "ce": {
-                "ltp": 0.01,
-                "change": -0.03,
-                "pchange": -75.0,
-                "oi": 603,
-                "oi_change": -195,
-                "oi_change_pct": -24.44,
-                "volume": 483,
-                "iv": 149.88,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              },
-              "pe": {
-                "ltp": 11.29,
-                "change": 5.35,
-                "pchange": 90.07,
-                "oi": 180,
-                "oi_change": -30,
-                "oi_change_pct": -14.29,
-                "volume": 42,
-                "iv": 357.1,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              }
-            },
-            {
-              "strike": 61.0,
-              "expiry": "29-12-2026",
-              "ce": {
-                "ltp": 0.01,
-                "change": -0.01,
-                "pchange": -50.0,
-                "oi": 45,
-                "oi_change": -15,
-                "oi_change_pct": -25.0,
-                "volume": 22,
-                "iv": 161.07,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              },
-              "pe": {
-                "ltp": 9.34,
-                "change": -2.78,
-                "pchange": -22.94,
-                "oi": 11,
-                "oi_change": -5,
-                "oi_change_pct": -31.25,
-                "volume": 5,
-                "iv": 0.0,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              }
-            },
-            {
-              "strike": 62.0,
-              "expiry": "29-12-2026",
-              "ce": {
-                "ltp": 0.01,
-                "change": 0.0,
-                "pchange": 0.0,
-                "oi": 104,
-                "oi_change": -3,
-                "oi_change_pct": -2.8,
-                "volume": 3,
-                "iv": 171.97,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              },
-              "pe": {
-                "ltp": 12.22,
-                "change": 3.29,
-                "pchange": 36.84,
-                "oi": 7,
-                "oi_change": -3,
-                "oi_change_pct": -30.0,
-                "volume": 3,
-                "iv": 0.0,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              }
-            },
-            {
-              "strike": 63.0,
-              "expiry": "29-12-2026",
-              "ce": {
-                "ltp": 0.01,
-                "change": -0.01,
-                "pchange": -50.0,
-                "oi": 23,
-                "oi_change": -7,
-                "oi_change_pct": -23.33,
-                "volume": 18,
-                "iv": 182.58,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              },
-              "pe": {
-                "ltp": 9.14,
-                "change": -0.02,
-                "pchange": -0.22,
-                "oi": 6,
-                "oi_change": 0,
-                "oi_change_pct": 0.0,
-                "volume": 0,
-                "iv": 106.76,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              }
-            },
-            {
-              "strike": 64.0,
-              "expiry": "29-12-2026",
-              "ce": {
-                "ltp": 0.01,
-                "change": 0.0,
-                "pchange": 0.0,
-                "oi": 31,
-                "oi_change": -3,
-                "oi_change_pct": -8.82,
-                "volume": 4,
-                "iv": 192.98,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              },
-              "pe": {
-                "ltp": 10.61,
-                "change": 0.17,
-                "pchange": 1.63,
-                "oi": 2,
-                "oi_change": 0,
-                "oi_change_pct": 0.0,
-                "volume": 0,
-                "iv": 274.63,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              }
-            },
-            {
-              "strike": 65.0,
-              "expiry": "29-12-2026",
-              "ce": {
-                "ltp": 0.01,
-                "change": 0.0,
-                "pchange": 0.0,
-                "oi": 245,
-                "oi_change": -42,
-                "oi_change_pct": -14.63,
-                "volume": 127,
-                "iv": 203.14,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              },
-              "pe": {
-                "ltp": 15.2,
-                "change": 3.92,
-                "pchange": 34.75,
-                "oi": 37,
-                "oi_change": -22,
-                "oi_change_pct": -37.29,
-                "volume": 40,
-                "iv": 0.0,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              }
-            },
-            {
-              "strike": 66.0,
-              "expiry": "29-12-2026",
-              "ce": {
-                "ltp": 0.01,
-                "change": -0.01,
-                "pchange": -50.0,
-                "oi": 29,
-                "oi_change": -5,
-                "oi_change_pct": -14.71,
-                "volume": 8,
-                "iv": 213.08,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              },
-              "pe": {
-                "ltp": 16.2,
-                "change": 4.5,
-                "pchange": 38.46,
-                "oi": 3,
-                "oi_change": 0,
-                "oi_change_pct": 0.0,
-                "volume": 1,
-                "iv": 0.0,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              }
-            },
-            {
-              "strike": 67.0,
-              "expiry": "29-12-2026",
-              "ce": {
-                "ltp": 0.0,
-                "change": 0.0,
-                "pchange": 0.0,
-                "oi": 0,
-                "oi_change": 0,
-                "oi_change_pct": 0.0,
-                "volume": 0,
-                "iv": 0.0,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              },
-              "pe": {
-                "ltp": 16.76,
-                "change": 3.76,
-                "pchange": 28.92,
-                "oi": 2,
-                "oi_change": 0,
-                "oi_change_pct": 0.0,
-                "volume": 1,
-                "iv": 0.0,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              }
-            },
-            {
-              "strike": 68.0,
-              "expiry": "29-12-2026",
-              "ce": {
-                "ltp": 0.04,
-                "change": 0.0,
-                "pchange": 0.0,
-                "oi": 10,
-                "oi_change": 0,
-                "oi_change_pct": 0.0,
-                "volume": 0,
-                "iv": 225.12,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              },
-              "pe": {
-                "ltp": 0.0,
-                "change": 0.0,
-                "pchange": 0.0,
-                "oi": 0,
-                "oi_change": 0,
-                "oi_change_pct": 0.0,
-                "volume": 0,
-                "iv": 0.0,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              }
-            },
-            {
-              "strike": 69.0,
-              "expiry": "29-12-2026",
-              "ce": {
-                "ltp": 0.06,
-                "change": 0.0,
-                "pchange": 0.0,
-                "oi": 18,
-                "oi_change": 0,
-                "oi_change_pct": 0.0,
-                "volume": 0,
-                "iv": 107.66,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              },
-              "pe": {
-                "ltp": 0.0,
-                "change": 0.0,
-                "pchange": 0.0,
-                "oi": 0,
-                "oi_change": 0,
-                "oi_change_pct": 0.0,
-                "volume": 0,
-                "iv": 0.0,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              }
-            },
-            {
-              "strike": 70.0,
-              "expiry": "29-12-2026",
-              "ce": {
-                "ltp": 0.01,
-                "change": 0.0,
-                "pchange": 0.0,
-                "oi": 176,
-                "oi_change": -16,
-                "oi_change_pct": -8.33,
-                "volume": 19,
-                "iv": 250.84,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              },
-              "pe": {
-                "ltp": 20.5,
-                "change": 4.19,
-                "pchange": 25.69,
-                "oi": 23,
-                "oi_change": -3,
-                "oi_change_pct": -11.54,
-                "volume": 11,
-                "iv": 259.78,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              }
-            },
-            {
-              "strike": 72.0,
-              "expiry": "29-12-2026",
-              "ce": {
-                "ltp": 0.01,
-                "change": 0.0,
-                "pchange": 0.0,
-                "oi": 9,
-                "oi_change": 1,
-                "oi_change_pct": 12.5,
-                "volume": 3,
-                "iv": 268.65,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              },
-              "pe": {
-                "ltp": 22.5,
-                "change": 4.29,
-                "pchange": 23.56,
-                "oi": 4,
-                "oi_change": 0,
-                "oi_change_pct": 0.0,
-                "volume": 3,
-                "iv": 278.94,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              }
-            },
-            {
-              "strike": 73.0,
-              "expiry": "29-12-2026",
-              "ce": {
-                "ltp": 0.0,
-                "change": 0.0,
-                "pchange": 0.0,
-                "oi": 0,
-                "oi_change": 0,
-                "oi_change_pct": 0.0,
-                "volume": 0,
-                "iv": 0.0,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              },
-              "pe": {
-                "ltp": 0.0,
-                "change": 0.0,
-                "pchange": 0.0,
-                "oi": 0,
-                "oi_change": 0,
-                "oi_change_pct": 0.0,
-                "volume": 0,
-                "iv": 0.0,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              }
-            },
-            {
-              "strike": 74.0,
-              "expiry": "29-12-2026",
-              "ce": {
-                "ltp": 0.01,
-                "change": 0.0,
-                "pchange": 0.0,
-                "oi": 302,
-                "oi_change": 262,
-                "oi_change_pct": 655.0,
-                "volume": 423,
-                "iv": 285.82,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              },
-              "pe": {
-                "ltp": 25.29,
-                "change": 6.03,
-                "pchange": 31.31,
-                "oi": 401,
-                "oi_change": -153,
-                "oi_change_pct": -27.62,
-                "volume": 567,
-                "iv": 583.06,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              }
-            },
-            {
-              "strike": 76.0,
-              "expiry": "29-12-2026",
-              "ce": {
-                "ltp": 0.71,
-                "change": 0.0,
-                "pchange": 0.0,
-                "oi": 1,
-                "oi_change": 0,
-                "oi_change_pct": 0.0,
-                "volume": 0,
-                "iv": 57.62,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              },
-              "pe": {
-                "ltp": 0.0,
-                "change": 0.0,
-                "pchange": 0.0,
-                "oi": 0,
-                "oi_change": 0,
-                "oi_change_pct": 0.0,
-                "volume": 0,
-                "iv": 0.0,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              }
-            },
-            {
-              "strike": 78.0,
-              "expiry": "29-12-2026",
-              "ce": {
-                "ltp": 0.01,
-                "change": 0.0,
-                "pchange": 0.0,
-                "oi": 14,
-                "oi_change": 8,
-                "oi_change_pct": 133.33,
-                "volume": 17,
-                "iv": 318.4,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              },
-              "pe": {
-                "ltp": 27.15,
-                "change": 3.55,
-                "pchange": 15.04,
-                "oi": 26,
-                "oi_change": -1,
-                "oi_change_pct": -3.7,
-                "volume": 9,
-                "iv": 0.0,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              }
-            },
-            {
-              "strike": 80.0,
-              "expiry": "29-12-2026",
-              "ce": {
-                "ltp": 0.01,
-                "change": 0.0,
-                "pchange": 0.0,
-                "oi": 114,
-                "oi_change": -4,
-                "oi_change_pct": -3.39,
-                "volume": 4,
-                "iv": 333.93,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              },
-              "pe": {
-                "ltp": 0.0,
-                "change": 0.0,
-                "pchange": 0.0,
-                "oi": 0,
-                "oi_change": 0,
-                "oi_change_pct": 0.0,
-                "volume": 0,
-                "iv": 0.0,
-                "bid_qty": null,
-                "bid": null,
-                "ask": null,
-                "ask_qty": null
-              }
-            }
-          ],
-          "pcr_oi": 0.516,
-          "pcr_volume": 0.965
-        }
-      },
-      "timestamp": "29-Dec-2026 15:45:00"
-    },
     "IOC": {
       "symbol": "IOC",
       "exchange": "NSE",
@@ -154415,6 +153184,16 @@
       },
       "timestamp": "29-Dec-2026 15:45:00"
     },
+    "LENSKART": {
+      "symbol": "LENSKART",
+      "exchange": "NSE",
+      "type": "equity",
+      "lot_size": null,
+      "underlying": null,
+      "expiries": [],
+      "chains": {},
+      "timestamp": null
+    },
     "LICHSGFIN": {
       "symbol": "LICHSGFIN",
       "exchange": "NSE",
@@ -156788,6 +155567,16 @@
         }
       },
       "timestamp": "29-Dec-2026 15:45:00"
+    },
+    "LLOYDSME": {
+      "symbol": "LLOYDSME",
+      "exchange": "NSE",
+      "type": "equity",
+      "lot_size": null,
+      "underlying": null,
+      "expiries": [],
+      "chains": {},
+      "timestamp": null
     },
     "LODHA": {
       "symbol": "LODHA",
@@ -246207,6 +244996,16 @@
       },
       "timestamp": "29-Dec-2026 15:45:00"
     },
+    "TDPOWERSYS": {
+      "symbol": "TDPOWERSYS",
+      "exchange": "NSE",
+      "type": "equity",
+      "lot_size": null,
+      "underlying": null,
+      "expiries": [],
+      "chains": {},
+      "timestamp": null
+    },
     "TECHM": {
       "symbol": "TECHM",
       "exchange": "NSE",
@@ -267719,6 +266518,16 @@
         }
       },
       "timestamp": "29-Dec-2026 15:45:00"
+    },
+    "WOCKPHARMA": {
+      "symbol": "WOCKPHARMA",
+      "exchange": "NSE",
+      "type": "equity",
+      "lot_size": null,
+      "underlying": null,
+      "expiries": [],
+      "chains": {},
+      "timestamp": null
     },
     "YESBANK": {
       "symbol": "YESBANK",
