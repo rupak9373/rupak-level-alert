@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T22:59:01.041943+00:00",
+  "updated_at": "2026-12-31T03:29:50.140626+00:00",
   "source": "NSE India + Screener.in public company pages",
   "chart_timeframes": [
     "1D",
@@ -1015,7 +1015,7 @@
             "high": 1316.0,
             "low": 1243.5,
             "close": 1246.3,
-            "volume": 54209075
+            "volume": 61833462
           },
           {
             "date": "2025-01-31",
@@ -1276,10 +1276,10 @@
           {
             "date": "2025-09-12",
             "open": 1380.0,
-            "high": 1388.5,
+            "high": 1396.3,
             "low": 1368.7,
-            "close": 1383.3,
-            "volume": 34800651
+            "close": 1395.0,
+            "volume": 41701427
           },
           {
             "date": "2025-09-19",
@@ -1359,7 +1359,7 @@
             "high": 1550.9,
             "low": 1510.5,
             "close": 1546.6,
-            "volume": 35486214
+            "volume": 40780568
           },
           {
             "date": "2025-11-28",
@@ -1829,11 +1829,11 @@
         "1M": [
           {
             "date": "2024-04-30",
-            "open": 2959.5,
+            "open": 2921.75,
             "high": 2987.0,
             "low": 2883.0,
             "close": 2934.0,
-            "volume": 99282431
+            "volume": 92037295
           },
           {
             "date": "2024-05-31",
@@ -1905,7 +1905,7 @@
             "high": 1326.0,
             "low": 1215.0,
             "close": 1264.6,
-            "volume": 279292726
+            "volume": 286917113
           },
           {
             "date": "2025-02-28",
@@ -1969,7 +1969,7 @@
             "high": 1422.0,
             "low": 1354.5,
             "close": 1368.7,
-            "volume": 207431344
+            "volume": 214332120
           },
           {
             "date": "2025-10-31",
@@ -1985,7 +1985,7 @@
             "high": 1581.3,
             "low": 1470.1,
             "close": 1566.1,
-            "volume": 195196333
+            "volume": 200490687
           },
           {
             "date": "2025-12-31",
@@ -2105,7 +2105,7 @@
         "fii_holding": 16.67,
         "dii_holding": 21.62,
         "public_holding": 11.08,
-        "market_cap_cr": 1652323.0,
+        "market_cap_cr": 1651917.0,
         "current_price": 1221.0,
         "stock_pe": 20.1,
         "book_value": 698.0,
@@ -2116,7 +2116,7 @@
         "high_52w": null,
         "low_52w": null,
         "source_url": "https://www.screener.in/company/RELIANCE/consolidated/",
-        "fetched_at": "2026-12-30T02:40:49.773046+00:00",
+        "fetched_at": "2026-12-31T03:29:03.949289+00:00",
         "company": "RELIANCE",
         "industry": null,
         "sector_pe": null,
@@ -3109,10 +3109,10 @@
           {
             "date": "2025-01-24",
             "open": 4145.8,
-            "high": 4178.0,
+            "high": 4191.35,
             "low": 4030.0,
             "close": 4152.35,
-            "volume": 7742574
+            "volume": 9401710
           },
           {
             "date": "2025-01-31",
@@ -3376,7 +3376,7 @@
             "high": 3148.7,
             "low": 3016.0,
             "close": 3133.4,
-            "volume": 8678921
+            "volume": 10905529
           },
           {
             "date": "2025-09-19",
@@ -3926,11 +3926,11 @@
         "1M": [
           {
             "date": "2024-04-30",
-            "open": 3975.9,
+            "open": 3978.0,
             "high": 4064.2,
             "low": 3800.9,
             "close": 3820.65,
-            "volume": 42416555
+            "volume": 39021918
           },
           {
             "date": "2024-05-31",
@@ -4002,7 +4002,7 @@
             "high": 4322.95,
             "low": 4011.55,
             "close": 4073.15,
-            "volume": 50674692
+            "volume": 52333828
           },
           {
             "date": "2025-02-28",
@@ -4066,7 +4066,7 @@
             "high": 3203.0,
             "low": 2866.6,
             "close": 2914.2,
-            "volume": 55870189
+            "volume": 58096797
           },
           {
             "date": "2025-10-31",
@@ -4202,18 +4202,18 @@
         "fii_holding": 9.01,
         "dii_holding": 13.57,
         "public_holding": 5.66,
-        "market_cap_cr": 893921.0,
-        "current_price": 2471.0,
-        "stock_pe": 16.4,
+        "market_cap_cr": 880064.0,
+        "current_price": 2432.0,
+        "stock_pe": 16.1,
         "book_value": 329.0,
-        "dividend_yield": 2.59,
+        "dividend_yield": 2.63,
         "roce": 63.0,
         "roe": 51.8,
         "face_value": 1.0,
         "high_52w": null,
         "low_52w": null,
         "source_url": "https://www.screener.in/company/TCS/consolidated/",
-        "fetched_at": "2026-12-30T02:40:52.357729+00:00",
+        "fetched_at": "2026-12-31T03:29:06.437936+00:00",
         "company": "TCS",
         "industry": null,
         "sector_pe": null,
@@ -5509,11 +5509,11 @@
           },
           {
             "date": "2025-10-17",
-            "open": 978.5,
+            "open": 974.3,
             "high": 1009.0,
             "low": 967.0,
             "close": 1002.55,
-            "volume": 94664125
+            "volume": 113026160
           },
           {
             "date": "2025-10-24",
@@ -5529,7 +5529,7 @@
             "high": 1012.5,
             "low": 981.15,
             "close": 987.3,
-            "volume": 110558777
+            "volume": 90595861
           },
           {
             "date": "2025-11-07",
@@ -5551,9 +5551,9 @@
             "date": "2025-11-21",
             "open": 991.25,
             "high": 1011.6,
-            "low": 984.0,
+            "low": 985.6,
             "close": 998.05,
-            "volume": 95563657
+            "volume": 75903512
           },
           {
             "date": "2025-11-28",
@@ -6023,11 +6023,11 @@
         "1M": [
           {
             "date": "2024-04-30",
-            "open": 1504.0,
+            "open": 1539.0,
             "high": 1557.4,
             "low": 1480.25,
             "close": 1520.1,
-            "volume": 306244585
+            "volume": 251244588
           },
           {
             "date": "2024-05-31",
@@ -6171,7 +6171,7 @@
             "high": 1020.5,
             "low": 952.0,
             "close": 987.3,
-            "volume": 407928453
+            "volume": 406327572
           },
           {
             "date": "2025-11-30",
@@ -6179,7 +6179,7 @@
             "high": 1017.5,
             "low": 974.0,
             "close": 1002.1,
-            "volume": 379277337
+            "volume": 359617192
           },
           {
             "date": "2025-12-31",
@@ -6299,18 +6299,18 @@
         "fii_holding": 39.39,
         "dii_holding": 43.44,
         "public_holding": 16.96,
-        "market_cap_cr": 1313265.0,
-        "current_price": 851.0,
-        "stock_pe": 16.4,
+        "market_cap_cr": 1284013.0,
+        "current_price": 832.0,
+        "stock_pe": 16.0,
         "book_value": 391.0,
-        "dividend_yield": 1.53,
+        "dividend_yield": 1.56,
         "roce": 7.02,
         "roe": 13.6,
         "face_value": 1.0,
         "high_52w": null,
         "low_52w": null,
         "source_url": "https://www.screener.in/company/HDFCBANK/consolidated/",
-        "fetched_at": "2026-12-30T02:40:55.024925+00:00",
+        "fetched_at": "2026-12-31T03:29:08.727161+00:00",
         "company": "HDFCBANK",
         "industry": null,
         "sector_pe": null,
@@ -7466,7 +7466,7 @@
             "high": 1466.8,
             "low": 1403.6,
             "close": 1416.1,
-            "volume": 39574058
+            "volume": 46590530
           },
           {
             "date": "2025-06-20",
@@ -7610,7 +7610,7 @@
             "high": 1439.6,
             "low": 1373.1,
             "close": 1436.6,
-            "volume": 57744670
+            "volume": 47275701
           },
           {
             "date": "2025-10-24",
@@ -7674,7 +7674,7 @@
             "high": 1394.9,
             "low": 1352.8,
             "close": 1366.0,
-            "volume": 37669273
+            "volume": 30037984
           },
           {
             "date": "2025-12-19",
@@ -8120,11 +8120,11 @@
         "1M": [
           {
             "date": "2024-04-30",
-            "open": 1084.75,
+            "open": 1070.0,
             "high": 1169.55,
             "low": 1048.1,
             "close": 1150.4,
-            "volume": 247448434
+            "volume": 226028745
           },
           {
             "date": "2024-05-31",
@@ -8236,7 +8236,7 @@
             "high": 1466.8,
             "low": 1403.6,
             "close": 1432.0,
-            "volume": 206090550
+            "volume": 213107022
           },
           {
             "date": "2025-07-31",
@@ -8268,7 +8268,7 @@
             "high": 1445.0,
             "low": 1343.3,
             "close": 1345.3,
-            "volume": 261832658
+            "volume": 251363689
           },
           {
             "date": "2025-11-30",
@@ -8284,7 +8284,7 @@
             "high": 1395.3,
             "low": 1336.0,
             "close": 1338.0,
-            "volume": 184100364
+            "volume": 176469075
           },
           {
             "date": "2026-01-31",
@@ -8396,18 +8396,18 @@
         "fii_holding": 34.68,
         "dii_holding": 41.77,
         "public_holding": 23.32,
-        "market_cap_cr": 1180398.0,
-        "current_price": 1642.0,
-        "stock_pe": 20.0,
+        "market_cap_cr": 1158762.0,
+        "current_price": 1612.0,
+        "stock_pe": 19.6,
         "book_value": 540.0,
-        "dividend_yield": 0.73,
+        "dividend_yield": 0.74,
         "roce": 7.18,
         "roe": 15.9,
         "face_value": 2.0,
         "high_52w": null,
         "low_52w": null,
         "source_url": "https://www.screener.in/company/ICICIBANK/consolidated/",
-        "fetched_at": "2026-12-30T02:40:57.966283+00:00",
+        "fetched_at": "2026-12-31T03:29:11.230904+00:00",
         "company": "ICICIBANK",
         "industry": null,
         "sector_pe": null,
@@ -9403,7 +9403,7 @@
             "high": 1894.9,
             "low": 1793.05,
             "close": 1875.45,
-            "volume": 30670531
+            "volume": 25248732
           },
           {
             "date": "2025-01-31",
@@ -9459,7 +9459,7 @@
             "high": 1719.0,
             "low": 1570.3,
             "close": 1579.85,
-            "volume": 21349982
+            "volume": 31037159
           },
           {
             "date": "2025-03-21",
@@ -9711,11 +9711,11 @@
           },
           {
             "date": "2025-10-24",
-            "open": 1460.0,
-            "high": 1546.0,
-            "low": 1460.0,
+            "open": 1453.7,
+            "high": 1552.0,
+            "low": 1450.0,
             "close": 1525.4,
-            "volume": 30709586
+            "volume": 17345212
           },
           {
             "date": "2025-10-31",
@@ -9999,11 +9999,11 @@
           },
           {
             "date": "2026-07-03",
-            "open": 1034.0,
+            "open": 1037.1,
             "high": 1068.7,
             "low": 982.4,
             "close": 1047.2,
-            "volume": 68075690
+            "volume": 82641782
           },
           {
             "date": "2026-07-10",
@@ -10217,11 +10217,11 @@
         "1M": [
           {
             "date": "2024-04-30",
-            "open": 1490.55,
+            "open": 1480.05,
             "high": 1513.8,
             "low": 1378.75,
             "close": 1420.55,
-            "volume": 162857917
+            "volume": 151671002
           },
           {
             "date": "2024-05-31",
@@ -10293,7 +10293,7 @@
             "high": 1982.8,
             "low": 1793.05,
             "close": 1851.35,
-            "volume": 148964114
+            "volume": 143542315
           },
           {
             "date": "2025-02-28",
@@ -10309,7 +10309,7 @@
             "high": 1732.95,
             "low": 1517.85,
             "close": 1526.5,
-            "volume": 155203386
+            "volume": 164890563
           },
           {
             "date": "2025-04-30",
@@ -10362,10 +10362,10 @@
           {
             "date": "2025-10-31",
             "open": 1439.0,
-            "high": 1546.0,
+            "high": 1552.0,
             "low": 1433.2,
             "close": 1482.3,
-            "volume": 137421582
+            "volume": 124057208
           },
           {
             "date": "2025-11-30",
@@ -10429,7 +10429,7 @@
             "high": 1278.9,
             "low": 982.4,
             "close": 985.3,
-            "volume": 304115999
+            "volume": 318682091
           },
           {
             "date": "2026-07-31",
@@ -10493,7 +10493,7 @@
         "fii_holding": 27.44,
         "dii_holding": 42.66,
         "public_holding": 15.59,
-        "market_cap_cr": 441776.0,
+        "market_cap_cr": 441573.0,
         "current_price": 1088.0,
         "stock_pe": 14.0,
         "book_value": 244.0,
@@ -10504,7 +10504,7 @@
         "high_52w": null,
         "low_52w": null,
         "source_url": "https://www.screener.in/company/INFY/consolidated/",
-        "fetched_at": "2026-12-30T02:41:00.305613+00:00",
+        "fetched_at": "2026-12-31T03:29:13.566605+00:00",
         "company": "INFY",
         "industry": null,
         "sector_pe": null,
@@ -11484,7 +11484,7 @@
             "high": 797.6,
             "low": 742.05,
             "close": 743.25,
-            "volume": 32867965
+            "volume": 48509450
           },
           {
             "date": "2025-01-17",
@@ -11729,10 +11729,10 @@
           {
             "date": "2025-08-15",
             "open": 808.0,
-            "high": 830.0,
+            "high": 828.0,
             "low": 808.0,
             "close": 826.55,
-            "volume": 27670534
+            "volume": 34758106
           },
           {
             "date": "2025-08-22",
@@ -11748,7 +11748,7 @@
             "high": 820.5,
             "low": 798.5,
             "close": 802.5,
-            "volume": 27430591
+            "volume": 19532158
           },
           {
             "date": "2025-09-05",
@@ -11793,34 +11793,34 @@
           {
             "date": "2025-10-10",
             "open": 868.0,
-            "high": 883.75,
+            "high": 875.3,
             "low": 857.25,
             "close": 880.65,
-            "volume": 44952560
+            "volume": 22538033
           },
           {
             "date": "2025-10-17",
-            "open": 879.0,
+            "open": 880.65,
             "high": 894.75,
             "low": 872.1,
             "close": 889.15,
-            "volume": 36610659
+            "volume": 24687524
           },
           {
             "date": "2025-10-24",
-            "open": 907.0,
+            "open": 894.6,
             "high": 918.0,
-            "low": 900.95,
+            "low": 891.05,
             "close": 904.5,
-            "volume": 20479573
+            "volume": 34026035
           },
           {
             "date": "2025-10-31",
-            "open": 910.0,
-            "high": 944.9,
-            "low": 910.0,
+            "open": 906.95,
+            "high": 946.7,
+            "low": 906.0,
             "close": 937.0,
-            "volume": 47424987
+            "volume": 68653997
           },
           {
             "date": "2025-11-07",
@@ -12314,11 +12314,11 @@
         "1M": [
           {
             "date": "2024-04-30",
-            "open": 761.0,
+            "open": 757.95,
             "high": 834.85,
             "low": 732.05,
             "close": 826.25,
-            "volume": 225588690
+            "volume": 225588688
           },
           {
             "date": "2024-05-31",
@@ -12382,7 +12382,7 @@
             "high": 875.45,
             "low": 785.0,
             "close": 793.2,
-            "volume": 199574658
+            "volume": 208365873
           },
           {
             "date": "2025-01-31",
@@ -12390,7 +12390,7 @@
             "high": 809.5,
             "low": 722.5,
             "close": 766.0,
-            "volume": 225136973
+            "volume": 240778458
           },
           {
             "date": "2025-02-28",
@@ -12446,7 +12446,7 @@
             "high": 833.25,
             "low": 786.55,
             "close": 806.05,
-            "volume": 126202889
+            "volume": 125392028
           },
           {
             "date": "2025-09-30",
@@ -12459,10 +12459,10 @@
           {
             "date": "2025-10-31",
             "open": 865.15,
-            "high": 944.9,
+            "high": 946.7,
             "low": 857.25,
             "close": 937.0,
-            "volume": 157487221
+            "volume": 157925031
           },
           {
             "date": "2025-11-30",
@@ -12590,18 +12590,18 @@
         "fii_holding": 11.07,
         "dii_holding": 26.21,
         "public_holding": 7.12,
-        "market_cap_cr": 1001630.0,
-        "current_price": 1085.0,
-        "stock_pe": 11.7,
+        "market_cap_cr": 989261.0,
+        "current_price": 1072.0,
+        "stock_pe": 11.6,
         "book_value": 728.0,
-        "dividend_yield": 1.6,
+        "dividend_yield": 1.62,
         "roce": 6.13,
         "roe": 15.4,
         "face_value": 1.0,
         "high_52w": null,
         "low_52w": null,
         "source_url": "https://www.screener.in/company/SBIN/consolidated/",
-        "fetched_at": "2026-12-30T02:41:02.961761+00:00",
+        "fetched_at": "2026-12-31T03:29:16.062319+00:00",
         "company": "SBIN",
         "industry": null,
         "sector_pe": null,
@@ -13649,11 +13649,11 @@
           },
           {
             "date": "2025-03-14",
-            "open": 1640.0,
+            "open": 1630.7,
             "high": 1716.65,
             "low": 1624.05,
             "close": 1632.5,
-            "volume": 28081973
+            "volume": 25243097
           },
           {
             "date": "2025-03-21",
@@ -13793,11 +13793,11 @@
           },
           {
             "date": "2025-07-18",
-            "open": 1921.9,
+            "open": 1915.0,
             "high": 1944.9,
             "low": 1891.8,
             "close": 1901.0,
-            "volume": 19803933
+            "volume": 24544195
           },
           {
             "date": "2025-07-25",
@@ -13858,10 +13858,10 @@
           {
             "date": "2025-09-12",
             "open": 1898.0,
-            "high": 1913.0,
-            "low": 1883.0,
-            "close": 1913.0,
-            "volume": 12207269
+            "high": 1925.0,
+            "low": 1882.1,
+            "close": 1902.6,
+            "volume": 18542574
           },
           {
             "date": "2025-09-19",
@@ -13869,7 +13869,7 @@
             "high": 1976.8,
             "low": 1898.4,
             "close": 1962.4,
-            "volume": 29583898
+            "volume": 25801885
           },
           {
             "date": "2025-09-26",
@@ -14411,11 +14411,11 @@
         "1M": [
           {
             "date": "2024-04-30",
-            "open": 1231.95,
+            "open": 1205.9,
             "high": 1354.0,
             "low": 1183.1,
             "close": 1322.3,
-            "volume": 125153730
+            "volume": 117826104
           },
           {
             "date": "2024-05-31",
@@ -14503,7 +14503,7 @@
             "high": 1765.0,
             "low": 1568.0,
             "close": 1724.15,
-            "volume": 134068366
+            "volume": 131229490
           },
           {
             "date": "2025-04-30",
@@ -14535,7 +14535,7 @@
             "high": 2045.8,
             "low": 1878.0,
             "close": 1884.4,
-            "volume": 108682166
+            "volume": 113422428
           },
           {
             "date": "2025-08-31",
@@ -14551,7 +14551,7 @@
             "high": 1976.8,
             "low": 1855.9,
             "close": 1867.6,
-            "volume": 98964777
+            "volume": 101518069
           },
           {
             "date": "2025-10-31",
@@ -14687,9 +14687,9 @@
         "fii_holding": 25.44,
         "dii_holding": 21.62,
         "public_holding": 2.7,
-        "market_cap_cr": 1219649.0,
-        "current_price": 1954.0,
-        "stock_pe": 36.5,
+        "market_cap_cr": 1221521.0,
+        "current_price": 1957.0,
+        "stock_pe": 36.6,
         "book_value": 253.0,
         "dividend_yield": 1.23,
         "roce": 17.6,
@@ -14698,7 +14698,7 @@
         "high_52w": null,
         "low_52w": null,
         "source_url": "https://www.screener.in/company/BHARTIARTL/consolidated/",
-        "fetched_at": "2026-12-30T02:41:05.359761+00:00",
+        "fetched_at": "2026-12-31T03:29:18.384877+00:00",
         "company": "BHARTIARTL",
         "industry": null,
         "sector_pe": null,
@@ -15966,7 +15966,7 @@
             "high": 414.6,
             "low": 408.05,
             "close": 410.65,
-            "volume": 48210732
+            "volume": 63213429
           },
           {
             "date": "2025-09-26",
@@ -16508,11 +16508,11 @@
         "1M": [
           {
             "date": "2024-04-30",
-            "open": 425.55,
+            "open": 422.5,
             "high": 443.3,
             "low": 416.0,
             "close": 435.65,
-            "volume": 231098977
+            "volume": 212740567
           },
           {
             "date": "2024-05-31",
@@ -16648,7 +16648,7 @@
             "high": 427.0,
             "low": 398.0,
             "close": 405.6,
-            "volume": 285300075
+            "volume": 300302772
           },
           {
             "date": "2025-10-31",
@@ -16784,18 +16784,18 @@
         "fii_holding": 33.22,
         "dii_holding": 49.81,
         "public_holding": 16.93,
-        "market_cap_cr": 373545.0,
-        "current_price": 298.0,
-        "stock_pe": 19.8,
+        "market_cap_cr": 367341.0,
+        "current_price": 293.0,
+        "stock_pe": 19.5,
         "book_value": 57.0,
-        "dividend_yield": 4.86,
+        "dividend_yield": 4.95,
         "roce": 38.9,
         "roe": 29.3,
         "face_value": 1.0,
         "high_52w": null,
         "low_52w": null,
         "source_url": "https://www.screener.in/company/ITC/consolidated/",
-        "fetched_at": "2026-12-30T02:41:07.640645+00:00",
+        "fetched_at": "2026-12-31T03:29:20.400911+00:00",
         "company": "ITC",
         "industry": null,
         "sector_pe": null,
@@ -18060,10 +18060,10 @@
           {
             "date": "2025-09-19",
             "open": 3581.0,
-            "high": 3704.0,
+            "high": 3705.0,
             "low": 3575.5,
-            "close": 3681.0,
-            "volume": 7256978
+            "close": 3675.4,
+            "volume": 9213276
           },
           {
             "date": "2025-09-26",
@@ -18087,7 +18087,7 @@
             "high": 3799.0,
             "low": 3703.0,
             "close": 3784.0,
-            "volume": 6284412
+            "volume": 4682502
           },
           {
             "date": "2025-10-17",
@@ -18605,11 +18605,11 @@
         "1M": [
           {
             "date": "2024-04-30",
-            "open": 3804.9,
+            "open": 3770.1,
             "high": 3827.95,
             "low": 3472.4,
             "close": 3594.3,
-            "volume": 35401979
+            "volume": 33062450
           },
           {
             "date": "2024-05-31",
@@ -18745,7 +18745,7 @@
             "high": 3794.9,
             "low": 3516.4,
             "close": 3670.3,
-            "volume": 36089094
+            "volume": 38045392
           },
           {
             "date": "2025-10-31",
@@ -18753,7 +18753,7 @@
             "high": 4062.6,
             "low": 3666.3,
             "close": 4030.9,
-            "volume": 36789623
+            "volume": 35187713
           },
           {
             "date": "2025-11-30",
@@ -18881,8 +18881,8 @@
         "fii_holding": 19.22,
         "dii_holding": 42.85,
         "public_holding": 37.66,
-        "market_cap_cr": 576096.0,
-        "current_price": 4187.0,
+        "market_cap_cr": 576165.0,
+        "current_price": 4188.0,
         "stock_pe": 30.5,
         "book_value": 821.0,
         "dividend_yield": 0.91,
@@ -18892,7 +18892,7 @@
         "high_52w": null,
         "low_52w": null,
         "source_url": "https://www.screener.in/company/LT/consolidated/",
-        "fetched_at": "2026-12-30T02:41:10.089033+00:00",
+        "fetched_at": "2026-12-31T03:29:22.755507+00:00",
         "company": "LT",
         "industry": null,
         "sector_pe": null,
@@ -20160,15 +20160,15 @@
             "high": 1144.1,
             "low": 1100.0,
             "close": 1135.9,
-            "volume": 26766705
+            "volume": 24806772
           },
           {
             "date": "2025-09-26",
             "open": 1136.0,
             "high": 1172.8,
             "low": 1131.2,
-            "close": 1166.6,
-            "volume": 47860522
+            "close": 1154.0,
+            "volume": 53388282
           },
           {
             "date": "2025-10-03",
@@ -20702,11 +20702,11 @@
         "1M": [
           {
             "date": "2024-04-30",
-            "open": 1070.0,
+            "open": 1061.1,
             "high": 1182.9,
             "low": 995.7,
             "close": 1165.9,
-            "volume": 239835735
+            "volume": 210944066
           },
           {
             "date": "2024-05-31",
@@ -20842,7 +20842,7 @@
             "high": 1172.8,
             "low": 1045.0,
             "close": 1159.5,
-            "volume": 149370193
+            "volume": 152938020
           },
           {
             "date": "2025-10-31",
@@ -20978,8 +20978,8 @@
         "fii_holding": 38.05,
         "dii_holding": 44.54,
         "public_holding": 9.53,
-        "market_cap_cr": 434709.0,
-        "current_price": 1395.0,
+        "market_cap_cr": 434909.0,
+        "current_price": 1396.0,
         "stock_pe": 14.5,
         "book_value": 738.0,
         "dividend_yield": 0.07,
@@ -20989,7 +20989,7 @@
         "high_52w": null,
         "low_52w": null,
         "source_url": "https://www.screener.in/company/AXISBANK/consolidated/",
-        "fetched_at": "2026-12-30T02:41:12.634222+00:00",
+        "fetched_at": "2026-12-31T03:29:25.379996+00:00",
         "company": "AXISBANK",
         "industry": null,
         "sector_pe": null,
@@ -22232,16 +22232,16 @@
             "open": 1987.0,
             "high": 1998.8,
             "low": 1941.1,
-            "close": 1960.3,
-            "volume": 12752251
+            "close": 1944.7,
+            "volume": 9853586
           },
           {
             "date": "2025-09-05",
             "open": 1960.3,
             "high": 1975.2,
-            "low": 1937.1,
+            "low": 1931.1,
             "close": 1945.5,
-            "volume": 5809391
+            "volume": 10467502
           },
           {
             "date": "2025-09-12",
@@ -22249,7 +22249,7 @@
             "high": 1988.9,
             "low": 1931.5,
             "close": 1972.3,
-            "volume": 15270921
+            "volume": 18413928
           },
           {
             "date": "2025-09-19",
@@ -22799,11 +22799,11 @@
         "1M": [
           {
             "date": "2024-04-30",
-            "open": 1747.0,
+            "open": 1749.05,
             "high": 1845.5,
             "low": 1602.0,
             "close": 1623.95,
-            "volume": 183883174
+            "volume": 170757882
           },
           {
             "date": "2024-05-31",
@@ -22930,16 +22930,16 @@
             "open": 1987.0,
             "high": 2039.0,
             "low": 1941.1,
-            "close": 1960.3,
-            "volume": 59853751
+            "close": 1968.6,
+            "volume": 58041505
           },
           {
             "date": "2025-09-30",
             "open": 1966.0,
             "high": 2072.0,
-            "low": 1931.5,
+            "low": 1931.1,
             "close": 2063.3,
-            "volume": 74600208
+            "volume": 81314907
           },
           {
             "date": "2025-10-31",
@@ -23075,9 +23075,9 @@
         "fii_holding": 24.65,
         "dii_holding": 38.54,
         "public_holding": 10.95,
-        "market_cap_cr": 513430.0,
-        "current_price": 516.0,
-        "stock_pe": 24.2,
+        "market_cap_cr": 503778.0,
+        "current_price": 506.0,
+        "stock_pe": 23.8,
         "book_value": 196.0,
         "dividend_yield": 0.13,
         "roce": 6.98,
@@ -23086,7 +23086,7 @@
         "high_52w": null,
         "low_52w": null,
         "source_url": "https://www.screener.in/company/KOTAKBANK/consolidated/",
-        "fetched_at": "2026-12-30T02:41:15.203477+00:00",
+        "fetched_at": "2026-12-31T03:29:27.926159+00:00",
         "company": "KOTAKBANK",
         "industry": null,
         "sector_pe": null,
@@ -24896,11 +24896,11 @@
         "1M": [
           {
             "date": "2024-04-30",
-            "open": 2270.0,
+            "open": 2264.95,
             "high": 2288.95,
             "low": 2172.05,
             "close": 2230.45,
-            "volume": 40492499
+            "volume": 38602244
           },
           {
             "date": "2024-05-31",
@@ -25172,18 +25172,18 @@
         "fii_holding": 9.26,
         "dii_holding": 17.05,
         "public_holding": 11.71,
-        "market_cap_cr": 505115.0,
-        "current_price": 2150.0,
-        "stock_pe": 45.1,
+        "market_cap_cr": 494260.0,
+        "current_price": 2104.0,
+        "stock_pe": 44.1,
         "book_value": 208.0,
-        "dividend_yield": 1.91,
+        "dividend_yield": 1.95,
         "roce": 28.4,
         "roe": 31.0,
         "face_value": 1.0,
         "high_52w": null,
         "low_52w": null,
         "source_url": "https://www.screener.in/company/HINDUNILVR/consolidated/",
-        "fetched_at": "2026-12-30T02:41:18.074630+00:00",
+        "fetched_at": "2026-12-31T03:29:30.353072+00:00",
         "company": "HINDUNILVR",
         "industry": null,
         "sector_pe": null,
@@ -26337,9 +26337,9 @@
             "date": "2025-06-13",
             "open": 9550.0,
             "high": 9788.0,
-            "low": 9147.0,
-            "close": 9331.0,
-            "volume": 4956636
+            "low": 9403.0,
+            "close": 9419.5,
+            "volume": 4033682
           },
           {
             "date": "2025-06-20",
@@ -26375,11 +26375,11 @@
           },
           {
             "date": "2025-07-18",
-            "open": 933.5,
+            "open": 932.0,
             "high": 944.9,
-            "low": 916.0,
+            "low": 911.3,
             "close": 942.0,
-            "volume": 21007342
+            "volume": 26980246
           },
           {
             "date": "2025-07-25",
@@ -26993,11 +26993,11 @@
         "1M": [
           {
             "date": "2024-04-30",
-            "open": 7345.0,
+            "open": 7234.75,
             "high": 7419.45,
             "low": 6691.5,
             "close": 6923.55,
-            "volume": 23056947
+            "volume": 22016358
           },
           {
             "date": "2024-05-31",
@@ -27109,7 +27109,7 @@
             "high": 9788.0,
             "low": 886.0,
             "close": 936.65,
-            "volume": 117712828
+            "volume": 116789874
           },
           {
             "date": "2025-07-31",
@@ -27117,7 +27117,7 @@
             "high": 970.95,
             "low": 868.0,
             "close": 875.6,
-            "volume": 163772627
+            "volume": 169745531
           },
           {
             "date": "2025-08-31",
@@ -27269,18 +27269,18 @@
         "fii_holding": 19.78,
         "dii_holding": 16.96,
         "public_holding": 8.46,
-        "market_cap_cr": 691796.0,
-        "current_price": 1090.0,
-        "stock_pe": 31.6,
+        "market_cap_cr": 707721.0,
+        "current_price": 1115.0,
+        "stock_pe": 32.4,
         "book_value": 198.0,
-        "dividend_yield": 0.5,
+        "dividend_yield": 0.48,
         "roce": 10.9,
         "roe": 18.2,
         "face_value": 1.0,
         "high_52w": null,
         "low_52w": null,
         "source_url": "https://www.screener.in/company/BAJFINANCE/consolidated/",
-        "fetched_at": "2026-12-30T02:41:20.597288+00:00",
+        "fetched_at": "2026-12-31T03:29:32.633245+00:00",
         "company": "BAJFINANCE",
         "industry": null,
         "sector_pe": null,
@@ -28472,11 +28472,11 @@
           },
           {
             "date": "2025-07-18",
-            "open": 12574.0,
+            "open": 12590.0,
             "high": 12627.0,
             "low": 12370.0,
             "close": 12419.0,
-            "volume": 701458
+            "volume": 911869
           },
           {
             "date": "2025-07-25",
@@ -29090,11 +29090,11 @@
         "1M": [
           {
             "date": "2024-04-30",
-            "open": 12490.0,
+            "open": 12492.0,
             "high": 13073.95,
             "low": 12032.95,
             "close": 12817.5,
-            "volume": 9294272
+            "volume": 8803106
           },
           {
             "date": "2024-05-31",
@@ -29214,7 +29214,7 @@
             "high": 12820.0,
             "low": 12268.0,
             "close": 12302.0,
-            "volume": 6248723
+            "volume": 6459134
           },
           {
             "date": "2025-08-31",
@@ -29366,18 +29366,18 @@
         "fii_holding": 12.42,
         "dii_holding": 25.3,
         "public_holding": 3.45,
-        "market_cap_cr": 407560.0,
-        "current_price": 12963.0,
-        "stock_pe": 30.3,
+        "market_cap_cr": 402498.0,
+        "current_price": 12802.0,
+        "stock_pe": 29.9,
         "book_value": 3467.0,
-        "dividend_yield": 1.08,
+        "dividend_yield": 1.09,
         "roce": 18.9,
         "roe": 14.3,
         "face_value": 5.0,
         "high_52w": null,
         "low_52w": null,
         "source_url": "https://www.screener.in/company/MARUTI/consolidated/",
-        "fetched_at": "2026-12-30T02:41:22.881523+00:00",
+        "fetched_at": "2026-12-31T03:29:34.915244+00:00",
         "company": "MARUTI",
         "industry": null,
         "sector_pe": null,
@@ -31187,11 +31187,11 @@
         "1M": [
           {
             "date": "2024-04-30",
-            "open": 1620.9,
+            "open": 1611.0,
             "high": 1638.85,
             "low": 1477.7,
             "close": 1502.1,
-            "volume": 51288727
+            "volume": 48849266
           },
           {
             "date": "2024-05-31",
@@ -31463,18 +31463,18 @@
         "fii_holding": 14.36,
         "dii_holding": 22.27,
         "public_holding": 10.7,
-        "market_cap_cr": 520056.0,
-        "current_price": 2168.0,
-        "stock_pe": 42.3,
+        "market_cap_cr": 529341.0,
+        "current_price": 2206.0,
+        "stock_pe": 43.0,
         "book_value": 372.0,
-        "dividend_yield": 0.74,
+        "dividend_yield": 0.73,
         "roce": 20.5,
         "roe": 16.0,
         "face_value": 1.0,
         "high_52w": null,
         "low_52w": null,
         "source_url": "https://www.screener.in/company/SUNPHARMA/consolidated/",
-        "fetched_at": "2026-12-30T02:41:25.268223+00:00",
+        "fetched_at": "2026-12-31T03:29:37.487228+00:00",
         "company": "SUNPHARMA",
         "industry": null,
         "sector_pe": null,
@@ -33284,11 +33284,11 @@
         "1M": [
           {
             "date": "2024-04-30",
-            "open": 1016.0,
+            "open": 1011.6,
             "high": 1029.5,
             "low": 944.0,
             "close": 1007.9,
-            "volume": 144611972
+            "volume": 135473696
           },
           {
             "date": "2024-05-31",
@@ -34839,7 +34839,7 @@
             "high": 174.74,
             "low": 166.13,
             "close": 173.21,
-            "volume": 114101419
+            "volume": 89547824
           },
           {
             "date": "2025-10-10",
@@ -34935,7 +34935,7 @@
             "high": 171.65,
             "low": 167.82,
             "close": 169.12,
-            "volume": 75412618
+            "volume": 58064541
           },
           {
             "date": "2026-01-02",
@@ -35365,11 +35365,11 @@
         "1M": [
           {
             "date": "2024-04-30",
-            "open": 165.55,
+            "open": 163.9,
             "high": 170.7,
             "low": 157.3,
             "close": 165.0,
-            "volume": 918273283
+            "volume": 857178533
           },
           {
             "date": "2024-05-31",
@@ -35505,7 +35505,7 @@
             "high": 174.44,
             "low": 155.5,
             "close": 167.51,
-            "volume": 498405304
+            "volume": 473851709
           },
           {
             "date": "2025-10-31",
@@ -35529,7 +35529,7 @@
             "high": 182.2,
             "low": 160.06,
             "close": 181.89,
-            "volume": 545982731
+            "volume": 528634654
           },
           {
             "date": "2026-01-31",
@@ -35641,18 +35641,18 @@
         "fii_holding": 17.72,
         "dii_holding": 27.51,
         "public_holding": 21.81,
-        "market_cap_cr": 197177.0,
-        "current_price": 158.0,
-        "stock_pe": 16.6,
+        "market_cap_cr": 193582.0,
+        "current_price": 155.0,
+        "stock_pe": 16.3,
         "book_value": 83.1,
-        "dividend_yield": 2.53,
+        "dividend_yield": 2.58,
         "roce": 12.5,
         "roe": 11.7,
         "face_value": 1.0,
         "high_52w": null,
         "low_52w": null,
         "source_url": "https://www.screener.in/company/TATASTEEL/consolidated/",
-        "fetched_at": "2026-12-30T02:41:30.627924+00:00",
+        "fetched_at": "2026-12-31T03:29:43.056750+00:00",
         "company": "TATASTEEL",
         "industry": null,
         "sector_pe": null,
@@ -36992,7 +36992,7 @@
             "high": 2478.9,
             "low": 2413.9,
             "close": 2422.3,
-            "volume": 10863587
+            "volume": 6766794
           },
           {
             "date": "2025-11-28",
@@ -37462,11 +37462,11 @@
         "1M": [
           {
             "date": "2024-04-30",
-            "open": 3250.0,
-            "high": 3273.0,
+            "open": 3211.1,
+            "high": 3254.6,
             "low": 2962.5,
             "close": 3054.7,
-            "volume": 18202895
+            "volume": 16799069
           },
           {
             "date": "2024-05-31",
@@ -37618,7 +37618,7 @@
             "high": 2553.7,
             "low": 2243.0,
             "close": 2262.0,
-            "volume": 42727386
+            "volume": 38630593
           },
           {
             "date": "2025-12-31",
@@ -37738,7 +37738,7 @@
         "fii_holding": 10.66,
         "dii_holding": 10.62,
         "public_holding": 6.75,
-        "market_cap_cr": 305334.0,
+        "market_cap_cr": 305402.0,
         "current_price": 2256.0,
         "stock_pe": 95.0,
         "book_value": 724.0,
@@ -37749,7 +37749,7 @@
         "high_52w": null,
         "low_52w": null,
         "source_url": "https://www.screener.in/company/ADANIENT/consolidated/",
-        "fetched_at": "2026-12-30T02:41:33.113813+00:00",
+        "fetched_at": "2026-12-31T03:29:45.573553+00:00",
         "company": "ADANIENT",
         "industry": null,
         "sector_pe": null,
@@ -38941,11 +38941,11 @@
           },
           {
             "date": "2025-07-18",
-            "open": 1432.0,
+            "open": 1431.7,
             "high": 1474.0,
-            "low": 1426.1,
+            "low": 1429.0,
             "close": 1443.1,
-            "volume": 6258592
+            "volume": 5738759
           },
           {
             "date": "2025-07-25",
@@ -39089,7 +39089,7 @@
             "high": 1519.0,
             "low": 1467.1,
             "close": 1479.8,
-            "volume": 13438827
+            "volume": 7940247
           },
           {
             "date": "2025-11-28",
@@ -39559,11 +39559,11 @@
         "1M": [
           {
             "date": "2024-04-30",
-            "open": 1408.6,
-            "high": 1408.6,
+            "open": 1367.0,
+            "high": 1381.95,
             "low": 1270.0,
             "close": 1324.9,
-            "volume": 72859474
+            "volume": 68661777
           },
           {
             "date": "2024-05-31",
@@ -39683,7 +39683,7 @@
             "high": 1474.0,
             "low": 1342.8,
             "close": 1347.1,
-            "volume": 22246739
+            "volume": 21726906
           },
           {
             "date": "2025-08-31",
@@ -39715,7 +39715,7 @@
             "high": 1549.0,
             "low": 1425.0,
             "close": 1530.5,
-            "volume": 51056793
+            "volume": 45558213
           },
           {
             "date": "2025-12-31",
@@ -39835,9 +39835,9 @@
         "fii_holding": 15.95,
         "dii_holding": 13.26,
         "public_holding": 4.78,
-        "market_cap_cr": 419321.0,
-        "current_price": 1820.0,
-        "stock_pe": 30.3,
+        "market_cap_cr": 423007.0,
+        "current_price": 1836.0,
+        "stock_pe": 30.6,
         "book_value": 444.0,
         "dividend_yield": 0.41,
         "roce": 14.1,
@@ -39846,7 +39846,7 @@
         "high_52w": null,
         "low_52w": null,
         "source_url": "https://www.screener.in/company/ADANIPORTS/consolidated/",
-        "fetched_at": "2026-12-30T02:41:35.716338+00:00",
+        "fetched_at": "2026-12-31T03:29:47.844010+00:00",
         "company": "ADANIPORTS",
         "industry": null,
         "sector_pe": null,
@@ -41038,11 +41038,11 @@
           },
           {
             "date": "2025-07-18",
-            "open": 2439.2,
-            "high": 2439.2,
+            "open": 2431.1,
+            "high": 2448.6,
             "low": 2371.0,
             "close": 2382.4,
-            "volume": 3078061
+            "volume": 3828481
           },
           {
             "date": "2025-07-25",
@@ -41135,10 +41135,10 @@
           {
             "date": "2025-10-10",
             "open": 2355.0,
-            "high": 2368.0,
+            "high": 2371.4,
             "low": 2323.8,
             "close": 2340.2,
-            "volume": 2427985
+            "volume": 2745971
           },
           {
             "date": "2025-10-17",
@@ -41656,11 +41656,11 @@
         "1M": [
           {
             "date": "2024-04-30",
-            "open": 2870.0,
-            "high": 2943.25,
+            "open": 2924.0,
+            "high": 2927.75,
             "low": 2766.15,
             "close": 2875.9,
-            "volume": 18348269
+            "volume": 16516922
           },
           {
             "date": "2024-05-31",
@@ -41780,7 +41780,7 @@
             "high": 2535.0,
             "low": 2320.0,
             "close": 2431.0,
-            "volume": 23122451
+            "volume": 23872871
           },
           {
             "date": "2025-08-31",
@@ -41804,7 +41804,7 @@
             "high": 2550.8,
             "low": 2308.0,
             "close": 2510.8,
-            "volume": 14875638
+            "volume": 15193624
           },
           {
             "date": "2025-11-30",
@@ -41932,18 +41932,18 @@
         "fii_holding": 13.76,
         "dii_holding": 20.5,
         "public_holding": 13.03,
-        "market_cap_cr": 235003.0,
-        "current_price": 2450.0,
-        "stock_pe": 47.5,
+        "market_cap_cr": 232116.0,
+        "current_price": 2420.0,
+        "stock_pe": 46.9,
         "book_value": 227.0,
-        "dividend_yield": 1.12,
+        "dividend_yield": 1.14,
         "roce": 26.3,
         "roe": 21.8,
         "face_value": 1.0,
         "high_52w": null,
         "low_52w": null,
         "source_url": "https://www.screener.in/company/ASIANPAINT/consolidated/",
-        "fetched_at": "2026-12-30T02:41:38.395773+00:00",
+        "fetched_at": "2026-12-31T03:29:50.139663+00:00",
         "company": "ASIANPAINT",
         "industry": null,
         "sector_pe": null,
