@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T03:26:15.850945+00:00",
+  "updated_at": "2026-12-31T11:29:00.083516+00:00",
   "market": "NSE",
   "source": "NSE India",
   "count": 19,
@@ -99,8 +99,8 @@
         },
         "1M": {
           "available": true,
-          "sma20": 965.73,
-          "distance20_pct": 15.5,
+          "sma20": 978.32,
+          "distance20_pct": 14.01,
           "near_sma20": false,
           "above_sma20": true,
           "sma50": null,
@@ -180,15 +180,15 @@
         },
         "1M": {
           "patterns": [
-            "Morning Star"
+            "Hammer"
           ],
           "available": true,
           "candle": {
-            "date": "2026-11-30",
-            "open": 940.25,
-            "high": 1148.0,
-            "low": 940.1,
-            "close": 1097.45
+            "date": "2026-12-31",
+            "open": 1099.6,
+            "high": 1115.4,
+            "low": 1043.6,
+            "close": 1115.4
           }
         }
       },
@@ -713,8 +713,8 @@
         },
         "1M": {
           "available": true,
-          "sma20": 1771.11,
-          "distance20_pct": 24.57,
+          "sma20": 1789.8,
+          "distance20_pct": 23.27,
           "near_sma20": false,
           "above_sma20": true,
           "sma50": null,
@@ -793,16 +793,14 @@
           }
         },
         "1M": {
-          "patterns": [
-            "Morning Star"
-          ],
+          "patterns": [],
           "available": true,
           "candle": {
-            "date": "2026-11-30",
-            "open": 1770.0,
-            "high": 1970.0,
-            "low": 1722.0,
-            "close": 1970.0
+            "date": "2026-12-31",
+            "open": 1948.0,
+            "high": 2206.2,
+            "low": 1872.4,
+            "close": 2206.2
           }
         }
       },
@@ -1322,8 +1320,8 @@
         },
         "1M": {
           "available": true,
-          "sma20": 3876.53,
-          "distance20_pct": 8.02,
+          "sma20": 3918.85,
+          "distance20_pct": 6.86,
           "near_sma20": false,
           "above_sma20": true,
           "sma50": null,
@@ -1403,14 +1401,16 @@
           }
         },
         "1M": {
-          "patterns": [],
+          "patterns": [
+            "Doji"
+          ],
           "available": true,
           "candle": {
-            "date": "2026-11-30",
-            "open": 3894.2,
-            "high": 4259.0,
-            "low": 3870.3,
-            "close": 4200.0
+            "date": "2026-12-31",
+            "open": 4180.0,
+            "high": 4363.7,
+            "low": 4080.0,
+            "close": 4187.5
           }
         }
       },
@@ -1930,8 +1930,8 @@
         },
         "1M": {
           "available": true,
-          "sma20": 2491.82,
-          "distance20_pct": 2.89,
+          "sma20": 2491.53,
+          "distance20_pct": 2.87,
           "near_sma20": false,
           "above_sma20": false,
           "sma50": null,
@@ -2007,14 +2007,16 @@
           }
         },
         "1M": {
-          "patterns": [],
+          "patterns": [
+            "Dark Cloud Cover"
+          ],
           "available": true,
           "candle": {
-            "date": "2026-11-30",
-            "open": 2323.2,
-            "high": 2665.5,
-            "low": 2323.2,
-            "close": 2546.1
+            "date": "2026-12-31",
+            "open": 2564.9,
+            "high": 2655.0,
+            "low": 2411.9,
+            "close": 2419.9
           }
         }
       },
@@ -2534,8 +2536,8 @@
         },
         "1M": {
           "available": true,
-          "sma20": 414.71,
-          "distance20_pct": 22.09,
+          "sma20": 417.94,
+          "distance20_pct": 21.14,
           "near_sma20": false,
           "above_sma20": true,
           "sma50": null,
@@ -2612,14 +2614,16 @@
           }
         },
         "1M": {
-          "patterns": [],
+          "patterns": [
+            "Shooting Star"
+          ],
           "available": true,
           "candle": {
-            "date": "2026-11-30",
-            "open": 462.0,
-            "high": 521.5,
-            "low": 455.4,
-            "close": 511.55
+            "date": "2026-12-31",
+            "open": 515.0,
+            "high": 537.05,
+            "low": 504.5,
+            "close": 506.3
           }
         }
       },
@@ -3102,7 +3106,7 @@
       "day_high": 1413.0,
       "day_low": 1386.2,
       "vwap": null,
-      "sma20": 1420.83,
+      "sma20": 1420.84,
       "sma50": 1351.73,
       "sma200": 1292.94,
       "sma20_distance_pct": 1.78,
@@ -3114,7 +3118,7 @@
       "sma_by_tf": {
         "1D": {
           "available": true,
-          "sma20": 1420.83,
+          "sma20": 1420.84,
           "distance20_pct": 1.78,
           "near_sma20": false,
           "above_sma20": false,
@@ -3144,8 +3148,8 @@
         },
         "1M": {
           "available": true,
-          "sma20": 1239.16,
-          "distance20_pct": 12.62,
+          "sma20": 1249.68,
+          "distance20_pct": 11.67,
           "near_sma20": false,
           "above_sma20": true,
           "sma50": null,
@@ -3221,14 +3225,16 @@
           }
         },
         "1M": {
-          "patterns": [],
+          "patterns": [
+            "Doji"
+          ],
           "available": true,
           "candle": {
-            "date": "2026-11-30",
-            "open": 1216.1,
-            "high": 1458.9,
-            "low": 1201.2,
-            "close": 1391.0
+            "date": "2026-12-31",
+            "open": 1395.0,
+            "high": 1481.0,
+            "low": 1374.0,
+            "close": 1395.5
           }
         }
       },
@@ -3748,8 +3754,8 @@
         },
         "1M": {
           "available": true,
-          "sma20": 1345.25,
-          "distance20_pct": 19.12,
+          "sma20": 1324.64,
+          "distance20_pct": 17.86,
           "near_sma20": false,
           "above_sma20": false,
           "sma50": null,
@@ -3824,16 +3830,14 @@
           }
         },
         "1M": {
-          "patterns": [
-            "Hanging Man"
-          ],
+          "patterns": [],
           "available": true,
           "candle": {
-            "date": "2026-11-30",
-            "open": 1191.9,
-            "high": 1198.8,
-            "low": 1072.6,
-            "close": 1184.4
+            "date": "2026-12-31",
+            "open": 1166.9,
+            "high": 1261.5,
+            "low": 1077.1,
+            "close": 1088.0
           }
         }
       },
@@ -4311,7 +4315,7 @@
       "day_high": 1092.7,
       "day_low": 1071.7,
       "vwap": null,
-      "sma20": 1108.0,
+      "sma20": 1108.01,
       "sma50": 1071.11,
       "sma200": 1035.4,
       "sma20_distance_pct": 3.28,
@@ -4323,7 +4327,7 @@
       "sma_by_tf": {
         "1D": {
           "available": true,
-          "sma20": 1108.0,
+          "sma20": 1108.01,
           "distance20_pct": 3.28,
           "near_sma20": false,
           "above_sma20": false,
@@ -4353,8 +4357,8 @@
         },
         "1M": {
           "available": true,
-          "sma20": 964.11,
-          "distance20_pct": 11.16,
+          "sma20": 978.26,
+          "distance20_pct": 9.55,
           "near_sma20": false,
           "above_sma20": true,
           "sma50": null,
@@ -4432,15 +4436,15 @@
         },
         "1M": {
           "patterns": [
-            "Morning Star"
+            "Bearish Harami"
           ],
           "available": true,
           "candle": {
-            "date": "2026-11-30",
-            "open": 965.0,
-            "high": 1181.6,
-            "low": 961.2,
-            "close": 1164.5
+            "date": "2026-12-31",
+            "open": 1145.0,
+            "high": 1148.3,
+            "low": 1061.9,
+            "close": 1071.7
           }
         }
       },
@@ -4960,8 +4964,8 @@
         },
         "1M": {
           "available": true,
-          "sma20": 13826.5,
-          "distance20_pct": 7.41,
+          "sma20": 13853.75,
+          "distance20_pct": 7.59,
           "near_sma20": false,
           "above_sma20": false,
           "sma50": null,
@@ -5040,11 +5044,11 @@
           "patterns": [],
           "available": true,
           "candle": {
-            "date": "2026-11-30",
-            "open": 11545.0,
-            "high": 14333.0,
-            "low": 11545.0,
-            "close": 13880.0
+            "date": "2026-12-31",
+            "open": 13900.0,
+            "high": 14025.0,
+            "low": 12802.0,
+            "close": 12802.0
           }
         }
       },
@@ -5564,8 +5568,8 @@
         },
         "1M": {
           "available": true,
-          "sma20": 2779.68,
-          "distance20_pct": 12.49,
+          "sma20": 2728.61,
+          "distance20_pct": 10.86,
           "near_sma20": false,
           "above_sma20": false,
           "sma50": null,
@@ -5644,11 +5648,11 @@
           "patterns": [],
           "available": true,
           "candle": {
-            "date": "2026-11-30",
-            "open": 2523.0,
-            "high": 2640.3,
-            "low": 2317.0,
-            "close": 2600.2
+            "date": "2026-12-31",
+            "open": 2590.0,
+            "high": 2743.0,
+            "low": 2432.4,
+            "close": 2432.4
           }
         }
       },
@@ -6168,8 +6172,8 @@
         },
         "1M": {
           "available": true,
-          "sma20": 344.94,
-          "distance20_pct": 15.03,
+          "sma20": 338.3,
+          "distance20_pct": 13.36,
           "near_sma20": false,
           "above_sma20": false,
           "sma50": null,
@@ -6245,14 +6249,16 @@
           }
         },
         "1M": {
-          "patterns": [],
+          "patterns": [
+            "Bearish Marubozu"
+          ],
           "available": true,
           "candle": {
-            "date": "2026-11-30",
-            "open": 266.0,
-            "high": 313.05,
-            "low": 264.0,
-            "close": 310.55
+            "date": "2026-12-31",
+            "open": 310.55,
+            "high": 310.55,
+            "low": 292.2,
+            "close": 293.1
           }
         }
       },
@@ -6772,8 +6778,8 @@
         },
         "1M": {
           "available": true,
-          "sma20": 178.47,
-          "distance20_pct": 13.11,
+          "sma20": 179.22,
+          "distance20_pct": 13.48,
           "near_sma20": false,
           "above_sma20": false,
           "sma50": null,
@@ -6850,11 +6856,11 @@
           "patterns": [],
           "available": true,
           "candle": {
-            "date": "2026-11-30",
-            "open": 170.0,
-            "high": 194.0,
-            "low": 156.7,
-            "close": 165.75
+            "date": "2026-12-31",
+            "open": 166.48,
+            "high": 166.5,
+            "low": 152.22,
+            "close": 155.07
           }
         }
       },
@@ -7374,8 +7380,8 @@
         },
         "1M": {
           "available": true,
-          "sma20": 1387.59,
-          "distance20_pct": 16.17,
+          "sma20": 1396.84,
+          "distance20_pct": 15.4,
           "near_sma20": false,
           "above_sma20": true,
           "sma50": null,
@@ -7451,14 +7457,16 @@
           }
         },
         "1M": {
-          "patterns": [],
+          "patterns": [
+            "Bearish Harami"
+          ],
           "available": true,
           "candle": {
-            "date": "2026-11-30",
-            "open": 1398.2,
-            "high": 1685.1,
-            "low": 1375.2,
-            "close": 1685.1
+            "date": "2026-12-31",
+            "open": 1649.7,
+            "high": 1683.0,
+            "low": 1608.6,
+            "close": 1612.0
           }
         }
       },
@@ -7978,8 +7986,8 @@
         },
         "1M": {
           "available": true,
-          "sma20": 2258.82,
-          "distance20_pct": 6.87,
+          "sma20": 2246.89,
+          "distance20_pct": 6.38,
           "near_sma20": false,
           "above_sma20": false,
           "sma50": null,
@@ -8057,15 +8065,15 @@
         },
         "1M": {
           "patterns": [
-            "Morning Star"
+            "Shooting Star"
           ],
           "available": true,
           "candle": {
-            "date": "2026-11-30",
-            "open": 1865.9,
-            "high": 2190.1,
-            "low": 1865.5,
-            "close": 2146.7
+            "date": "2026-12-31",
+            "open": 2146.7,
+            "high": 2272.0,
+            "low": 2103.6,
+            "close": 2103.6
           }
         }
       },
@@ -8585,8 +8593,8 @@
         },
         "1M": {
           "available": true,
-          "sma20": 871.46,
-          "distance20_pct": 4.55,
+          "sma20": 864.92,
+          "distance20_pct": 3.83,
           "near_sma20": false,
           "above_sma20": false,
           "sma50": null,
@@ -8665,15 +8673,15 @@
         },
         "1M": {
           "patterns": [
-            "Bullish Marubozu"
+            "Bearish Harami"
           ],
           "available": true,
           "candle": {
-            "date": "2026-11-30",
-            "open": 694.3,
-            "high": 874.3,
-            "low": 688.6,
-            "close": 874.3
+            "date": "2026-12-31",
+            "open": 870.05,
+            "high": 886.3,
+            "low": 830.9,
+            "close": 831.8
           }
         }
       },
@@ -9198,8 +9206,8 @@
         },
         "1M": {
           "available": true,
-          "sma20": 1547.22,
-          "distance20_pct": 18.66,
+          "sma20": 1578.2,
+          "distance20_pct": 16.34,
           "near_sma20": false,
           "above_sma20": true,
           "sma50": null,
@@ -9274,16 +9282,14 @@
           }
         },
         "1M": {
-          "patterns": [
-            "Doji"
-          ],
+          "patterns": [],
           "available": true,
           "candle": {
-            "date": "2026-11-30",
-            "open": 1850.0,
-            "high": 1979.0,
-            "low": 1822.0,
-            "close": 1854.0
+            "date": "2026-12-31",
+            "open": 1865.0,
+            "high": 1940.0,
+            "low": 1782.4,
+            "close": 1836.0
           }
         }
       },
@@ -9803,8 +9809,8 @@
         },
         "1M": {
           "available": true,
-          "sma20": 1926.63,
-          "distance20_pct": 1.58,
+          "sma20": 1931.25,
+          "distance20_pct": 1.33,
           "near_sma20": false,
           "above_sma20": true,
           "sma50": null,
@@ -9884,11 +9890,11 @@
           "patterns": [],
           "available": true,
           "candle": {
-            "date": "2026-11-30",
-            "open": 1995.8,
-            "high": 2172.9,
-            "low": 1977.9,
-            "close": 2146.3
+            "date": "2026-12-31",
+            "open": 2132.5,
+            "high": 2132.5,
+            "low": 1929.0,
+            "close": 1957.0
           }
         }
       },
@@ -10408,8 +10414,8 @@
         },
         "1M": {
           "available": true,
-          "sma20": 2496.8,
-          "distance20_pct": 9.62,
+          "sma20": 2494.56,
+          "distance20_pct": 9.54,
           "near_sma20": false,
           "above_sma20": false,
           "sma50": null,
@@ -10486,15 +10492,15 @@
         },
         "1M": {
           "patterns": [
-            "Inverted Hammer"
+            "Bearish Engulfing"
           ],
           "available": true,
           "candle": {
-            "date": "2026-11-30",
-            "open": 2575.2,
-            "high": 2785.8,
-            "low": 2575.1,
-            "close": 2639.1
+            "date": "2026-12-31",
+            "open": 2667.9,
+            "high": 2684.0,
+            "low": 2170.0,
+            "close": 2256.5
           }
         }
       },
@@ -11014,8 +11020,8 @@
         },
         "1M": {
           "available": true,
-          "sma20": 1378.07,
-          "distance20_pct": 11.42,
+          "sma20": 1368.86,
+          "distance20_pct": 10.82,
           "near_sma20": false,
           "above_sma20": false,
           "sma50": null,
@@ -11089,16 +11095,14 @@
           }
         },
         "1M": {
-          "patterns": [
-            "Morning Star"
-          ],
+          "patterns": [],
           "available": true,
           "candle": {
-            "date": "2026-11-30",
-            "open": 1228.1,
-            "high": 1401.7,
-            "low": 1214.2,
-            "close": 1383.4
+            "date": "2026-12-31",
+            "open": 1378.0,
+            "high": 1388.0,
+            "low": 1201.0,
+            "close": 1220.7
           }
         }
       },
